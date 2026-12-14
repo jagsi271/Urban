@@ -39,6 +39,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 import urllib.request
 from collections import defaultdict
 from pathlib import Path
@@ -143,10 +144,15 @@ def download(url: str, dest: Path) -> None:
     tmp = dest.with_suffix(".part")
     print(f"  downloading {url}", flush=True)
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    for attempt in range(3):
-        with urllib.request.urlopen(req, timeout=600) as r, tmp.open("wb") as fh:
-            expected = int(r.headers.get("Content-Length") or 0)
-            shutil.copyfileobj(r, fh, length=1 << 20)
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=600) as r, tmp.open("wb") as fh:
+                expected = int(r.headers.get("Content-Length") or 0)
+                shutil.copyfileobj(r, fh, length=1 << 20)
+        except OSError as e:  # network hiccup: wait and try again
+            print(f"  download failed ({e}); trying again", flush=True)
+            time.sleep(30 * (attempt + 1))
+            continue
         got = tmp.stat().st_size
         if not expected or got == expected:
             break

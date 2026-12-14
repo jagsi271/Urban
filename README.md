@@ -65,9 +65,11 @@ Quarto: <https://quarto.org/docs/get-started/> (or `pip install quarto-cli`).
 The easy way, from the tablet: **Actions** tab → **Atlas data** → **Run workflow**. Leave
 "country" empty to redo every country in `config/atlas.yaml`, or type one code such as `IN`,
 or several separated by commas (`GB,US`). It also runs by itself on the 1st of each month.
-The India run took about an hour on 14 Dec 2026; all eleven countries together take several
-hours, and GitHub stops a run after six, so for a full refresh run India on its own and the
-rest together. It saves
+Each country is counted on its own runner at the same time, so a full run takes about as long
+as the slowest country (India, about an hour on 14 Dec 2026). If one country fails, the others
+are still saved and that country keeps its previous numbers; the run is marked as failed so you
+notice. The Tier 2 lists come from Wikidata, which may limit queries to one a minute; the script
+waits, so that step can take 20 minutes or more. It saves
 the new numbers to `data/derived/` and rebuilds the site.
 
 On a computer (Linux or macOS):
