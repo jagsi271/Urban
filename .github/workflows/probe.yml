@@ -1,30 +1,14 @@
-name: Probe phase 5 sources
+name: probe
 on: push
-permissions: {contents: read}
 jobs:
-  probe:
+  p:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - name: probe
-        run: |
-          set +e
-          UA="CampusCityResearchWorkspace/1.0 (academic research; GitHub Actions)"
-          curl -sSL -A "$UA" "https://api.figshare.com/v2/articles/9828827" | python3 -c "import json,sys; d=json.load(sys.stdin); print(d['title']); print(d.get('version'), d.get('license',{}).get('name'), d.get('doi')); print(d.get('description','')[:1500]); [print(f['name'], f['size'], f['download_url']) for f in d['files']]"
-          curl -sSL -A "$UA" "https://api.figshare.com/v2/articles/9828827/versions" | head -c 1500; echo
-          curl -sSL -A "$UA" -o /tmp/s.zip https://human-settlement.emergency.copernicus.eu/download/GHSL_data_4326_shapefile.zip && cd /tmp && unzip -o -q s.zip && ls -la /tmp | head -30
-          pip -q install pyshp
-          python3 - <<'PY'
-          import shapefile,glob
-          f=glob.glob('/tmp/**/*.shp',recursive=True); print(f)
-          r=shapefile.Reader(f[0]); print(r.fields)
-          for i,s in enumerate(r.iterShapeRecords()):
-              if i<5 or s.record[0] in ('R6_C26','R7_C26'): print(s.record, s.shape.bbox)
-          print(len(r))
-          PY
-          curl -sSL -A "$UA" -o /tmp/t.zip https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_3ss/V1-0/tiles/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_3ss_V1_0_R6_C26.zip; unzip -l /tmp/t.zip
-          pip -q install rasterio
-          cd /tmp && unzip -o -q t.zip && python3 -c "
-          import rasterio,glob
-          f=glob.glob('/tmp/GHS_BUILT_S_E2020*.tif')[0]; d=rasterio.open(f); print(f, d.crs, d.bounds, d.res, d.dtypes, d.nodata, d.shape)
-          import numpy as np; a=d.read(1, window=((0,500),(0,500))); print(a.min(), a.max(), a.mean())"
-          curl -sSIL -A "$UA" https://ndownloader.figshare.com/files/17626052 | grep -iE "^(HTTP|content-length|location)"
+      - run: |
+          U=https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2000_GLOBE_R2023A_4326_3ss/V1-0/tiles/GHS_BUILT_S_E2000_GLOBE_R2023A_4326_3ss_V1_0_R7_C26.zip
+          curl -sS -o t.zip -w "ghsl %{http_code} %{size_download} bytes %{time_total}s\n" "$U" || true
+          curl -sSL -o n.json "https://api.figshare.com/v2/articles/9828827" -w "fig %{http_code} %{time_total}\n"
+          python3 -c "import json;d=json.load(open('n.json'));print('licence',d.get('license'));f=[x for x in d['files'] if '2020' in x['name']][0];print(f['name'],f['size'],f['download_url'])" > f.txt; cat f.txt
+          URL=$(tail -1 f.txt | awk '{print $3}')
+          curl -sSL -o n.tif -w "ntl %{http_code} %{size_download} %{time_total}s\n" "$URL"
