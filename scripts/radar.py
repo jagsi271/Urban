@@ -11,6 +11,7 @@ import csv
 import json
 import re
 import sys
+import urllib.error
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -60,14 +61,21 @@ def main() -> int:
     new_ids: list[str] = []
     sections = []
     total = 0
+    failed = 0
     for kw in cfg["keywords"]:
-        data = refcheck.openalex("/works", {
+        try:
+            data = refcheck.openalex("/works", {
             "search": kw,
             "filter": f"from_publication_date:{since},to_publication_date:{today}",
             "sort": "publication_date:desc",
             "per_page": per_kw,
             "select": refcheck.SELECT,
-        })
+            })
+        except urllib.error.HTTPError as e:
+            failed += 1
+            print(f"::warning::OpenAlex search failed for {kw!r}: HTTP {e.code}")
+            sections.append(f"## {md_text(kw.replace(chr(34), ''))}\n\nThis search failed today (OpenAlex HTTP {e.code}); the next digest searches again.\n")
+            continue
         entries = []
         for w in (data or {}).get("results", []):
             rec = refcheck._from_openalex(w)
@@ -91,6 +99,9 @@ def main() -> int:
         total += len(entries)
         sections.append(f"## {md_text(kw.replace(chr(34), ''))}\n\n" + ("\n".join(entries) if entries else "Nothing new.") + "\n")
 
+    if failed == len(cfg["keywords"]):
+        print("::error::Every OpenAlex search failed, so no digest was written. Try again later.")
+        return 1
     OUT.mkdir(exist_ok=True)
     page = OUT / f"{today.isoformat()}.md"
     nice = today.strftime("%d %b %Y").lstrip("0")
