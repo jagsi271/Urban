@@ -1,0 +1,38 @@
+name: Probe phase 5 sources
+on: push
+permissions: {contents: read}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: probe
+        run: |
+          set +e
+          UA="CampusCityResearchWorkspace/1.0 (academic research; GitHub Actions)"
+          h(){ echo "=== $1"; curl -sSL -A "$UA" -m 60 "$1" -o /tmp/b -w "HTTP %{http_code} size %{size_download} final %{url_effective}\n"; head -c ${2:-1500} /tmp/b | sed 's/<[^>]*>/ /g' | tr -s ' \n' | head -c ${2:-1500}; echo; }
+          hd(){ echo "=== HEAD $1"; curl -sSIL -A "$UA" -m 60 "$1" | grep -iE "^(HTTP|content-length|location|content-type)"; }
+          G=https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL
+          h $G/ 3000
+          h $G/GHS_BUILT_S_GLOBE_R2023A/ 3000
+          h $G/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_3ss/ 2000
+          h $G/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_3ss/V1-0/ 2000
+          h $G/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2020_GLOBE_R2023A_4326_3ss/V1-0/tiles/ 3000
+          h $G/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100/V1-0/tiles/ 1500
+          hd https://ghsl.jrc.ec.europa.eu/download/GHSL_data_4326_shapefile.zip
+          hd https://ghsl.jrc.ec.europa.eu/download/GHSL_data_54009_shapefile.zip
+          h https://eogdata.mines.edu/nighttime_light/annual/v22/ 2000
+          h https://eogdata.mines.edu/nighttime_light/annual/v22/2022/ 2000
+          hd https://eogdata.mines.edu/nighttime_light/annual/v22/2022/VNL_v22_npp-j01_2022_global_vcmslcfg_c202303062300.average_masked.dat.tif.gz
+          h https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5000/VNP46A4/2022/ 800
+          h "https://api.figshare.com/v2/articles/9828827/files?page_size=100" 4000
+          curl -sSL -A "$UA" -m 120 https://download.geofabrik.de/index-v1-nogeom.json -o /tmp/gf.json
+          python3 - <<'PY'
+          import json
+          d=json.load(open('/tmp/gf.json'))
+          want=['great-britain','england','west-yorkshire','oxfordshire','cambridgeshire','us/pennsylvania','us/california','us/michigan','pennsylvania','california','michigan','south-korea','china','gcc-states','australia','south-africa','kenya','nigeria','united-kingdom']
+          for f in d['features']:
+              p=f['properties']
+              if p['id'] in want:
+                  print(p['id'], p.get('parent'), p['urls'].get('pbf'))
+          PY
+          for u in north-america/us/pennsylvania asia/south-korea asia/china asia/gcc-states australia-oceania/australia africa/south-africa africa/kenya africa/nigeria europe/united-kingdom/england/west-yorkshire europe/united-kingdom/england/oxfordshire europe/united-kingdom/england/cambridgeshire north-america/us/california/norcal north-america/us/michigan; do hd https://download.geofabrik.de/$u-latest.osm.pbf; done
