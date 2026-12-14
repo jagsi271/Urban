@@ -96,19 +96,26 @@ def merge(parts_dir: Path) -> None:
     print("Merged countries:", ", ".join(done) or "none")
 
 
-def export_tier2(dest: Path) -> None:
+def export_tier2(dest: Path, only: str = "") -> None:
+    """Export Tier 2 lists. With `only` (comma list of country codes), export just those,
+    so a run for a few countries never overwrites the others with older copies."""
     dest.mkdir(parents=True, exist_ok=True)
+    keep = {c.strip().upper() for c in only.split(",") if c.strip()}
     for f in OUT.glob("tier2_*.csv"):
-        (dest / f.name).write_bytes(f.read_bytes())
+        if not keep or f.stem.split("_", 1)[1].upper() in keep:
+            (dest / f.name).write_bytes(f.read_bytes())
     meta = json.loads((OUT / "atlas_meta.json").read_text()) if (OUT / "atlas_meta.json").exists() else {}
-    (dest / "tier2_meta.json").write_text(json.dumps(meta.get("tier2") or {}, ensure_ascii=False), encoding="utf-8")
+    t2 = meta.get("tier2") or {}
+    if keep:
+        t2 = {k: v for k, v in t2.items() if k.upper() in keep}
+    (dest / "tier2_meta.json").write_text(json.dumps(t2, ensure_ascii=False), encoding="utf-8")
 
 
 if __name__ == "__main__":
     if len(sys.argv) >= 4 and sys.argv[1] == "export":
         export(sys.argv[2].upper(), Path(sys.argv[3]))
     elif len(sys.argv) >= 3 and sys.argv[1] == "export-tier2":
-        export_tier2(Path(sys.argv[2]))
+        export_tier2(Path(sys.argv[2]), sys.argv[3] if len(sys.argv) >= 4 else "")
     elif len(sys.argv) >= 3 and sys.argv[1] == "merge":
         merge(Path(sys.argv[2]))
     else:

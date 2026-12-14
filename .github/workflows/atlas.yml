@@ -96,7 +96,7 @@ jobs:
           else
             python scripts/tier2_wikidata.py
           fi
-      - run: python scripts/atlas_parts.py export-tier2 parts/tier2
+      - run: python scripts/atlas_parts.py export-tier2 parts/tier2 "${{ inputs.country }}"
       - uses: actions/upload-artifact@v4
         with:
           name: part-tier2
@@ -108,7 +108,12 @@ jobs:
     if: always()
     runs-on: ubuntu-latest
     steps:
+      # Start from the newest main, not the commit this run was queued on, so a run that
+      # waited behind another one does not undo its results.
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -117,27 +122,25 @@ jobs:
         with:
           pattern: part-*
           path: parts
-      - name: Merge the countries
+      - name: Merge, check and commit (redone on top of main if main moved meanwhile)
         run: |
           for d in parts/part-*; do mv "$d" "parts/${d#parts/part-}"; done
           ls parts
-          python scripts/atlas_parts.py merge parts
-          python scripts/build_sites.py
-      - name: Check file sizes
-        run: python scripts/check_repo.py
-      - name: Commit the new numbers
-        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/derived/
-          if git diff --cached --quiet; then
-            echo "No changes."
-            echo "CHANGED=0" >> "$GITHUB_ENV"
-          else
-            git commit -m "Atlas data: rebuild ($(date -u +%Y-%m-%d))"
-            for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
-            echo "CHANGED=1" >> "$GITHUB_ENV"
-          fi
+          echo "CHANGED=0" >> "$GITHUB_ENV"
+          for i in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python scripts/atlas_parts.py merge parts
+            python scripts/build_sites.py
+            python scripts/check_repo.py
+            git add data/derived/
+            if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+            git commit -qm "Atlas data: rebuild ($(date -u +%Y-%m-%d))"
+            if git push origin HEAD:main; then echo "CHANGED=1" >> "$GITHUB_ENV"; exit 0; fi
+            sleep 15
+          done
+          echo "Could not push the merged numbers after 4 tries."; exit 1
       - name: Rebuild the site
         if: env.CHANGED == '1'
         env:
