@@ -102,11 +102,12 @@ Only India has an institution layer from Wikidata so far (`tier2_wikidata: true`
 The **Literature** workflow copies your Zotero library once a day (06:00 India time). It waits
 until two repository secrets exist:
 
-1. Sign in at zotero.org and open **Settings → Security** (zotero.org/settings/security, also
-   reachable as zotero.org/settings/keys). Under **Applications**, the line "Your user ID for use in
-   API calls is ……" gives your **user ID** (a number).
+1. Sign in at zotero.org and open **Settings → Security** (zotero.org/settings/security). In the
+   **Applications** section, the line "Your user ID for use in API calls is ……" gives your
+   **user ID** (a number, not your user name).
 2. On the same page choose **Create new private key**. Name it "Campus & City", tick
-   **Allow library access** only, leave notes and write access off, and save. Copy the key.
+   **Allow library access** only, leave notes and write access off, and choose **Save Key**. Copy the
+   key straight away.
 3. In this repo on GitHub: **Settings → Secrets and variables → Actions → New repository secret**.
    Add `ZOTERO_USER_ID` (the number) and `ZOTERO_API_KEY` (the key).
 4. Open **Actions → Literature → Run workflow** to sync now, or wait for the next morning.

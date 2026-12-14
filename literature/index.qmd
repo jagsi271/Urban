@@ -52,7 +52,7 @@ and its details come from there, not from a hand-typed list.
 
 **To import it into Zotero:** download `seed-list.ris`, then in Zotero choose **File → Import…**,
 pick the file and tick "Place imported collections and items into new collection". Importing a file
-needs the Zotero desktop app, so do this step on a computer; the items then sync to Zotero on the tablet.
+needs the Zotero desktop app, so do this step on a computer; the items then sync to your Zotero account.
 The candidates and their check results are in `config/seed_candidates.yaml` and
 `data/derived/seed_check.csv`.
 
