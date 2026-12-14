@@ -24,13 +24,12 @@ of each phase.
   about 450 m, each with its source in the file). Seven stay marked approximate on the map
   because no clear match turned up: Delhi University Arts Faculty, Mukherjee Nagar,
   Knowledge Park II, the Gurugram placeholder, Landmark City (Kota), Ashok Rajpath (Patna)
-  and Manipal (MAHE). Phase 5 did the same for the 20 points outside India: 11 are confirmed
+  and Manipal (MAHE). Phase 5 did the same for the 20 points outside India: 13 are confirmed
   within about 460 m of a matching OpenStreetMap feature (none moved, so the satellite figures
-  stay valid). Seven stay approximate because the name search found nothing clear: Dubai
-  International Academic City, Carlton (Melbourne), Camperdown and Kensington (Sydney), Oxford and
-  Cambridge city centres, and UC Berkeley Southside; better name patterns are in `sites.yaml` for
-  the next atlas run. The two China points (Xiaoguwei island, Songjiang University Town) are still
-  approximate; the China count run is described under "Not working yet" if it did not land.
+  stay valid). Seven stay approximate because no clear match turned up: Dubai International
+  Academic City (the nearest feature of that name is 1.6 km away), Carlton (Melbourne),
+  Camperdown and Kensington (Sydney), Cambridge city centre, and the two China points (Xiaoguwei
+  island, Songjiang University Town).
 - **Areas still to define:** the Gurugram education belt and the Bengaluru focus area have
   placeholder points only.
 - **Founding dates:** no year is checked yet. Case pages and the comparison table show the

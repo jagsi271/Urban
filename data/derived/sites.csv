@@ -22,7 +22,7 @@ kharagpur,Kharagpur,1,college-town,Kharagpur,West Bengal,IN,India,Indian Institu
 pilani,Pilani,1,college-town,Pilani,Rajasthan,IN,India,Birla Institute of Technology and Science Pilani,institute,,True,cases/pilani.html,1
 leeds-headingley,Leeds – Headingley,1,student-housing-market,Leeds,England,GB,Europe,University of Leeds; Leeds Beckett University,university,,True,cases/leeds-headingley.html,1
 philadelphia-university-city,Philadelphia – University City,1,university-district,Philadelphia,Pennsylvania,US,North America,University of Pennsylvania; Drexel University,university,,True,cases/philadelphia-university-city.html,1
-berkeley,Berkeley,1,college-town,Berkeley,California,US,North America,University of California Berkeley,university,,False,cases/berkeley.html,1
+berkeley,Berkeley,1,college-town,Berkeley,California,US,North America,University of California Berkeley,university,,True,cases/berkeley.html,1
 ann-arbor,Ann Arbor,1,college-town,Ann Arbor,Michigan,US,North America,University of Michigan,university,,True,cases/ann-arbor.html,1
 oxford-cambridge,Oxford and Cambridge,1,college-town,Oxford; Cambridge,England,GB,Europe,University of Oxford; University of Cambridge,university,,False,cases/oxford-cambridge.html,2
 seoul-sinchon,Seoul – Sinchon,1,university-district,Seoul,Seoul,KR,East Asia,Yonsei University; Sogang University; Ewha Womans University,university,,True,cases/seoul-sinchon.html,1

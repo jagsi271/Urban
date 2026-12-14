@@ -1030,11 +1030,11 @@
     "institutions": "University of California Berkeley",
     "institution_types": "university",
     "earliest_founded": "",
-    "coords_checked": false,
+    "coords_checked": true,
     "case_page": "cases/berkeley.html",
     "anchor_id": "uc-berkeley",
     "anchor_name": "UC Berkeley – Southside",
-    "coords_source": ""
+    "coords_source": "Hand point within about 230 m of the OpenStreetMap neighbourhood node Southside (node/2192288084), 2026-12-14"
    }
   },
   {
@@ -1086,11 +1086,11 @@
     "institutions": "University of Oxford; University of Cambridge",
     "institution_types": "university",
     "earliest_founded": "",
-    "coords_checked": false,
+    "coords_checked": true,
     "case_page": "cases/oxford-cambridge.html",
     "anchor_id": "oxford",
     "anchor_name": "Oxford city centre",
-    "coords_source": ""
+    "coords_source": "Hand point within about 420 m of Carfax Tower (way/311139684) and Oxford Town Hall (relation/12885061) in OpenStreetMap, 2026-12-14"
    }
   },
   {
