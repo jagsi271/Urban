@@ -20,19 +20,19 @@ manipal,Manipal,1,college-town,Manipal,Karnataka,IN,India,Manipal Academy of Hig
 vellore,Vellore,1,college-town,Vellore,Tamil Nadu,IN,India,Vellore Institute of Technology; Christian Medical College Vellore,"college, university",,True,cases/vellore.html,2
 kharagpur,Kharagpur,1,college-town,Kharagpur,West Bengal,IN,India,Indian Institute of Technology Kharagpur,institute,,True,cases/kharagpur.html,1
 pilani,Pilani,1,college-town,Pilani,Rajasthan,IN,India,Birla Institute of Technology and Science Pilani,institute,,True,cases/pilani.html,1
-leeds-headingley,Leeds – Headingley,1,student-housing-market,Leeds,England,GB,Europe,University of Leeds; Leeds Beckett University,university,,False,cases/leeds-headingley.html,1
-philadelphia-university-city,Philadelphia – University City,1,university-district,Philadelphia,Pennsylvania,US,North America,University of Pennsylvania; Drexel University,university,,False,cases/philadelphia-university-city.html,1
+leeds-headingley,Leeds – Headingley,1,student-housing-market,Leeds,England,GB,Europe,University of Leeds; Leeds Beckett University,university,,True,cases/leeds-headingley.html,1
+philadelphia-university-city,Philadelphia – University City,1,university-district,Philadelphia,Pennsylvania,US,North America,University of Pennsylvania; Drexel University,university,,True,cases/philadelphia-university-city.html,1
 berkeley,Berkeley,1,college-town,Berkeley,California,US,North America,University of California Berkeley,university,,False,cases/berkeley.html,1
-ann-arbor,Ann Arbor,1,college-town,Ann Arbor,Michigan,US,North America,University of Michigan,university,,False,cases/ann-arbor.html,1
+ann-arbor,Ann Arbor,1,college-town,Ann Arbor,Michigan,US,North America,University of Michigan,university,,True,cases/ann-arbor.html,1
 oxford-cambridge,Oxford and Cambridge,1,college-town,Oxford; Cambridge,England,GB,Europe,University of Oxford; University of Cambridge,university,,False,cases/oxford-cambridge.html,2
-seoul-sinchon,Seoul – Sinchon,1,university-district,Seoul,Seoul,KR,East Asia,Yonsei University; Sogang University; Ewha Womans University,university,,False,cases/seoul-sinchon.html,1
-seoul-noryangjin,Seoul – Noryangjin exam-prep district,1,exam-prep-district,Seoul,Seoul,KR,East Asia,Civil-service exam cram schools (hagwon),coaching,,False,cases/seoul-noryangjin.html,1
+seoul-sinchon,Seoul – Sinchon,1,university-district,Seoul,Seoul,KR,East Asia,Yonsei University; Sogang University; Ewha Womans University,university,,True,cases/seoul-sinchon.html,1
+seoul-noryangjin,Seoul – Noryangjin exam-prep district,1,exam-prep-district,Seoul,Seoul,KR,East Asia,Civil-service exam cram schools (hagwon),coaching,,True,cases/seoul-noryangjin.html,1
 guangzhou-hemc,Guangzhou Higher Education Mega Centre,1,education-city,Guangzhou,Guangdong,CN,East Asia,,,,False,cases/guangzhou-hemc.html,1
 shanghai-songjiang,Shanghai – Songjiang University Town,1,education-city,Shanghai,Shanghai,CN,East Asia,,,,False,cases/shanghai-songjiang.html,1
-doha-education-city,Doha – Education City,1,branch-campus-zone,Doha,Al Rayyan,QA,Middle East,,,,False,cases/doha-education-city.html,1
+doha-education-city,Doha – Education City,1,branch-campus-zone,Doha,Al Rayyan,QA,Middle East,,,,True,cases/doha-education-city.html,1
 dubai-knowledge-park,Dubai – Knowledge Park and international branch campuses,1,branch-campus-zone,Dubai,Dubai,AE,Middle East,,,,False,cases/dubai-knowledge-park.html,2
 melbourne-pbsa,Melbourne – purpose-built student accommodation,1,student-housing-market,Melbourne,Victoria,AU,Oceania,University of Melbourne; RMIT University,university,,False,cases/melbourne-pbsa.html,1
 sydney-pbsa,Sydney – purpose-built student accommodation,1,student-housing-market,Sydney,New South Wales,AU,Oceania,University of Sydney; UNSW Sydney,university,,False,cases/sydney-pbsa.html,2
-johannesburg-braamfontein,Johannesburg – Braamfontein,1,university-district,Johannesburg,Gauteng,ZA,Africa,University of the Witwatersrand,university,,False,cases/johannesburg-braamfontein.html,1
-nairobi-university-area,Nairobi university areas,1,university-district,Nairobi,Nairobi,KE,Africa,University of Nairobi; Kenyatta University,university,,False,cases/nairobi-university-area.html,2
-lagos-university-area,Lagos – Akoka and Yaba,1,university-district,Lagos,Lagos,NG,Africa,University of Lagos,university,,False,cases/lagos-university-area.html,1
+johannesburg-braamfontein,Johannesburg – Braamfontein,1,university-district,Johannesburg,Gauteng,ZA,Africa,University of the Witwatersrand,university,,True,cases/johannesburg-braamfontein.html,1
+nairobi-university-area,Nairobi university areas,1,university-district,Nairobi,Nairobi,KE,Africa,University of Nairobi; Kenyatta University,university,,True,cases/nairobi-university-area.html,2
+lagos-university-area,Lagos – Akoka and Yaba,1,university-district,Lagos,Lagos,NG,Africa,University of Lagos,university,,True,cases/lagos-university-area.html,1

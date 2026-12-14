@@ -339,7 +339,7 @@ sites:
     country: GB
     world_region: Europe
     anchors:
-      - {id: headingley, name: "Headingley", lat: 53.8200, lon: -1.5770}
+      - {id: headingley, name: "Headingley", lat: 53.8200, lon: -1.5770, coords_checked: true, coords_source: "Hand point within about 110 m of OpenStreetMap features named after Headingley (way/177826752, Headingley Parish Hall), 2026-12-14"}
     institutions:
       - {name: University of Leeds, type: university, wikidata: "", founded: "", founded_source: ""}
       - {name: Leeds Beckett University, type: university, wikidata: "", founded: "", founded_source: ""}
@@ -354,7 +354,7 @@ sites:
     country: US
     world_region: North America
     anchors:
-      - {id: university-city, name: "University City", lat: 39.9525, lon: -75.1930}
+      - {id: university-city, name: "University City", lat: 39.9525, lon: -75.1930, coords_checked: true, coords_source: "Hand point within about 460 m of the OpenStreetMap neighbourhood node University City (node/158610931), 2026-12-14"}
     institutions:
       - {name: University of Pennsylvania, type: university, wikidata: "", founded: "", founded_source: ""}
       - {name: Drexel University, type: university, wikidata: "", founded: "", founded_source: ""}
@@ -368,7 +368,7 @@ sites:
     country: US
     world_region: North America
     anchors:
-      - {id: uc-berkeley, name: "UC Berkeley – Southside", lat: 37.8690, lon: -122.2590}
+      - {id: uc-berkeley, name: "UC Berkeley – Southside", lat: 37.8690, lon: -122.2590, osm_name: "University of California, Berkeley|UC Berkeley|Southside"}
     institutions:
       - {name: University of California Berkeley, type: university, wikidata: "", founded: "", founded_source: ""}
 
@@ -381,7 +381,7 @@ sites:
     country: US
     world_region: North America
     anchors:
-      - {id: umich-central, name: "University of Michigan, Central Campus", lat: 42.2780, lon: -83.7380}
+      - {id: umich-central, name: "University of Michigan, Central Campus", lat: 42.2780, lon: -83.7380, coords_checked: true, coords_source: "Hand point within about 260 m of the OpenStreetMap University of Michigan campus (relation/3990210), 2026-12-14"}
     institutions:
       - {name: University of Michigan, type: university, wikidata: "", founded: "", founded_source: ""}
 
@@ -394,8 +394,8 @@ sites:
     country: GB
     world_region: Europe
     anchors:
-      - {id: oxford, name: "Oxford city centre", lat: 51.7550, lon: -1.2545}
-      - {id: cambridge, name: "Cambridge city centre", lat: 52.2045, lon: 0.1180}
+      - {id: oxford, name: "Oxford city centre", lat: 51.7550, lon: -1.2545, osm_name: "Carfax|Oxford Town Hall"}
+      - {id: cambridge, name: "Cambridge city centre", lat: 52.2045, lon: 0.1180, osm_name: "Market Hill|Guildhall"}
     institutions:
       - {name: University of Oxford, type: university, wikidata: "", founded: "", founded_source: ""}
       - {name: University of Cambridge, type: university, wikidata: "", founded: "", founded_source: ""}
@@ -409,7 +409,7 @@ sites:
     country: KR
     world_region: East Asia
     anchors:
-      - {id: sinchon, name: "Sinchon", lat: 37.5560, lon: 126.9370}
+      - {id: sinchon, name: "Sinchon", lat: 37.5560, lon: 126.9370, coords_checked: true, coords_source: "Hand point within about 60 m of Sinchon subway station in OpenStreetMap (node/357961749), 2026-12-14"}
     institutions:
       - {name: Yonsei University, type: university, wikidata: "", founded: "", founded_source: ""}
       - {name: Sogang University, type: university, wikidata: "", founded: "", founded_source: ""}
@@ -424,7 +424,7 @@ sites:
     country: KR
     world_region: East Asia
     anchors:
-      - {id: noryangjin, name: "Noryangjin", lat: 37.5135, lon: 126.9425}
+      - {id: noryangjin, name: "Noryangjin", lat: 37.5135, lon: 126.9425, coords_checked: true, coords_source: "Hand point within about 90 m of the OpenStreetMap place node Noryangjin (node/9485597747) and Noryangjin station, 2026-12-14"}
     institutions:
       - {name: Civil-service exam cram schools (hagwon), type: coaching, wikidata: "", founded: "", founded_source: ""}
 
@@ -461,7 +461,7 @@ sites:
     country: QA
     world_region: Middle East
     anchors:
-      - {id: education-city, name: "Education City", lat: 25.3150, lon: 51.4400}
+      - {id: education-city, name: "Education City", lat: 25.3150, lon: 51.4400, coords_checked: true, coords_source: "Hand point within about 170 m of the Education City Student Center in OpenStreetMap (relation/9494589), 2026-12-14"}
     institutions: []
 
   - id: dubai-knowledge-park
@@ -473,8 +473,8 @@ sites:
     country: AE
     world_region: Middle East
     anchors:
-      - {id: knowledge-park, name: "Dubai Knowledge Park", lat: 25.1000, lon: 55.1630}
-      - {id: academic-city, name: "Dubai International Academic City", lat: 25.1300, lon: 55.4200}
+      - {id: knowledge-park, name: "Dubai Knowledge Park", lat: 25.1000, lon: 55.1630, coords_checked: true, coords_source: "Hand point within about 350 m of the OpenStreetMap neighbourhood node Dubai Knowledge Park (node/13264966064), 2026-12-14"}
+      - {id: academic-city, name: "Dubai International Academic City", lat: 25.1300, lon: 55.4200, osm_name: "Academic City"}
     institutions: []
 
   - id: melbourne-pbsa
@@ -486,7 +486,7 @@ sites:
     country: AU
     world_region: Oceania
     anchors:
-      - {id: carlton-cbd-north, name: "Carlton – CBD north", lat: -37.8030, lon: 144.9630}
+      - {id: carlton-cbd-north, name: "Carlton – CBD north", lat: -37.8030, lon: 144.9630, osm_name: "Carlton"}
     institutions:
       - {name: University of Melbourne, type: university, wikidata: "", founded: "", founded_source: ""}
       - {name: RMIT University, type: university, wikidata: "", founded: "", founded_source: ""}
@@ -500,7 +500,7 @@ sites:
     country: AU
     world_region: Oceania
     anchors:
-      - {id: camperdown, name: "Camperdown – Redfern", lat: -33.8890, lon: 151.1900}
+      - {id: camperdown, name: "Camperdown – Redfern", lat: -33.8890, lon: 151.1900, osm_name: "Camperdown"}
       - {id: kensington, name: "Kensington", lat: -33.9170, lon: 151.2310}
     institutions:
       - {name: University of Sydney, type: university, wikidata: "", founded: "", founded_source: ""}
@@ -515,7 +515,7 @@ sites:
     country: ZA
     world_region: Africa
     anchors:
-      - {id: braamfontein, name: "Braamfontein", lat: -26.1930, lon: 28.0330}
+      - {id: braamfontein, name: "Braamfontein", lat: -26.1930, lon: 28.0330, coords_checked: true, coords_source: "Hand point within about 320 m of the OpenStreetMap suburb node Braamfontein (node/262695470), 2026-12-14"}
     institutions:
       - {name: University of the Witwatersrand, type: university, wikidata: "", founded: "", founded_source: ""}
 
@@ -528,8 +528,8 @@ sites:
     country: KE
     world_region: Africa
     anchors:
-      - {id: uon-main, name: "University of Nairobi, main campus", lat: -1.2795, lon: 36.8165}
-      - {id: kenyatta-university, name: "Kenyatta University, Kahawa", lat: -1.1815, lon: 36.9310}
+      - {id: uon-main, name: "University of Nairobi, main campus", lat: -1.2795, lon: 36.8165, coords_checked: true, coords_source: "Hand point within about 75 m of the University of Nairobi main campus in OpenStreetMap (way/1009835733), 2026-12-14"}
+      - {id: kenyatta-university, name: "Kenyatta University, Kahawa", lat: -1.1815, lon: 36.9310, coords_checked: true, coords_source: "Hand point within about 180 m of the OpenStreetMap node Kenyatta University (node/10080433217), 2026-12-14"}
     institutions:
       - {name: University of Nairobi, type: university, wikidata: "", founded: "", founded_source: ""}
       - {name: Kenyatta University, type: university, wikidata: "", founded: "", founded_source: ""}
@@ -543,6 +543,6 @@ sites:
     country: NG
     world_region: Africa
     anchors:
-      - {id: unilag-akoka, name: "University of Lagos, Akoka", lat: 6.5160, lon: 3.3900}
+      - {id: unilag-akoka, name: "University of Lagos, Akoka", lat: 6.5160, lon: 3.3900, coords_checked: true, coords_source: "Hand point within about 120 m of University of Lagos grounds in OpenStreetMap (way/1065041126) and about 480 m from the campus outline's reference point (way/539288366), 2026-12-14"}
     institutions:
       - {name: University of Lagos, type: university, wikidata: "", founded: "", founded_source: ""}
