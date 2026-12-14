@@ -106,7 +106,7 @@
       const vals = radii.flatMap((r) => Object.values(series[r]));
       const W = 600, H = 230, L0 = 44, R0 = 12, T0 = 26, B0 = 30;
       const x0 = years[0], x1 = years[years.length - 1];
-      const ymax = Math.max(1, ...vals) * 1.1;
+      const ymax = opts.ymax || Math.max(1, ...vals) * 1.1;
       const X = (y) => L0 + ((y - x0) / Math.max(1, x1 - x0)) * (W - L0 - R0);
       const Y = (v) => H - B0 - (v / ymax) * (H - T0 - B0);
       let g = `<text x="${L0}" y="16" class="cc-title">${esc(title)}</text>`;
@@ -133,14 +133,18 @@
         pts.forEach(([y, v]) => (g += `<circle cx="${X(y).toFixed(1)}" cy="${Y(v).toFixed(1)}" r="2.2" fill="${COLORS[r] || "#555"}"><title>${ringName(r)}, ${y}: ${v}${unit}</title></circle>`));
       });
       const legend = radii.map((r) => `<span class="cc-key"><span style="background:${COLORS[r] || "#555"}"></span>${ringName(r)}</span>`).join("");
-      el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" class="case-chart" role="img" aria-label="${esc(title)}">${g}</svg><p class="cc-legend">${legend}</p>`;
+      el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" class="case-chart" role="img" aria-label="${esc(title)}">${g}</svg><p class="cc-legend">${legend}</p>` +
+        (opts.note && opts.note(vals) ? `<p class="case-note">${esc(opts.note(vals))}</p>` : "");
     }
     function drawChange(i) {
       if (!cb || !hasChange) return;
       const ch = s.anchors[i].change || {};
       chart(document.getElementById("case-chart-built"), "Built-up share of the ring (%)", ch.built_pct || {}, "%", { projectedFrom: CM.ghsl_projected_from });
       chart(document.getElementById("case-chart-light"), "Night light (0 to 63)", ch.light_mean || {}, "",
-        { marker: CM.lights_viirs_from, markerLabel: "VIIRS" });
+        { marker: CM.lights_viirs_from, markerLabel: "VIIRS", ymax: 66,
+          note: (v) => (v.length && v.filter((x) => x >= 60).length / v.length > 0.5
+            ? "Most values here are at or near 63, the top of the scale, so this area was already as bright as the series can record. The chart cannot show growth here; the built-up chart is the better guide."
+            : "") });
       const rows = [];
       [["built_pct", "Built-up %"], ["light_mean", "Night light"]].forEach(([k, label]) => {
         const ser = ch[k] || {};
