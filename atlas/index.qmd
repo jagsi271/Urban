@@ -10,9 +10,9 @@ include-in-header:
 ---
 
 Tap a point to draw rings at 500 m, 1 km and 2 km and see what OpenStreetMap shows inside
-each ring. Blue points are Tier 1 case-study sites and grey points are Tier 2 atlas sites,
-both from `config/sites.yaml`. The green layer (switch it on at the top right) holds Indian
-institutions that have an AISHE code and a precise location on Wikidata.
+each ring. Blue points are the Tier 1 case-study sites from `config/sites.yaml`. Tier 2 is the
+green layer (switch it on at the top right): Indian institutions that have an AISHE code and a
+precise location on Wikidata. A site added to `config/sites.yaml` with `tier: 2` shows in grey.
 
 ::: {.callout-note appearance="simple"}
 **What the counts mean.** Each number is how many mapped features fall inside the ring. A

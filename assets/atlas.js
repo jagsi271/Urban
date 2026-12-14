@@ -30,11 +30,11 @@
   const canvas = L.canvas({ padding: 0.3 });
   const ringLayer = L.layerGroup().addTo(map);
   const layers = { 1: L.layerGroup().addTo(map), 2: L.layerGroup().addTo(map), inst: L.layerGroup() };
-  L.control
+  const layerControl = L.control
     .layers(null, {
       "Tier 1 case-study sites": layers[1],
-      "Tier 2 atlas sites": layers[2],
-      "Indian institutions (Wikidata, AISHE-coded)": layers.inst,
+      "Tier 2 sites from sites.yaml": layers[2],
+      "Tier 2: Indian institutions (Wikidata, AISHE-coded)": layers.inst,
     }, { collapsed: window.innerWidth < 700 })
     .addTo(map);
   L.control.scale({ metric: true, imperial: false }).addTo(map);
@@ -149,6 +149,8 @@
           .addTo(layers.inst);
       });
 
+      // Hide the sites.yaml Tier 2 entry while no site in the file is Tier 2.
+      if (layers[2].getLayers().length === 0) layerControl.removeLayer(layers[2]);
       showMeta(meta);
       buildTable(rows, C);
       window.__atlasFocus = (lat, lon) => {
@@ -197,11 +199,11 @@
     const fill = (sel, key, split) => {
       if (!sel) return;
       const vals = new Set();
-      rows.forEach((r) => (split ? splitVals(r[key]) : [r[key]]).forEach((v) => v !== "" && v != null && vals.add(String(v))));
+      rows.forEach((r) => (split ? splitVals(r[key]) : [r[key]]).forEach((v) => v !== "" && v != null && !/^Q\d+$/.test(v) && vals.add(String(v))));
       [...vals].sort().forEach((v) => sel.add(new Option(v, v)));
     };
     fill(filters.country, "country");
-    fill(filters.city, "city");
+    fill(filters.city, "city", true);
     fill(filters.kind, "kind");
     fill(filters.type, "type", true);
     fill(filters.tier, "tier");
