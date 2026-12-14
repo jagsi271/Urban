@@ -5,6 +5,7 @@ listing:
   contents:
     - "*.qmd"
     - "!index.qmd"
+    - "!compare.qmd"
   type: table
   fields: [title, city, country, last_updated]
   field-display-names:
@@ -18,5 +19,9 @@ Each Tier 1 site gets a page from the case-study template: location and atlas me
 institution history, a timeline of urban change, governance and regulation, key literature,
 open questions and your notes. Facts appear only with a citation.
 
-<span class="badge-phase">Phase 4</span> The pages and the comparison page are built in phase 4.
-The full site list is in `config/sites.yaml`.
+**[Compare all Tier 1 sites](compare.qmd)** on the same indicators, filtered by country, city,
+kind of area, institution type and founding year.
+
+The map, atlas counts and founding years on each page fill in automatically. The rest of each
+page is yours to write. To add a Tier 1 site, add it to `config/sites.yaml` with `tier: 1`; its
+page is created on the next build (see the README).

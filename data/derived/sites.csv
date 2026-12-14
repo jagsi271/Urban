@@ -1,38 +1,38 @@
 site_id,site_name,tier,kind,city,region,country,world_region,institutions,institution_types,earliest_founded,coords_checked,case_page,anchors
-delhi-north-campus,North Campus – Kamla Nagar – Hudson Lane,1,university-district,Delhi,Delhi,IN,Delhi,University of Delhi (North Campus),university,,False,,3
-delhi-munirka-ber-sarai,Munirka – Ber Sarai – Katwaria Sarai,1,university-district,Delhi,Delhi,IN,Delhi,Jawaharlal Nehru University; Indian Institute of Technology Delhi,"institute, university",,True,,3
-delhi-mukherjee-nagar,Mukherjee Nagar,1,coaching-hub,Delhi,Delhi,IN,Delhi,Civil-services coaching cluster,coaching,,False,,1
-delhi-old-rajinder-nagar,Old Rajinder Nagar,1,coaching-hub,Delhi,Delhi,IN,Delhi,Civil-services coaching cluster,coaching,,True,,1
-delhi-laxmi-nagar,Laxmi Nagar,1,coaching-hub,Delhi,Delhi,IN,Delhi,"Commerce, CA and computer coaching cluster",coaching,,True,,1
-greater-noida-knowledge-park,Noida and Greater Noida Knowledge Park,1,knowledge-park,Greater Noida,Uttar Pradesh,IN,India,,,,False,,2
-sonipat-education-city,Sonipat Education City,1,education-city,Sonipat,Haryana,IN,India,Ashoka University; O.P. Jindal Global University,university,,True,,1
-gurugram-education-belt,Gurugram education belt,1,education-city,Gurugram,Haryana,IN,India,,,,False,,1
-ahmedabad-cept-iima,"Ahmedabad – CEPT, IIM-A and Gujarat University area",1,university-district,Ahmedabad,Gujarat,IN,India,CEPT University; Indian Institute of Management Ahmedabad; Gujarat University,"institute, university",,True,,3
-gandhinagar-education-cluster,Gandhinagar education cluster,1,education-city,Gandhinagar,Gujarat,IN,India,Indian Institute of Technology Gandhinagar; Pandit Deendayal Energy University,"institute, university",,True,,2
-kota-coaching,Kota coaching hub,1,coaching-hub,Kota,Rajasthan,IN,India,Engineering and medical entrance coaching cluster,coaching,,False,,2
-pune-kothrud-university,Pune – Kothrud and university area,1,university-district,Pune,Maharashtra,IN,India,Savitribai Phule Pune University,university,,True,,2
-bengaluru,Bengaluru (focus area to be chosen),1,university-district,Bengaluru,Karnataka,IN,India,Indian Institute of Science; Bangalore University,"institute, university",,True,,2
-hyderabad-gachibowli,Hyderabad – Gachibowli university belt,1,university-district,Hyderabad,Telangana,IN,India,University of Hyderabad; International Institute of Information Technology Hyderabad,"institute, university",,True,,2
-prayagraj-coaching,Prayagraj coaching areas,1,coaching-hub,Prayagraj,Uttar Pradesh,IN,India,University of Allahabad,university,,True,,1
-patna-coaching,Patna coaching areas,1,coaching-hub,Patna,Bihar,IN,India,Patna University,university,,False,,1
-indore-coaching,Indore coaching hub,1,coaching-hub,Indore,Madhya Pradesh,IN,India,,,,True,,1
-manipal,Manipal,1,college-town,Manipal,Karnataka,IN,India,Manipal Academy of Higher Education,university,,False,,1
-vellore,Vellore,1,college-town,Vellore,Tamil Nadu,IN,India,Vellore Institute of Technology; Christian Medical College Vellore,"college, university",,True,,2
-kharagpur,Kharagpur,1,college-town,Kharagpur,West Bengal,IN,India,Indian Institute of Technology Kharagpur,institute,,True,,1
-pilani,Pilani,1,college-town,Pilani,Rajasthan,IN,India,Birla Institute of Technology and Science Pilani,institute,,True,,1
-leeds-headingley,Leeds – Headingley,1,student-housing-market,Leeds,England,GB,Europe,University of Leeds; Leeds Beckett University,university,,False,,1
-philadelphia-university-city,Philadelphia – University City,1,university-district,Philadelphia,Pennsylvania,US,North America,University of Pennsylvania; Drexel University,university,,False,,1
-berkeley,Berkeley,1,college-town,Berkeley,California,US,North America,University of California Berkeley,university,,False,,1
-ann-arbor,Ann Arbor,1,college-town,Ann Arbor,Michigan,US,North America,University of Michigan,university,,False,,1
-oxford-cambridge,Oxford and Cambridge,1,college-town,Oxford; Cambridge,England,GB,Europe,University of Oxford; University of Cambridge,university,,False,,2
-seoul-sinchon,Seoul – Sinchon,1,university-district,Seoul,Seoul,KR,East Asia,Yonsei University; Sogang University; Ewha Womans University,university,,False,,1
-seoul-noryangjin,Seoul – Noryangjin exam-prep district,1,exam-prep-district,Seoul,Seoul,KR,East Asia,Civil-service exam cram schools (hagwon),coaching,,False,,1
-guangzhou-hemc,Guangzhou Higher Education Mega Centre,1,education-city,Guangzhou,Guangdong,CN,East Asia,,,,False,,1
-shanghai-songjiang,Shanghai – Songjiang University Town,1,education-city,Shanghai,Shanghai,CN,East Asia,,,,False,,1
-doha-education-city,Doha – Education City,1,branch-campus-zone,Doha,Al Rayyan,QA,Middle East,,,,False,,1
-dubai-knowledge-park,Dubai – Knowledge Park and international branch campuses,1,branch-campus-zone,Dubai,Dubai,AE,Middle East,,,,False,,2
-melbourne-pbsa,Melbourne – purpose-built student accommodation,1,student-housing-market,Melbourne,Victoria,AU,Oceania,University of Melbourne; RMIT University,university,,False,,1
-sydney-pbsa,Sydney – purpose-built student accommodation,1,student-housing-market,Sydney,New South Wales,AU,Oceania,University of Sydney; UNSW Sydney,university,,False,,2
-johannesburg-braamfontein,Johannesburg – Braamfontein,1,university-district,Johannesburg,Gauteng,ZA,Africa,University of the Witwatersrand,university,,False,,1
-nairobi-university-area,Nairobi university areas,1,university-district,Nairobi,Nairobi,KE,Africa,University of Nairobi; Kenyatta University,university,,False,,2
-lagos-university-area,Lagos – Akoka and Yaba,1,university-district,Lagos,Lagos,NG,Africa,University of Lagos,university,,False,,1
+delhi-north-campus,North Campus – Kamla Nagar – Hudson Lane,1,university-district,Delhi,Delhi,IN,Delhi,University of Delhi (North Campus),university,,False,cases/delhi-north-campus.html,3
+delhi-munirka-ber-sarai,Munirka – Ber Sarai – Katwaria Sarai,1,university-district,Delhi,Delhi,IN,Delhi,Jawaharlal Nehru University; Indian Institute of Technology Delhi,"institute, university",,True,cases/delhi-munirka-ber-sarai.html,3
+delhi-mukherjee-nagar,Mukherjee Nagar,1,coaching-hub,Delhi,Delhi,IN,Delhi,Civil-services coaching cluster,coaching,,False,cases/delhi-mukherjee-nagar.html,1
+delhi-old-rajinder-nagar,Old Rajinder Nagar,1,coaching-hub,Delhi,Delhi,IN,Delhi,Civil-services coaching cluster,coaching,,True,cases/delhi-old-rajinder-nagar.html,1
+delhi-laxmi-nagar,Laxmi Nagar,1,coaching-hub,Delhi,Delhi,IN,Delhi,"Commerce, CA and computer coaching cluster",coaching,,True,cases/delhi-laxmi-nagar.html,1
+greater-noida-knowledge-park,Noida and Greater Noida Knowledge Park,1,knowledge-park,Greater Noida,Uttar Pradesh,IN,India,,,,False,cases/greater-noida-knowledge-park.html,2
+sonipat-education-city,Sonipat Education City,1,education-city,Sonipat,Haryana,IN,India,Ashoka University; O.P. Jindal Global University,university,,True,cases/sonipat-education-city.html,1
+gurugram-education-belt,Gurugram education belt,1,education-city,Gurugram,Haryana,IN,India,,,,False,cases/gurugram-education-belt.html,1
+ahmedabad-cept-iima,"Ahmedabad – CEPT, IIM-A and Gujarat University area",1,university-district,Ahmedabad,Gujarat,IN,India,CEPT University; Indian Institute of Management Ahmedabad; Gujarat University,"institute, university",,True,cases/ahmedabad-cept-iima.html,3
+gandhinagar-education-cluster,Gandhinagar education cluster,1,education-city,Gandhinagar,Gujarat,IN,India,Indian Institute of Technology Gandhinagar; Pandit Deendayal Energy University,"institute, university",,True,cases/gandhinagar-education-cluster.html,2
+kota-coaching,Kota coaching hub,1,coaching-hub,Kota,Rajasthan,IN,India,Engineering and medical entrance coaching cluster,coaching,,False,cases/kota-coaching.html,2
+pune-kothrud-university,Pune – Kothrud and university area,1,university-district,Pune,Maharashtra,IN,India,Savitribai Phule Pune University,university,,True,cases/pune-kothrud-university.html,2
+bengaluru,Bengaluru (focus area to be chosen),1,university-district,Bengaluru,Karnataka,IN,India,Indian Institute of Science; Bangalore University,"institute, university",,True,cases/bengaluru.html,2
+hyderabad-gachibowli,Hyderabad – Gachibowli university belt,1,university-district,Hyderabad,Telangana,IN,India,University of Hyderabad; International Institute of Information Technology Hyderabad,"institute, university",,True,cases/hyderabad-gachibowli.html,2
+prayagraj-coaching,Prayagraj coaching areas,1,coaching-hub,Prayagraj,Uttar Pradesh,IN,India,University of Allahabad,university,,True,cases/prayagraj-coaching.html,1
+patna-coaching,Patna coaching areas,1,coaching-hub,Patna,Bihar,IN,India,Patna University,university,,False,cases/patna-coaching.html,1
+indore-coaching,Indore coaching hub,1,coaching-hub,Indore,Madhya Pradesh,IN,India,,,,True,cases/indore-coaching.html,1
+manipal,Manipal,1,college-town,Manipal,Karnataka,IN,India,Manipal Academy of Higher Education,university,,False,cases/manipal.html,1
+vellore,Vellore,1,college-town,Vellore,Tamil Nadu,IN,India,Vellore Institute of Technology; Christian Medical College Vellore,"college, university",,True,cases/vellore.html,2
+kharagpur,Kharagpur,1,college-town,Kharagpur,West Bengal,IN,India,Indian Institute of Technology Kharagpur,institute,,True,cases/kharagpur.html,1
+pilani,Pilani,1,college-town,Pilani,Rajasthan,IN,India,Birla Institute of Technology and Science Pilani,institute,,True,cases/pilani.html,1
+leeds-headingley,Leeds – Headingley,1,student-housing-market,Leeds,England,GB,Europe,University of Leeds; Leeds Beckett University,university,,False,cases/leeds-headingley.html,1
+philadelphia-university-city,Philadelphia – University City,1,university-district,Philadelphia,Pennsylvania,US,North America,University of Pennsylvania; Drexel University,university,,False,cases/philadelphia-university-city.html,1
+berkeley,Berkeley,1,college-town,Berkeley,California,US,North America,University of California Berkeley,university,,False,cases/berkeley.html,1
+ann-arbor,Ann Arbor,1,college-town,Ann Arbor,Michigan,US,North America,University of Michigan,university,,False,cases/ann-arbor.html,1
+oxford-cambridge,Oxford and Cambridge,1,college-town,Oxford; Cambridge,England,GB,Europe,University of Oxford; University of Cambridge,university,,False,cases/oxford-cambridge.html,2
+seoul-sinchon,Seoul – Sinchon,1,university-district,Seoul,Seoul,KR,East Asia,Yonsei University; Sogang University; Ewha Womans University,university,,False,cases/seoul-sinchon.html,1
+seoul-noryangjin,Seoul – Noryangjin exam-prep district,1,exam-prep-district,Seoul,Seoul,KR,East Asia,Civil-service exam cram schools (hagwon),coaching,,False,cases/seoul-noryangjin.html,1
+guangzhou-hemc,Guangzhou Higher Education Mega Centre,1,education-city,Guangzhou,Guangdong,CN,East Asia,,,,False,cases/guangzhou-hemc.html,1
+shanghai-songjiang,Shanghai – Songjiang University Town,1,education-city,Shanghai,Shanghai,CN,East Asia,,,,False,cases/shanghai-songjiang.html,1
+doha-education-city,Doha – Education City,1,branch-campus-zone,Doha,Al Rayyan,QA,Middle East,,,,False,cases/doha-education-city.html,1
+dubai-knowledge-park,Dubai – Knowledge Park and international branch campuses,1,branch-campus-zone,Dubai,Dubai,AE,Middle East,,,,False,cases/dubai-knowledge-park.html,2
+melbourne-pbsa,Melbourne – purpose-built student accommodation,1,student-housing-market,Melbourne,Victoria,AU,Oceania,University of Melbourne; RMIT University,university,,False,cases/melbourne-pbsa.html,1
+sydney-pbsa,Sydney – purpose-built student accommodation,1,student-housing-market,Sydney,New South Wales,AU,Oceania,University of Sydney; UNSW Sydney,university,,False,cases/sydney-pbsa.html,2
+johannesburg-braamfontein,Johannesburg – Braamfontein,1,university-district,Johannesburg,Gauteng,ZA,Africa,University of the Witwatersrand,university,,False,cases/johannesburg-braamfontein.html,1
+nairobi-university-area,Nairobi university areas,1,university-district,Nairobi,Nairobi,KE,Africa,University of Nairobi; Kenyatta University,university,,False,cases/nairobi-university-area.html,2
+lagos-university-area,Lagos – Akoka and Yaba,1,university-district,Lagos,Lagos,NG,Africa,University of Lagos,university,,False,cases/lagos-university-area.html,1

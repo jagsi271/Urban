@@ -92,6 +92,54 @@ def write_institutions(sites: list[dict]) -> None:
                                             "wikidata", "wikidata_inception", "wikidata_note", "wikidata_match"])
         wr.writeheader()
         wr.writerows(rows)
+    return rows
+
+
+COUNT_FIELDS = ["student_housing", "eateries", "stationery_photocopy", "libraries_reading_rooms", "coaching",
+                "transit_stops", "landuse_residential_pct", "landuse_commercial_pct"]
+
+
+def write_case_data(sites: list[dict], site_rows: list[dict], inst_rows: list[dict]) -> None:
+    """data/derived/case_data.json: everything the case pages and the comparison page show,
+    in one small file (anchors, their atlas counts, institutions, data dates)."""
+    counts: dict[str, dict] = {}
+    cfile = OUT / "atlas_counts.csv"
+    if cfile.exists():
+        with cfile.open(encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                if r.get("point_type") != "anchor":
+                    continue
+                vals = {}
+                for k in COUNT_FIELDS:
+                    try:
+                        vals[k] = float(r[k]) if "pct" in k else int(float(r[k]))
+                    except (KeyError, ValueError):
+                        vals[k] = None
+                counts.setdefault(r["point_id"], {})[r["radius_m"]] = vals
+    meta = {}
+    mfile = OUT / "atlas_meta.json"
+    if mfile.exists():
+        m = json.loads(mfile.read_text(encoding="utf-8"))
+        meta = {c: {"osm_snapshot": v.get("osm_snapshot", ""), "processed_at": v.get("processed_at", "")}
+                for c, v in (m.get("osm") or {}).items()}
+    by_site = {r["site_id"]: r for r in site_rows}
+    out = {"osm": meta, "fields": COUNT_FIELDS, "sites": []}
+    for s in sites:
+        if s.get("tier") != 1:
+            continue
+        r = by_site[s["id"]]
+        out["sites"].append({
+            "id": s["id"], "name": s["name"], "kind": s["kind"], "city": s["city"], "country": s["country"],
+            "world_region": s["world_region"], "case_page": r["case_page"],
+            "anchors": [{
+                "id": a["id"], "name": a.get("name", a["id"]), "lat": float(a["lat"]), "lon": float(a["lon"]),
+                "checked": bool(a.get("coords_checked", s.get("coords_checked"))),
+                "source": a.get("coords_source", ""),
+                "counts": counts.get(f"{s['id']}/{a['id']}", {}),
+            } for a in s["anchors"]],
+            "institutions": [i for i in inst_rows if i["site_id"] == s["id"]],
+        })
+    (OUT / "case_data.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
 def main() -> int:
@@ -145,7 +193,8 @@ def main() -> int:
         w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
         w.writeheader()
         w.writerows(rows)
-    write_institutions(sites)
+    inst_rows = write_institutions(sites)
+    write_case_data(sites, rows, inst_rows)
     print(f"Wrote {len(rows)} sites and {len(features)} anchor points to data/derived/")
     return 0
 

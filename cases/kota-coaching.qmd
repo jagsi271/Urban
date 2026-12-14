@@ -1,0 +1,63 @@
+---
+title: Kota coaching hub
+site_id: kota-coaching
+tier: 1
+city: Kota
+country: IN
+kind: coaching-hub
+themes: []
+regions:
+- India
+last_updated: '2026-12-14'
+draft: false
+---
+
+::: {.callout-note appearance="simple"}
+Every fact on this page needs a source: a citation like `[@smith2019]` (key from the
+bibliography), a footnote, or a link. The quality check warns about fact lines without one.
+Leave a line as `- TODO` until you have a source. The map, the counts and the founding
+years below are filled in automatically; everything else on this page is yours to edit.
+:::
+
+## Location and atlas metrics
+
+<div id="case-atlas" data-site="kota-coaching" data-base="../data/derived/"></div>
+
+## Institutions and founding dates
+
+<div id="case-institutions"></div>
+
+Years marked *unchecked* come from Wikidata and have not been checked. To record a checked
+year, add `founded:` and `founded_source:` to the institution in `config/sites.yaml`.
+
+## Timeline of urban change
+
+- TODO
+
+## Governance and regulation
+
+Zoning, PG and hostel rules, coaching regulations, enforcement.
+
+- January 2024: the Ministry of Education sent the states and union territories the *Guidelines for Registration and Regulation of Coaching Center 2024*, asking them to regulate coaching centres through their own legal framework. The guidelines ask for prior registration, no enrolment below 16 years of age (or only after the secondary school examination), tutors who are at least graduates, no promises of rank or marks, at least one square metre per student in a class, no more than five hours of coaching a day and pro-rata refunds within 10 days; the fines are Rs 25,000 for a first offence and Rs 1,00,000 for a second, then the registration is revoked. Whether and how this state has adopted them: TODO. ([Ministry of Education, guidelines and covering letter of 16 January 2024](https://education.gov.in/sites/upload_files/mhrd/files/document-reports/Guideliens_Coaching_Centres_en.pdf))
+- 23 September 2025: the *Rajasthan Coaching Centres (Control and Regulation) Act, 2025* (Act No. 16 of 2025) received the Governor's assent. It covers centres coaching more than 100 students in a study programme and sets fines of Rs 50,000 for a first violation and Rs 2,00,000 for a second ([Act text, via PRS Legislative Research](https://prsindia.org/files/bills_acts/acts_states/rajasthan/2025/Act16of2025RJ.pdf)). PRS's brief on the Bill as introduced in March 2025 describes registration by a district committee chaired by the District Magistrate and a required counselling system; the Bill went to a select committee, so check these points against the Act ([PRS legislative brief](https://prsindia.org/files/bills_acts/bills_states/rajasthan/2025/Legislative_Brief_Rajasthan_Coaching_Centres_(Control_and_Regulation)_Bill_2025.pdf)).
+- Zoning and land use: TODO
+- PG and hostel rules: TODO
+
+## Key literature
+
+Works to start with, from the checked seed list. They were picked by topic; unless a
+title names this place, they do not study it.
+
+- [@bhorkar2018expansion]
+- [@sujatha2014private]
+- [@bray2017schooling]
+- [@jeffrey2010timepassbook]
+- [@agarwal2009indian]
+
+## Open questions
+
+- 
+
+## My notes
+
+<script src="../assets/case.js"></script>

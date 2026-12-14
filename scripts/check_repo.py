@@ -175,7 +175,7 @@ def check_front_matter(files: list[Path]) -> None:
     }
     for f in files:
         rel = f.relative_to(ROOT).as_posix()
-        if f.suffix not in {".qmd", ".md"} or f.name in {"index.qmd", "README.md"}:
+        if f.suffix not in {".qmd", ".md"} or f.name in {"index.qmd", "README.md"} or rel == "cases/compare.qmd":
             continue
         for prefix, fields in needs.items():
             if rel.startswith(prefix):

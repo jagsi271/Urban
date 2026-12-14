@@ -23,7 +23,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/delhi-north-campus.html",
     "anchor_id": "arts-faculty",
     "anchor_name": "University of Delhi, Arts Faculty",
     "coords_source": ""
@@ -51,7 +51,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/delhi-north-campus.html",
     "anchor_id": "kamla-nagar",
     "anchor_name": "Kamla Nagar market",
     "coords_source": "OpenStreetMap node/2823928902 (Kamla Nagar), moved 92 m, 2026-12-14"
@@ -79,7 +79,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/delhi-north-campus.html",
     "anchor_id": "hudson-lane",
     "anchor_name": "Hudson Lane",
     "coords_source": "Hand point within about 160 m of an OpenStreetMap feature named after Hudson Lane (node/13511267404), 2026-12-14"
@@ -107,7 +107,7 @@
     "institution_types": "institute, university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/delhi-munirka-ber-sarai.html",
     "anchor_id": "ber-sarai",
     "anchor_name": "Ber Sarai",
     "coords_source": "Hand point within about 220 m of the Ber Sarai residential area in OpenStreetMap (relation/3892888), 2026-12-14"
@@ -135,7 +135,7 @@
     "institution_types": "institute, university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/delhi-munirka-ber-sarai.html",
     "anchor_id": "katwaria-sarai",
     "anchor_name": "Katwaria Sarai",
     "coords_source": "OpenStreetMap node/325491415 (Katwaria Sarai, place=neighbourhood), moved 848 m, 2026-12-14"
@@ -163,7 +163,7 @@
     "institution_types": "institute, university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/delhi-munirka-ber-sarai.html",
     "anchor_id": "munirka",
     "anchor_name": "Munirka village",
     "coords_source": "OpenStreetMap node/2707129357 (Munirka), moved 153 m, 2026-12-14"
@@ -191,7 +191,7 @@
     "institution_types": "coaching",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/delhi-mukherjee-nagar.html",
     "anchor_id": "mukherjee-nagar",
     "anchor_name": "Mukherjee Nagar",
     "coords_source": ""
@@ -219,7 +219,7 @@
     "institution_types": "coaching",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/delhi-old-rajinder-nagar.html",
     "anchor_id": "old-rajinder-nagar",
     "anchor_name": "Old Rajinder Nagar",
     "coords_source": "OpenStreetMap node/2715305647 (Rajendra Nagar, place=suburb), moved 283 m, 2026-12-14"
@@ -247,7 +247,7 @@
     "institution_types": "coaching",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/delhi-laxmi-nagar.html",
     "anchor_id": "laxmi-nagar",
     "anchor_name": "Laxmi Nagar",
     "coords_source": "Hand point within about 10 m of the OpenStreetMap feature named Laxmi Nagar (node/9415047898), 2026-12-14"
@@ -275,7 +275,7 @@
     "institution_types": "",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/greater-noida-knowledge-park.html",
     "anchor_id": "knowledge-park-2",
     "anchor_name": "Knowledge Park II, Greater Noida",
     "coords_source": ""
@@ -303,7 +303,7 @@
     "institution_types": "",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/greater-noida-knowledge-park.html",
     "anchor_id": "noida-sector-62",
     "anchor_name": "Noida Sector 62 institutional area",
     "coords_source": "Hand point within about 270 m of an OpenStreetMap feature named Sector 62 (node/5769516273), 2026-12-14"
@@ -331,7 +331,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/sonipat-education-city.html",
     "anchor_id": "rai-education-city",
     "anchor_name": "Rajiv Gandhi Education City, Rai",
     "coords_source": "Hand point within about 180 m of an OpenStreetMap feature inside Rajiv Gandhi Education City (way/1418186598), 2026-12-14"
@@ -359,7 +359,7 @@
     "institution_types": "",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/gurugram-education-belt.html",
     "anchor_id": "gurugram-placeholder",
     "anchor_name": "Gurugram (area still to be defined)",
     "coords_source": ""
@@ -387,7 +387,7 @@
     "institution_types": "institute, university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/ahmedabad-cept-iima.html",
     "anchor_id": "cept",
     "anchor_name": "CEPT University",
     "coords_source": "OpenStreetMap way/190709072 (CEPT University), moved 260 m, 2026-12-14"
@@ -415,7 +415,7 @@
     "institution_types": "institute, university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/ahmedabad-cept-iima.html",
     "anchor_id": "iim-a",
     "anchor_name": "IIM Ahmedabad (old campus)",
     "coords_source": "Hand point within about 400 m of the centre of the IIM Ahmedabad grounds in OpenStreetMap (relation/16135047), 2026-12-14"
@@ -443,7 +443,7 @@
     "institution_types": "institute, university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/ahmedabad-cept-iima.html",
     "anchor_id": "gujarat-university",
     "anchor_name": "Gujarat University",
     "coords_source": "OpenStreetMap way/328552718 (Gujarat University), moved 138 m, 2026-12-14"
@@ -471,7 +471,7 @@
     "institution_types": "institute, university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/gandhinagar-education-cluster.html",
     "anchor_id": "iit-gandhinagar",
     "anchor_name": "IIT Gandhinagar, Palaj",
     "coords_source": "OpenStreetMap node/5216737197 (IIT Gandhinagar), moved 453 m, 2026-12-14"
@@ -499,7 +499,7 @@
     "institution_types": "institute, university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/gandhinagar-education-cluster.html",
     "anchor_id": "pdeu",
     "anchor_name": "Pandit Deendayal Energy University",
     "coords_source": "OpenStreetMap way/361583948 (Pandit Deendayal Energy University), moved 191 m, 2026-12-14"
@@ -527,7 +527,7 @@
     "institution_types": "coaching",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/kota-coaching.html",
     "anchor_id": "talwandi",
     "anchor_name": "Talwandi",
     "coords_source": "Hand point within about 440 m of a mapped feature named after Talwandi (node/7271430302), 2026-12-14"
@@ -555,7 +555,7 @@
     "institution_types": "coaching",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/kota-coaching.html",
     "anchor_id": "landmark-city",
     "anchor_name": "Landmark City, Kunhari",
     "coords_source": ""
@@ -583,7 +583,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/pune-kothrud-university.html",
     "anchor_id": "kothrud",
     "anchor_name": "Kothrud",
     "coords_source": "Hand point within about 170 m of the Kothrud residential area in OpenStreetMap (way/1428534377), 2026-12-14"
@@ -611,7 +611,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/pune-kothrud-university.html",
     "anchor_id": "sppu",
     "anchor_name": "Savitribai Phule Pune University",
     "coords_source": "OpenStreetMap way/995138926 (Savitribai Phule Pune University), moved 205 m, 2026-12-14"
@@ -639,7 +639,7 @@
     "institution_types": "institute, university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/bengaluru.html",
     "anchor_id": "iisc",
     "anchor_name": "Indian Institute of Science",
     "coords_source": "OpenStreetMap relation/9676004 (Indian Institute of Science), moved 93 m, 2026-12-14"
@@ -667,7 +667,7 @@
     "institution_types": "institute, university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/bengaluru.html",
     "anchor_id": "jnanabharathi",
     "anchor_name": "Bangalore University, Jnanabharathi",
     "coords_source": "OpenStreetMap relation/14073160 (Bangalore University), moved 665 m, 2026-12-14"
@@ -695,7 +695,7 @@
     "institution_types": "institute, university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/hyderabad-gachibowli.html",
     "anchor_id": "uoh",
     "anchor_name": "University of Hyderabad",
     "coords_source": "OpenStreetMap way/277804473 (University of Hyderabad), moved 558 m, 2026-12-14"
@@ -723,7 +723,7 @@
     "institution_types": "institute, university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/hyderabad-gachibowli.html",
     "anchor_id": "iiit-h",
     "anchor_name": "IIIT Hyderabad",
     "coords_source": "Hand point within about 70 m of the IIIT Hyderabad grounds in OpenStreetMap (way/31355320), 2026-12-14"
@@ -751,7 +751,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/prayagraj-coaching.html",
     "anchor_id": "allahabad-university-katra",
     "anchor_name": "University of Allahabad – Katra",
     "coords_source": "Hand point within about 300 m of the University of Allahabad in OpenStreetMap (node/11694516272), 2026-12-14"
@@ -779,7 +779,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/patna-coaching.html",
     "anchor_id": "ashok-rajpath",
     "anchor_name": "Patna University – Ashok Rajpath",
     "coords_source": ""
@@ -807,7 +807,7 @@
     "institution_types": "",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/indore-coaching.html",
     "anchor_id": "bhawarkua",
     "anchor_name": "Bhawarkua",
     "coords_source": "Hand point within about 80 m of Bhanwarkuan Square in OpenStreetMap (node/6051053901), 2026-12-14"
@@ -835,7 +835,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/manipal.html",
     "anchor_id": "mahe",
     "anchor_name": "Manipal Academy of Higher Education",
     "coords_source": ""
@@ -863,7 +863,7 @@
     "institution_types": "college, university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/vellore.html",
     "anchor_id": "vit",
     "anchor_name": "VIT, Katpadi",
     "coords_source": "Hand point within about 100 m of the OpenStreetMap feature named VIT (node/10219868365), 2026-12-14"
@@ -891,7 +891,7 @@
     "institution_types": "college, university",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/vellore.html",
     "anchor_id": "cmc",
     "anchor_name": "Christian Medical College",
     "coords_source": "Hand point within about 30 m of Christian Medical College Hospital in OpenStreetMap (way/120272987), 2026-12-14"
@@ -919,7 +919,7 @@
     "institution_types": "institute",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/kharagpur.html",
     "anchor_id": "iit-kgp",
     "anchor_name": "IIT Kharagpur",
     "coords_source": "OpenStreetMap way/1481028088 (Old Building IIT Kharagpur), moved 720 m, 2026-12-14"
@@ -947,7 +947,7 @@
     "institution_types": "institute",
     "earliest_founded": "",
     "coords_checked": true,
-    "case_page": "",
+    "case_page": "cases/pilani.html",
     "anchor_id": "bits",
     "anchor_name": "BITS Pilani",
     "coords_source": "Hand point within about 270 m of the BITS Pilani library in OpenStreetMap (way/360851311), 2026-12-14"
@@ -975,7 +975,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/leeds-headingley.html",
     "anchor_id": "headingley",
     "anchor_name": "Headingley",
     "coords_source": ""
@@ -1003,7 +1003,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/philadelphia-university-city.html",
     "anchor_id": "university-city",
     "anchor_name": "University City",
     "coords_source": ""
@@ -1031,7 +1031,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/berkeley.html",
     "anchor_id": "uc-berkeley",
     "anchor_name": "UC Berkeley – Southside",
     "coords_source": ""
@@ -1059,7 +1059,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/ann-arbor.html",
     "anchor_id": "umich-central",
     "anchor_name": "University of Michigan, Central Campus",
     "coords_source": ""
@@ -1087,7 +1087,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/oxford-cambridge.html",
     "anchor_id": "oxford",
     "anchor_name": "Oxford city centre",
     "coords_source": ""
@@ -1115,7 +1115,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/oxford-cambridge.html",
     "anchor_id": "cambridge",
     "anchor_name": "Cambridge city centre",
     "coords_source": ""
@@ -1143,7 +1143,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/seoul-sinchon.html",
     "anchor_id": "sinchon",
     "anchor_name": "Sinchon",
     "coords_source": ""
@@ -1171,7 +1171,7 @@
     "institution_types": "coaching",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/seoul-noryangjin.html",
     "anchor_id": "noryangjin",
     "anchor_name": "Noryangjin",
     "coords_source": ""
@@ -1199,7 +1199,7 @@
     "institution_types": "",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/guangzhou-hemc.html",
     "anchor_id": "xiaoguwei",
     "anchor_name": "Xiaoguwei island",
     "coords_source": ""
@@ -1227,7 +1227,7 @@
     "institution_types": "",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/shanghai-songjiang.html",
     "anchor_id": "songjiang-university-town",
     "anchor_name": "Songjiang University Town",
     "coords_source": ""
@@ -1255,7 +1255,7 @@
     "institution_types": "",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/doha-education-city.html",
     "anchor_id": "education-city",
     "anchor_name": "Education City",
     "coords_source": ""
@@ -1283,7 +1283,7 @@
     "institution_types": "",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/dubai-knowledge-park.html",
     "anchor_id": "knowledge-park",
     "anchor_name": "Dubai Knowledge Park",
     "coords_source": ""
@@ -1311,7 +1311,7 @@
     "institution_types": "",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/dubai-knowledge-park.html",
     "anchor_id": "academic-city",
     "anchor_name": "Dubai International Academic City",
     "coords_source": ""
@@ -1339,7 +1339,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/melbourne-pbsa.html",
     "anchor_id": "carlton-cbd-north",
     "anchor_name": "Carlton – CBD north",
     "coords_source": ""
@@ -1367,7 +1367,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/sydney-pbsa.html",
     "anchor_id": "camperdown",
     "anchor_name": "Camperdown – Redfern",
     "coords_source": ""
@@ -1395,7 +1395,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/sydney-pbsa.html",
     "anchor_id": "kensington",
     "anchor_name": "Kensington",
     "coords_source": ""
@@ -1423,7 +1423,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/johannesburg-braamfontein.html",
     "anchor_id": "braamfontein",
     "anchor_name": "Braamfontein",
     "coords_source": ""
@@ -1451,7 +1451,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/nairobi-university-area.html",
     "anchor_id": "uon-main",
     "anchor_name": "University of Nairobi, main campus",
     "coords_source": ""
@@ -1479,7 +1479,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/nairobi-university-area.html",
     "anchor_id": "kenyatta-university",
     "anchor_name": "Kenyatta University, Kahawa",
     "coords_source": ""
@@ -1507,7 +1507,7 @@
     "institution_types": "university",
     "earliest_founded": "",
     "coords_checked": false,
-    "case_page": "",
+    "case_page": "cases/lagos-university-area.html",
     "anchor_id": "unilag-akoka",
     "anchor_name": "University of Lagos, Akoka",
     "coords_source": ""

@@ -31,7 +31,11 @@ website:
       - text: Atlas
         href: atlas/index.qmd
       - text: Cases
-        href: cases/index.qmd
+        menu:
+          - text: Case studies
+            href: cases/index.qmd
+          - text: Comparison
+            href: cases/compare.qmd
       - text: Data
         href: data-catalogue/index.qmd
       - text: Literature

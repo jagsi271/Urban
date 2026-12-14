@@ -1,0 +1,59 @@
+---
+title: Sydney – purpose-built student accommodation
+site_id: sydney-pbsa
+tier: 1
+city: Sydney
+country: AU
+kind: student-housing-market
+themes: []
+regions:
+- Oceania
+last_updated: '2026-12-14'
+draft: false
+---
+
+::: {.callout-note appearance="simple"}
+Every fact on this page needs a source: a citation like `[@smith2019]` (key from the
+bibliography), a footnote, or a link. The quality check warns about fact lines without one.
+Leave a line as `- TODO` until you have a source. The map, the counts and the founding
+years below are filled in automatically; everything else on this page is yours to edit.
+:::
+
+## Location and atlas metrics
+
+<div id="case-atlas" data-site="sydney-pbsa" data-base="../data/derived/"></div>
+
+## Institutions and founding dates
+
+<div id="case-institutions"></div>
+
+Years marked *unchecked* come from Wikidata and have not been checked. To record a checked
+year, add `founded:` and `founded_source:` to the institution in `config/sites.yaml`.
+
+## Timeline of urban change
+
+- TODO
+
+## Governance and regulation
+
+Zoning, PG and hostel rules, coaching regulations, enforcement.
+
+- Zoning and land use: TODO
+- PG and hostel rules: TODO
+
+## Key literature
+
+Works to start with, from the checked seed list. They were picked by topic; unless a
+title names this place, they do not study it.
+
+- [@reynolds2020geographies]
+- [@kinton2018frontiers]
+- [@hubbard2009geographies]
+
+## Open questions
+
+- 
+
+## My notes
+
+<script src="../assets/case.js"></script>

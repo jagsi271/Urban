@@ -1,0 +1,49 @@
+---
+title: "Comparison"
+subtitle: "All Tier 1 sites on the same indicators"
+page-layout: full
+---
+
+Each row is one Tier 1 site. Counts are OpenStreetMap features within the chosen distance of
+the site's points, averaged across its points. Tap a column heading to sort.
+
+::: {.cmp-controls}
+<label>Distance <select id="cmp-radius"><option value="500">500 m</option><option value="1000" selected>1 km</option><option value="2000">2 km</option></select></label>
+<label>Country <select id="cmp-country"><option value="">All</option></select></label>
+<label>City <select id="cmp-city"><option value="">All</option></select></label>
+<label>Kind of area <select id="cmp-kind"><option value="">All</option></select></label>
+<label>Institution type <select id="cmp-itype"><option value="">All</option></select></label>
+<label>Founded from <input id="cmp-from" type="number" inputmode="numeric" placeholder="year" style="width:6em"></label>
+<label>to <input id="cmp-to" type="number" inputmode="numeric" placeholder="year" style="width:6em"></label>
+<label>Search <input id="cmp-search" type="search" placeholder="name, city or institution"></label>
+:::
+
+<p id="cmp-count" class="small"></p>
+
+<div class="table-responsive">
+<table id="cmp-table" class="table table-sm table-hover" data-base="../data/derived/">
+<thead><tr>
+<th data-k="name">Site</th><th data-k="city">City</th><th data-k="country">Country</th>
+<th data-k="kind">Kind</th><th data-k="founded">Founded</th><th data-k="points">Points checked</th>
+<th data-k="student_housing">Housing</th><th data-k="eateries">Food</th>
+<th data-k="stationery_photocopy">Print</th><th data-k="libraries_reading_rooms">Library</th>
+<th data-k="coaching">Coaching</th><th data-k="transit_stops">Transit</th>
+<th data-k="landuse_residential_pct">Resid. %</th><th data-k="landuse_commercial_pct">Comm. %</th>
+</tr></thead>
+<tbody><tr><td colspan="14">Loading…</td></tr></tbody>
+</table>
+</div>
+
+<p id="cmp-dates" class="small"></p>
+
+- **Founded** is the earliest founding year among the site's institutions. A year with \* comes
+  from Wikidata and has not been checked; checked years (with a source) are set in
+  `config/sites.yaml` and replace it.
+- **Points checked** counts the site's map points that have been checked against a map.
+  Unchecked points are approximate, so their counts are too.
+- Counts for sites outside India arrive with the international atlas in phase 5; until then
+  those cells show –.
+- What each category counts, and the limits of OpenStreetMap, are on the
+  [atlas page](../atlas/index.qmd#data-and-coverage).
+
+<script src="../assets/compare.js"></script>

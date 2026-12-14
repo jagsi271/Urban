@@ -12,7 +12,7 @@ of each phase.
 | 1 | Skeleton site, templates, `sites.yaml`, deploy, basic checks | Done |
 | 2 | Data catalogue and India atlas | Done |
 | 3 | Literature sync, weekly radar, theory map | Done (Zotero waits for your key) |
-| 4 | Tier 1 case studies and comparison page | Not started |
+| 4 | Tier 1 case studies and comparison page | Done (pages are skeletons for you to fill) |
 | 5 | International atlas and change-over-time layers | Not started |
 | 6 | Glossary and methods kit | Not started |
 
@@ -27,7 +27,22 @@ of each phase.
   and Manipal (MAHE). The 20 points outside India are checked in Phase 5.
 - **Areas still to define:** the Gurugram education belt and the Bengaluru focus area have
   placeholder points only.
-- **Founding dates:** left empty until each can be filled with a citation (phase 4).
+- **Founding dates:** no year is checked yet. Case pages and the comparison table show the
+  Wikidata year, marked *unchecked*, for 40 institutions matched by name (each match needs a
+  look). No match was found for IIIT Hyderabad. Coaching centres have no founding year, and
+  seven Tier 1 sites list no institution yet (Greater Noida, Gurugram, Indore, Guangzhou,
+  Shanghai Songjiang, Doha, Dubai), so they show no year. Wikidata gives two dates for some
+  (Pune, Bangalore University, Nairobi); the earlier is shown.
+- **Case pages:** 37 pages created from the template. Only these facts are filled, each with a
+  link: the Ministry of Education's 2024 coaching guidelines (on the seven Indian coaching-hub
+  pages; whether each state adopted them is still open), the Rajasthan coaching Act 2025 (Kota;
+  some details come from PRS's brief on the Bill, not the Act, and are flagged), and the July
+  2024 Old Rajinder Nagar basement deaths and the High Court's CBI transfer (from Scroll's
+  reports). Timelines, zoning and PG rules are all TODO.
+- **Key literature on case pages:** works from the checked seed list chosen by topic. Most do
+  not study that site; the page says so.
+- **Comparison table:** counts are averages across a site's points; sites outside India show –
+  until phase 5.
 - **Feature groups found by name:** PGs, reading rooms, photocopy shops and coaching centres
   are partly found by words in their names (English only), so counts are approximate.
   The "hostel" tag also includes backpacker hostels.

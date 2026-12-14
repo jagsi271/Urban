@@ -151,6 +151,24 @@ now and then. To turn a paused workflow back on: **Actions** tab → choose **We
 **Literature**) in the list on the left → **Enable workflow**, then **Run workflow** once.
 Any edit you commit, even a small one from the tablet, counts as activity.
 
+### Case-study pages
+
+Each Tier 1 site in `config/sites.yaml` has a page at `cases/<site-id>.qmd`.
+
+- **Editing a page:** open it in the GitHub app or on github.com, tap the pencil, write, commit.
+  Everything under *Timeline*, *Governance and regulation*, *Key literature*, *Open questions*
+  and *My notes* is yours. Every fact needs a citation, footnote or link; leave `- TODO` until
+  you have one.
+- **Map, counts and founding years** are filled in automatically from the atlas and Wikidata
+  each time the site is built. Don't type them into the page.
+- **A checked founding year:** in `config/sites.yaml`, give the institution `founded: 1922` and
+  `founded_source: "https://…"`. It replaces the unchecked Wikidata year on the page and in the
+  comparison table. If Wikidata matched the wrong item, set `wikidata: Q…` to the right one.
+- **A new Tier 1 site:** add it to `config/sites.yaml` with `tier: 1` and commit. The Institutions
+  workflow then creates its page from the template and looks up founding years; existing pages
+  are never overwritten. (On a computer: `python3 scripts/new_case_pages.py`.)
+- **The comparison page** (`cases/compare.qmd`) needs no editing; it lists every Tier 1 site.
+
 ### Citing
 
 Pages cite with `[@key]`, where `key` is an entry in `references/references.bib`. That file is
