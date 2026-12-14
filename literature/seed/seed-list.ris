@@ -17,18 +17,14 @@ KW  - seed-list
 N1  - Citation key: smith2007studentification. Checked against Crossref.
 ER  - 
 
-TY  - CHAP
-TI  - ‘Studentification ication’: the gentrification factory?
-PY  - 2004
-T2  - Gentrification in a Global Context
-SP  - 83
-EP  - 100
-PB  - Routledge
-DO  - 10.4324/9780203392089-10
-UR  - https://doi.org/10.4324/9780203392089-10
+TY  - JOUR
+AU  - Smith, Darren P.
+TI  - 'Studentification': the gentrification factory?
+PY  - 2005
+UR  - https://openalex.org/W1507682365
 KW  - studentification
 KW  - seed-list
-N1  - Citation key: smith2005gentrification. Checked against Crossref.
+N1  - Citation key: smith2005gentrification. Checked against OpenAlex.
 ER  - 
 
 TY  - JOUR
@@ -533,21 +529,16 @@ KW  - seed-list
 N1  - Citation key: goddard2014universities. Checked against Crossref.
 ER  - 
 
-TY  - JOUR
-TI  - The University as urban developer: case studies and analysis
-PY  - 2006
-JO  - Choice Reviews Online
-VL  - 43
-IS  - 07
-SP  - 43
-EP  - 4104
-PB  - American Library Association
-DO  - 10.5860/choice.43-4104
-UR  - https://doi.org/10.5860/choice.43-4104
+TY  - BOOK
+AU  - Perry, David C.
+AU  - Wiewel, Wim
+TI  - The University as Urban Developer: Case Studies and Analysis: Case Studies and Analysis
+PY  - 2005
+UR  - https://openalex.org/W2895374173
 KW  - anchor-institutions
 KW  - land-use-change
 KW  - seed-list
-N1  - Citation key: perry2005university. Checked against Crossref.
+N1  - Citation key: perry2005university. Checked against OpenAlex.
 ER  - 
 
 TY  - CHAP
@@ -879,39 +870,39 @@ N1  - Citation key: florida2002rise. Checked against OpenAlex.
 ER  - 
 
 TY  - JOUR
-AU  - Starr, Paul
-AU  - Saxenian, Annalee
-TI  - Regional Advantage: Culture and Competition in Silicon Valley and Route 128.
+AU  - Chandler, Alfred D.
+AU  - Saxenian, AnnaLee
+TI  - Regional Advantage: Culture and Competition in Silicon Valley and Route 128
 PY  - 1995
-JO  - Contemporary Sociology
-VL  - 24
-IS  - 3
-SP  - 381
-PB  - SAGE Publications
-DO  - 10.2307/2076522
-UR  - https://doi.org/10.2307/2076522
+JO  - The New England Quarterly
+VL  - 68
+IS  - 1
+SP  - 153
+PB  - JSTOR
+DO  - 10.2307/365972
+UR  - https://doi.org/10.2307/365972
 KW  - education-cities-knowledge-parks
 KW  - seed-list
 N1  - Citation key: saxenian1994regional. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
-AU  - Kenney, Martin
+AU  - Kenney, Martin F.
 AU  - Massey, Doreen
 AU  - Quintas, Paul
 AU  - Wield, David
 TI  - High Tech Fantasies: Science Parks in Society, Science and Space.
 PY  - 1993
-JO  - Contemporary Sociology
+JO  - Contemporary Sociology A Journal of Reviews
 VL  - 22
 IS  - 3
 SP  - 428
-PB  - SAGE Publications
+PB  - SAGE Publishing
 DO  - 10.2307/2074551
 UR  - https://doi.org/10.2307/2074551
 KW  - education-cities-knowledge-parks
 KW  - seed-list
-N1  - Citation key: massey1992high. Checked against Crossref.
+N1  - Citation key: massey1992high. Checked against OpenAlex.
 ER  - 
 
 TY  - GEN
@@ -960,14 +951,16 @@ N1  - Citation key: knight2011education. Checked against Crossref.
 ER  - 
 
 TY  - BOOK
-TI  - International Education Hubs
-PY  - 2014
-PB  - Springer Netherlands
+AU  - Knight, Jane
+TI  - International Education Hubs: Student, Talent, Knowledge-Innovation Models
+PY  - 2013
+JO  - Springer eBooks
+PB  - Springer Nature
 DO  - 10.1007/978-94-007-7025-6
 UR  - https://doi.org/10.1007/978-94-007-7025-6
 KW  - education-cities-knowledge-parks
 KW  - seed-list
-N1  - Citation key: knight2014international. Checked against Crossref.
+N1  - Citation key: knight2014international. Checked against OpenAlex.
 ER  - 
 
 TY  - JOUR
@@ -1307,17 +1300,19 @@ KW  - seed-list
 N1  - Citation key: stevenson1992shadow. Checked against Crossref.
 ER  - 
 
-TY  - CHAP
-TI  - Out of the shadows: The global intensification of supplementary education
+TY  - BOOK
+AU  - Aurini, Janice
+AU  - Davies, Scott
+AU  - Dierkes, Julian
+TI  - Out of the Shadows: The Global Intensification of Supplementary Education
 PY  - 2013
-T2  - International Perspectives on Education and Society
-SP  - iii
-PB  - Emerald Group Publishing Limited
-DO  - 10.1108/s1479-3679(2013)0000022018
-UR  - https://doi.org/10.1108/s1479-3679(2013)0000022018
+JO  - Emerald Group Publishing Limited eBooks
+PB  - Emerald Publishing Limited
+DO  - 10.1108/s1479-3679(2013)22
+UR  - https://doi.org/10.1108/s1479-3679(2013)22
 KW  - coaching-economy
 KW  - seed-list
-N1  - Citation key: aurini2013out. Checked against Crossref.
+N1  - Citation key: aurini2013out. Checked against OpenAlex.
 ER  - 
 
 TY  - JOUR
@@ -1750,22 +1745,6 @@ UR  - https://openalex.org/W1516080007
 KW  - urban-theory
 KW  - seed-list
 N1  - Citation key: lefebvre1996writings. Checked against OpenAlex.
-ER  - 
-
-TY  - JOUR
-TI  - The right to the city: social justice and the fight for public space
-PY  - 2003
-JO  - Choice Reviews Online
-VL  - 41
-IS  - 04
-SP  - 41
-EP  - 2502
-PB  - American Library Association
-DO  - 10.5860/choice.41-2502
-UR  - https://doi.org/10.5860/choice.41-2502
-KW  - urban-theory
-KW  - seed-list
-N1  - Citation key: mitchell2003right. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
