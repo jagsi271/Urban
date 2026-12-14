@@ -31,7 +31,7 @@
     if (hasCounts) {
       const opts = s.anchors.map((a, i) => `<option value="${i}">${esc(a.name)}</option>`).join("");
       html += `<p class="case-pick">${s.anchors.length > 1 ? `<label>Point <select id="case-anchor">${opts}</select></label>` : ""}</p>` +
-        '<div class="table-wrap"><table class="case-counts"><thead><tr><th>Within</th><th>500 m</th><th>1 km</th><th>2 km</th></tr></thead><tbody id="case-tbody"></tbody></table></div>' +
+        '<div class="table-wrap"><table class="case-counts table table-sm"><thead><tr><th>Within</th><th>500 m</th><th>1 km</th><th>2 km</th></tr></thead><tbody id="case-tbody"></tbody></table></div>' +
         `<p class="case-note" id="case-note"></p>` +
         `<p class="case-note">OpenStreetMap data as of ${esc(when(osm && osm.osm_snapshot))}. A low number can mean "not mapped" rather than "not there"; see the <a href="../atlas/index.html#data-and-coverage">atlas notes</a>.</p>`;
     } else {
@@ -44,6 +44,9 @@
       L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
         maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       }).addTo(map);
+      // Fit the view first (circles need a map view before they can be drawn).
+      const b = L.latLngBounds(s.anchors.map((a) => L.latLng(a.lat, a.lon).toBounds(2 * RINGS[RINGS.length - 1])).flatMap((x) => [x.getSouthWest(), x.getNorthEast()]));
+      map.fitBounds(b, { padding: [10, 10] });
       const g = L.featureGroup().addTo(map);
       s.anchors.forEach((a) => {
         RINGS.forEach((r) => L.circle([a.lat, a.lon], { radius: r, color: "#2563eb", weight: 1, fill: false, dashArray: r === 2000 ? "4 4" : null }).addTo(g));
@@ -51,7 +54,6 @@
           .bindPopup(`<strong>${esc(a.name)}</strong><br>${a.checked ? esc(a.source || "Point checked") : "Approximate point, not yet checked against a map"}`)
           .addTo(g);
       });
-      map.fitBounds(g.getBounds(), { padding: [10, 10] });
       L.control.scale({ metric: true, imperial: false }).addTo(map);
     } catch (e) {
       const m = document.getElementById("case-map");
@@ -85,7 +87,7 @@
         return `<tr><td>${esc(i.institution)}</td><td>${esc(i.type)}</td><td>${checked}</td><td>${wd}</td></tr>`;
       }).join("");
       ib.innerHTML = rows
-        ? `<div class="table-wrap"><table class="case-inst"><thead><tr><th>Institution</th><th>Type</th><th>Founded (checked)</th><th>Wikidata year</th></tr></thead><tbody>${rows}</tbody></table></div>`
+        ? `<div class="table-wrap"><table class="case-inst table table-sm"><thead><tr><th>Institution</th><th>Type</th><th>Founded (checked)</th><th>Wikidata year</th></tr></thead><tbody>${rows}</tbody></table></div>`
         : "<p>No institutions listed in <code>config/sites.yaml</code> yet.</p>";
     }
   }).catch((e) => { box.innerHTML = `<p>The site data could not be loaded (${esc(e && e.message)}).</p>`; });
