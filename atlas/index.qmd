@@ -77,4 +77,4 @@ and is unchecked; for sites it fills in as founding dates are added with sources
 (the counts file is a derived database under the same licence); institution list from
 Wikidata, CC0; extracts by Geofabrik GmbH. See the [data catalogue](../data-catalogue/index.qmd).
 
-<script src="../assets/atlas.js"></script>
+<script src="../assets/atlas.js?v=5"></script>

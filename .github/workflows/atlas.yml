@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       country:
-        description: "Only this country (ISO code, e.g. IN). Leave empty for all."
+        description: "Only these countries (ISO codes separated by commas, e.g. IN or GB,US). Leave empty for all."
         required: false
         default: ""
   schedule:
@@ -26,7 +26,7 @@ concurrency:
 jobs:
   atlas:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,7 +42,14 @@ jobs:
       - name: Tier 2 institutions from Wikidata
         # If Wikidata is down, keep last month's list and carry on.
         continue-on-error: true
-        run: python scripts/tier2_wikidata.py
+        env:
+          COUNTRY: ${{ inputs.country }}
+        run: |
+          if [ -n "$COUNTRY" ]; then
+            python scripts/tier2_wikidata.py --country "$COUNTRY"
+          else
+            python scripts/tier2_wikidata.py
+          fi
       - name: OpenStreetMap ring counts
         env:
           COUNTRY: ${{ inputs.country }}

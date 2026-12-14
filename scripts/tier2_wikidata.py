@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Tier 2 atlas points: higher-education institutions with coordinates on Wikidata.
 
-For each country in config/atlas.yaml with `tier2_wikidata: true`, this asks the Wikidata
-Query Service for institutions that carry an AISHE code (property P6392) and a coordinate
-(P625), and writes
+For each country in config/atlas.yaml, `tier2_wikidata` says which institutions to take:
+  aishe       (India) institutions that carry an AISHE code (property P6392) and a coordinate (P625)
+  near_tier1  higher-education institutions (Q38723 and subclasses) with a coordinate, within
+              tier2.near_tier1_radius_km of any Tier 1 point of that country in config/sites.yaml
+and writes
 
   data/derived/tier2_<CC>.csv      one row per institution, with a `usable` flag
 
@@ -34,8 +36,26 @@ ENDPOINT = "https://query.wikidata.org/sparql"
 USER_AGENT = "CampusCityResearchWorkspace/1.0 (academic research; GitHub Actions)"
 
 # Wikidata item ids of the countries we can query by AISHE code. AISHE is Indian, so only
-# India uses it; other countries are added in phase 5 with their own identifiers.
+# India uses it; other countries use the near_tier1 query below.
 COUNTRY_QIDS = {"IN": "Q668"}
+
+QUERY_NEAR = """
+SELECT ?item ?itemLabel ?aishe ?lat ?lon ?prec ?inception ?typeLabel ?adminLabel WHERE {
+  SERVICE wikibase:around {
+    ?item wdt:P625 ?loc .
+    bd:serviceParam wikibase:center "Point(%(lon)f %(lat)f)"^^geo:wktLiteral ;
+                    wikibase:radius "%(km)s" .
+  }
+  ?item wdt:P31/wdt:P279* wd:Q38723 .
+  ?item p:P625/psv:P625 ?cv .
+  ?cv wikibase:geoLatitude ?lat ; wikibase:geoLongitude ?lon .
+  OPTIONAL { ?cv wikibase:geoPrecision ?prec . }
+  OPTIONAL { ?item wdt:P571 ?inception . }
+  OPTIONAL { ?item wdt:P31 ?type . }
+  OPTIONAL { ?item wdt:P131 ?admin . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul,zh,ko,ar".  }
+}
+"""
 
 QUERY_AISHE = """
 SELECT ?item ?itemLabel ?aishe ?lat ?lon ?prec ?inception ?typeLabel ?adminLabel WHERE {
@@ -95,15 +115,36 @@ def main() -> int:
     need_aishe = bool(t2.get("require_aishe_code", True))
     OUT.mkdir(parents=True, exist_ok=True)
 
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--country", help="ISO code, or several separated by commas (default: all)")
+    args = ap.parse_args()
+    only = {c.strip().upper() for c in args.country.split(",")} if args.country else None
+    near_km = float(t2.get("near_tier1_radius_km", 15))
+    sites = yaml.safe_load((ROOT / "config" / "sites.yaml").read_text(encoding="utf-8")).get("sites") or []
+
     for cc, c in (cfg.get("countries") or {}).items():
-        if not c.get("tier2_wikidata"):
+        mode = c.get("tier2_wikidata")
+        if mode is True:
+            mode = "aishe" if cc == "IN" else "near_tier1"
+        if not mode or (only and cc not in only):
             continue
-        if need_aishe and cc != "IN":
-            print(f"{cc}: require_aishe_code is on but AISHE is India-only; skipping")
-            continue
-        q = QUERY_AISHE if need_aishe else QUERY_ALL % {"country": COUNTRY_QIDS[cc]}
-        print(f"{cc}: querying Wikidata ...")
-        rows = sparql(q)
+        if mode == "aishe":
+            if cc != "IN":
+                print(f"{cc}: AISHE codes are India-only; use near_tier1 for this country")
+                continue
+            print(f"{cc}: querying Wikidata ...")
+            rows = sparql(QUERY_AISHE if need_aishe else QUERY_ALL % {"country": COUNTRY_QIDS[cc]})
+            selection = "items with an AISHE code (P6392) and a coordinate (P625)" if need_aishe else "higher-education institutions (Q38723 and subclasses) with a coordinate"
+        else:
+            rows = []
+            centres = [(float(a["lat"]), float(a["lon"])) for s_ in sites
+                       if s_.get("country") == cc and s_.get("tier") == 1 for a in (s_.get("anchors") or [])]
+            for lat0, lon0 in centres:
+                print(f"{cc}: querying Wikidata within {near_km:g} km of {lat0:.3f}, {lon0:.3f} ...")
+                rows += sparql(QUERY_NEAR % {"lat": lat0, "lon": lon0, "km": f"{near_km:g}"})
+                time.sleep(2)
+            selection = f"higher-education institutions (Q38723 and subclasses) with a coordinate, within {near_km:g} km of a Tier 1 point"
         items: dict[str, dict] = {}
         for b in rows:
             qid = val(b, "item").rsplit("/", 1)[-1]
@@ -121,6 +162,9 @@ def main() -> int:
                 it["admin"].add(val(b, "adminLabel"))
             if val(b, "inception")[:4].isdigit():
                 it["inception"].add(int(val(b, "inception")[:4]))
+        if not items:
+            print(f"{cc}: no institutions found")
+            continue
 
         # Count how many institutions sit on exactly the same point.
         share = Counter()
@@ -172,7 +216,7 @@ def main() -> int:
         meta = json.loads(meta_path.read_text()) if meta_path.exists() else {}
         meta.setdefault("tier2", {})[cc] = {
             "source": "Wikidata Query Service (CC0)",
-            "selection": "items with an AISHE code (P6392) and a coordinate (P625)" if need_aishe else "higher-education institutions (Q38723 and subclasses) with a coordinate",
+            "selection": selection,
             "pulled_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
             "institutions": len(out),
             "usable_for_counts": n_use,

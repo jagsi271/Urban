@@ -6,19 +6,74 @@
 buffers_m: [500, 1000, 2000]
 
 # Countries the atlas covers. Adding a country is a config change: add a block here with
-# its ISO code and a Geofabrik extract (https://download.geofabrik.de/ lists them).
-# Phase 2 covers India; phase 5 adds the countries of the international Tier 1 sites.
+# its ISO code and a Geofabrik extract (https://download.geofabrik.de/ lists them), add its
+# sites to config/sites.yaml, then run the "Atlas data" Action for that code.
+#   geofabrik       one extract URL, or a list of smaller regional extracts when only a few
+#                   regions of a big country hold sites (every site must sit inside one of them)
+#   tier2_wikidata  aishe       Indian institutions that carry an AISHE code (India only)
+#                   near_tier1  higher-education institutions on Wikidata within
+#                               tier2.near_tier1_radius_km of the country's Tier 1 points
+#                   false       no Tier 2 points
 countries:
   IN:
     name: India
     geofabrik: https://download.geofabrik.de/asia/india-latest.osm.pbf
-    tier2_wikidata: true       # add Indian higher-education institutions from Wikidata
+    tier2_wikidata: aishe
+  GB:
+    name: United Kingdom
+    geofabrik:   # only the counties with sites, not the whole of Britain
+      - https://download.geofabrik.de/europe/united-kingdom/england/west-yorkshire-latest.osm.pbf
+      - https://download.geofabrik.de/europe/united-kingdom/england/oxfordshire-latest.osm.pbf
+      - https://download.geofabrik.de/europe/united-kingdom/england/cambridgeshire-latest.osm.pbf
+    tier2_wikidata: near_tier1
+  US:
+    name: United States
+    geofabrik:   # only the states with sites; the whole US is over 10 GB
+      - https://download.geofabrik.de/north-america/us/pennsylvania-latest.osm.pbf
+      - https://download.geofabrik.de/north-america/us/california/norcal-latest.osm.pbf
+      - https://download.geofabrik.de/north-america/us/michigan-latest.osm.pbf
+    tier2_wikidata: near_tier1
+  KR:
+    name: South Korea
+    geofabrik: https://download.geofabrik.de/asia/south-korea-latest.osm.pbf
+    tier2_wikidata: near_tier1
+  CN:
+    name: China
+    geofabrik: https://download.geofabrik.de/asia/china-latest.osm.pbf
+    tier2_wikidata: near_tier1
+  QA:
+    name: Qatar
+    geofabrik: https://download.geofabrik.de/asia/gcc-states-latest.osm.pbf   # Geofabrik groups the Gulf states
+    tier2_wikidata: near_tier1
+  AE:
+    name: United Arab Emirates
+    geofabrik: https://download.geofabrik.de/asia/gcc-states-latest.osm.pbf
+    tier2_wikidata: near_tier1
+  AU:
+    name: Australia
+    geofabrik: https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf
+    tier2_wikidata: near_tier1
+  ZA:
+    name: South Africa
+    geofabrik: https://download.geofabrik.de/africa/south-africa-latest.osm.pbf
+    tier2_wikidata: near_tier1
+  KE:
+    name: Kenya
+    geofabrik: https://download.geofabrik.de/africa/kenya-latest.osm.pbf
+    tier2_wikidata: near_tier1
+  NG:
+    name: Nigeria
+    geofabrik: https://download.geofabrik.de/africa/nigeria-latest.osm.pbf
+    tier2_wikidata: near_tier1
 
 # Tier 2 (atlas-only) points from Wikidata.
 tier2:
-  # Only institutions that carry an AISHE code on Wikidata (property P6392), so every
+  # India: only institutions that carry an AISHE code on Wikidata (property P6392), so every
   # Tier 2 point links back to the government's AISHE list.
   require_aishe_code: true
+  # Other countries: higher-education institutions (Wikidata class Q38723 and its subclasses)
+  # within this distance of any Tier 1 point in the country.
+  near_tier1_radius_km: 15
   # Wikidata coordinates are only used if they are at least this precise (degrees).
   # 0.001 degrees is about 110 m. Coarser points are listed but get no ring counts.
   max_coordinate_precision_deg: 0.001

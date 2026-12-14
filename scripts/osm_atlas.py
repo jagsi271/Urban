@@ -156,13 +156,32 @@ def snapshot_time(pbf: Path) -> str:
         return ""
 
 
-def extract(cc: str, url: str, cats: dict, no_download: bool) -> tuple[Path, str]:
-    pbf = RAW / f"{cc}-latest.osm.pbf"
-    if not (no_download and pbf.exists()):
-        download(url, pbf)
+def extract(cc: str, urls, cats: dict, no_download: bool) -> tuple[Path, str]:
+    """Download the country's extract(s), keep only the tags the atlas needs, export to GeoJSON.
+
+    `urls` is one Geofabrik URL or a list of them. A list is for big countries where only a
+    few regions hold study sites (e.g. three US states instead of the whole US); the regions
+    are merged into one file. Points outside every region simply get zero counts, so list a
+    region for every site in that country.
+    """
+    if isinstance(urls, str):
+        urls = [urls]
+    parts = []
+    for url in urls:
+        pbf = RAW / url.rsplit("/", 1)[-1]
+        if not (no_download and pbf.exists()):
+            download(url, pbf)
+        parts.append(pbf)
+    snap = snapshot_time(parts[0])
+    if len(parts) > 1:
+        merged = RAW / f"{cc}-merged.osm.pbf"
+        run(["osmium", "merge", *map(str, parts), "-o", str(merged), "--overwrite"])
+        src = merged
+    else:
+        src = parts[0]
     exprs = sorted({e for c in cats.values() for r in c["rules"] for e in r.osmium_exprs()} | {"nwr/place"})
     filtered = RAW / f"{cc}-atlas.osm.pbf"
-    run(["osmium", "tags-filter", str(pbf), *exprs, "-o", str(filtered), "--overwrite"])
+    run(["osmium", "tags-filter", str(src), *exprs, "-o", str(filtered), "--overwrite"])
     keys = sorted({r.key for c in cats.values() for r in c["rules"]}
                   | {k for c in cats.values() for r in c["rules"] for k in r.scope}
                   | {"name", "name:en", "place"})
@@ -174,7 +193,16 @@ def extract(cc: str, url: str, cats: dict, no_download: bool) -> tuple[Path, str
     }))
     seq = RAW / f"{cc}-atlas.geojsonseq"
     run(["osmium", "export", str(filtered), "-c", str(conf), "-f", "geojsonseq", "-o", str(seq), "--overwrite"])
-    return seq, snapshot_time(pbf)
+    return seq, snap
+
+
+def cleanup(cc: str, urls) -> None:
+    """Delete the big downloads after a country is done, so many countries fit on one runner."""
+    if isinstance(urls, str):
+        urls = [urls]
+    for f in [RAW / u.rsplit("/", 1)[-1] for u in urls] + [RAW / f"{cc}-merged.osm.pbf", RAW / f"{cc}-atlas.osm.pbf",
+                                                         RAW / f"{cc}-atlas.geojsonseq"]:
+        f.unlink(missing_ok=True)
 
 
 # ---------------------------------------------------------------- geometry helpers
@@ -214,6 +242,7 @@ def process_country(cc: str, ccfg: dict, atlas: dict, cats: dict, sites: dict, n
     buffers = sorted(int(b) for b in atlas.get("buffers_m", [500, 1000, 2000]))
     rmax = max(buffers)
     seq, snap = extract(cc, ccfg["geofabrik"], cats, no_download)
+    # Names on the map can be in the local script; name:en helps the anchor check abroad.
 
     # Grid cells near any point, to drop far-away land-use polygons early.
     cell = 0.05
@@ -253,7 +282,7 @@ def process_country(cc: str, ccfg: dict, atlas: dict, cats: dict, sites: dict, n
                     if rp and (int(math.floor(rp[1] / cell)), int(math.floor(rp[0] / cell))) in near:
                         lu = tags.get("landuse", "")
                         landuse.append(("residential" if lu == "residential" else "commercial", shape(geom)))
-            nm = tags.get("name") or tags.get("name:en")
+            nm = " / ".join(dict.fromkeys(x for x in (tags.get("name"), tags.get("name:en")) if x))
             if nm and anchors:
                 rp = rp or rep_point(geom)
                 if rp and (int(math.floor(rp[1] / 0.2)), int(math.floor(rp[0] / 0.2))) in anchor_cells:
@@ -340,7 +369,7 @@ def process_country(cc: str, ccfg: dict, atlas: dict, cats: dict, sites: dict, n
                            "distance_m": round(d), "coords_checked": p["coords_checked"]})
 
     meta = {
-        "source": f"OpenStreetMap extract from Geofabrik ({ccfg['geofabrik']})",
+        "source": "OpenStreetMap extract from Geofabrik (" + ", ".join([ccfg["geofabrik"]] if isinstance(ccfg["geofabrik"], str) else ccfg["geofabrik"]) + ")",
         "osm_snapshot": snap,
         "processed_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "features_read": n,
@@ -362,7 +391,8 @@ def write_csv(path: Path, rows: list[dict]) -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--country", help="ISO code, e.g. IN (default: all in config/atlas.yaml)")
+    ap.add_argument("--country", help="ISO code, or several separated by commas, e.g. IN or GB,US (default: all in config/atlas.yaml)")
+    ap.add_argument("--keep", action="store_true", help="keep the downloaded extracts in data/raw/osm/ afterwards")
     ap.add_argument("--no-download", action="store_true", help="reuse data/raw/osm/<CC>-latest.osm.pbf")
     args = ap.parse_args()
     if not shutil.which("osmium"):
@@ -370,7 +400,7 @@ def main() -> int:
         return 1
     atlas, cats, sites = load_config()
     countries = atlas.get("countries") or {}
-    todo = [args.country] if args.country else list(countries)
+    todo = [c.strip().upper() for c in args.country.split(",") if c.strip()] if args.country else list(countries)
     OUT.mkdir(parents=True, exist_ok=True)
 
     counts_path, check_path, meta_path = OUT / "atlas_counts.csv", OUT / "point_check.csv", OUT / "atlas_meta.json"
@@ -390,9 +420,16 @@ def main() -> int:
             print(f"{cc} is not in config/atlas.yaml", file=sys.stderr)
             return 1
         rows, checks, m = process_country(cc, countries[cc], atlas, cats, sites, args.no_download)
+        if not args.keep:
+            cleanup(cc, countries[cc]["geofabrik"])
         all_rows += rows
         all_checks += checks
-        meta.setdefault("osm", {})[cc] = m
+        if m:
+            meta.setdefault("osm", {})[cc] = m
+        # Write after every country, so a later failure keeps the work done so far.
+        write_csv(counts_path, all_rows)
+        write_csv(check_path, all_checks)
+        meta_path.write_text(json.dumps(meta, indent=1, ensure_ascii=False), encoding="utf-8")
     write_csv(counts_path, all_rows)
     write_csv(check_path, all_checks)
     meta_path.write_text(json.dumps(meta, indent=1, ensure_ascii=False), encoding="utf-8")

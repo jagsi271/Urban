@@ -3,7 +3,8 @@
 //   data/derived/sites.geojson    study sites, built from config/sites.yaml
 //   data/derived/atlas_counts.csv OpenStreetMap counts per point and ring (scripts/osm_atlas.py)
 //   data/derived/atlas_meta.json  pull dates and sources
-//   data/derived/tier2_IN.csv     Indian institutions from Wikidata (scripts/tier2_wikidata.py)
+//   data/derived/tier2_<CC>.csv   institutions from Wikidata, one file per country (scripts/tier2_wikidata.py)
+//   data/derived/change_over_time.csv  built-up area and night lights per ring and year (scripts/change_over_time.py)
 (function () {
   const mapEl = document.getElementById("atlas-map");
   if (!mapEl || typeof L === "undefined") return;
@@ -83,6 +84,30 @@
     return idx;
   }
 
+  // change[point_id][source][radius][year] = value
+  function indexChange(rows) {
+    const idx = {};
+    (rows || []).forEach((r) => {
+      if (r.value === "") return;
+      ((((idx[r.point_id] ||= {})[r.measure] ||= {})[r.radius_m] ||= {})[r.year] = +r.value);
+    });
+    return idx;
+  }
+
+  // One line per measure: first and last year in the 1 km ring.
+  function changeLine(ch) {
+    if (!ch) return "";
+    const part = (key, label, unit, digits) => {
+      const s = ch[key]?.["1000"];
+      if (!s) return "";
+      const ys = Object.keys(s).map(Number).filter((y) => !(key === "built_pct" && y > 2020)).sort((a, b) => a - b);
+      if (ys.length < 2) return "";
+      const a = ys[0], b = ys[ys.length - 1];
+      return `<br><small>${label}, 1 km: ${s[a].toFixed(digits)}${unit} in ${a}, ${s[b].toFixed(digits)}${unit} in ${b}</small>`;
+    };
+    return part("built_pct", "Built-up share", "%", 1) + part("light_mean", "Night light (0–63 scale)", "", 1);
+  }
+
   function countsTable(byRing) {
     if (!byRing) return "<br><small>No OpenStreetMap counts for this point yet.</small>";
     let h = '<table class="atlas-pop"><tr><th></th>' + RINGS.map((r) => `<th>${r >= 1000 ? r / 1000 + " km" : r + " m"}</th>`).join("") + "</tr>";
@@ -92,14 +117,22 @@
     return h + "</table><small>OpenStreetMap features inside each ring. Low numbers can mean unmapped, not absent.</small>";
   }
 
+  // Tier 2 files are listed in atlas_meta.json, one per country.
+  const metaP = optional(fetch(base + "atlas_meta.json").then((r) => (r.ok ? r.json() : null)));
+  const tier2P = metaP.then((meta) =>
+    Promise.all(Object.keys(meta?.tier2 || { IN: 1 }).map((cc) => optional(getText(base + `tier2_${cc}.csv`).then(parseCSV))))
+      .then((lists) => lists.flatMap((l) => l || []))
+  );
   Promise.all([
     fetch(base + "sites.geojson").then((r) => r.json()),
     optional(getText(base + "atlas_counts.csv").then(parseCSV)),
-    optional(fetch(base + "atlas_meta.json").then((r) => (r.ok ? r.json() : null))),
-    optional(getText(base + "tier2_IN.csv").then(parseCSV)),
+    metaP,
+    tier2P,
+    optional(getText(base + "change_over_time.csv").then(parseCSV)),
   ])
-    .then(([gj, counts, meta, tier2]) => {
+    .then(([gj, counts, meta, tier2, change]) => {
       const C = indexCounts(counts);
+      const CH = indexChange(change);
       const rows = [];
       const bySite = new Map();
       gj.features.forEach((f) => {
@@ -115,7 +148,7 @@
               (p.coords_checked
                 ? (p.coords_source ? `<br><small>Location checked: ${esc(p.coords_source)}</small>` : "")
                 : "<br><em>Location approximate, not yet checked</em>") +
-              caseLink + countsTable(C[pid]),
+              caseLink + countsTable(C[pid]) + changeLine(CH[pid]),
             { maxWidth: 320 }
           );
         m.on("click", () => showRings(ll));
@@ -139,10 +172,10 @@
         L.circleMarker([lat, lon], { renderer: canvas, radius: 3.5, weight: 0.5, color: "#fff", fillColor: COLORS.inst, fillOpacity: 0.8 })
           .bindPopup(
             () =>
-              `<strong>${esc(t.name)}</strong><br>${esc(t.aishe_kind || "institution")} · AISHE ${esc(t.aishe_code)}` +
+              `<strong>${esc(t.name)}</strong><br>${esc(t.aishe_kind || "institution")}` + (t.aishe_code ? ` · AISHE ${esc(t.aishe_code)}` : "") +
               (t.inception ? ` · founded ${esc(t.inception)} (Wikidata)` : "") +
               `<br>${esc(t.admin_area)}<br><a href="https://www.wikidata.org/wiki/${esc(t.id)}" rel="noopener">Wikidata ${esc(t.id)}</a>` +
-              countsTable(C[t.id]),
+              countsTable(C[t.id]) + changeLine(CH[t.id]),
             { maxWidth: 320 }
           )
           .on("click", () => showRings([lat, lon]))
@@ -172,8 +205,9 @@
         `${esc(m.points?.anchors)} site points and ${esc(m.points?.tier2)} institutions.</li>`)
     );
     Object.entries(meta?.tier2 || {}).forEach(([cc, m]) =>
-      parts.push(`<li><strong>Wikidata institutions (${esc(cc)}):</strong> pulled ${esc(m.pulled_at)}, ${esc(m.institutions)} with an AISHE code, ` +
-        `${esc(m.usable_for_counts)} with a location precise enough to count around.</li>`)
+      parts.push(`<li><strong>Wikidata institutions (${esc(cc)}):</strong> pulled ${esc(m.pulled_at)}, ${esc(m.institutions)} ` +
+        (cc === "IN" ? "with an AISHE code" : "near the Tier 1 sites") +
+        `, ${esc(m.usable_for_counts)} with a location precise enough to count around.</li>`)
     );
     if (!parts.length) parts.push("<li>Counts have not been pulled yet.</li>");
     el.innerHTML = "<ul>" + parts.join("") + "</ul>";
