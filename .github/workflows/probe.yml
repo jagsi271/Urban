@@ -1,0 +1,30 @@
+name: probe
+on: push
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: AISHE dashboard
+        run: |
+          set -x
+          curl -sSL -m 60 -o he.html https://dashboard.aishe.gov.in/hedirectory/ ; ls -la he.html; head -c 3000 he.html
+          for js in $(grep -oE 'src="[^"]+\.js"' he.html | sed 's/src="//;s/"//'); do
+            echo "== $js"; curl -sSL -m 60 "https://dashboard.aishe.gov.in/hedirectory/$js" -o b.js; ls -la b.js
+            grep -oE 'https?://[a-zA-Z0-9./_-]+' b.js | sort -u | head -60
+            grep -oE '"/?[a-zA-Z0-9_/-]*(api|Api|API)[a-zA-Z0-9_/-]*"' b.js | sort -u | head -80
+            grep -oE '[a-zA-Z0-9_/.-]*(download|Download|excel|Excel|export)[a-zA-Z0-9_/.-]*' b.js | sort -u | head -60
+          done
+        continue-on-error: true
+      - name: Geofabrik
+        run: curl -sSI -m 60 https://download.geofabrik.de/asia/india-latest.osm.pbf | head -20
+        continue-on-error: true
+      - name: Wikidata count
+        run: |
+          Q='SELECT (COUNT(DISTINCT ?u) AS ?n) WHERE { ?u wdt:P31/wdt:P279* wd:Q38723; wdt:P17 wd:Q668; wdt:P625 ?c. }'
+          curl -sS -m 120 -G https://query.wikidata.org/sparql --data-urlencode "query=$Q" -H 'Accept: application/sparql-results+json' -A 'CampusCityWorkspace/0.1 (research; GitHub Actions)'
+          Q2='SELECT ?p ?pLabel WHERE { ?p a wikibase:Property; rdfs:label ?l. FILTER(lang(?l)="en" && CONTAINS(LCASE(?l),"aishe")) SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }'
+          curl -sS -m 120 -G https://query.wikidata.org/sparql --data-urlencode "query=$Q2" -H 'Accept: application/sparql-results+json' -A 'CampusCityWorkspace/0.1 (research; GitHub Actions)'
+        continue-on-error: true
+      - name: Overpass
+        run: curl -sS -m 60 https://overpass-api.de/api/status
+        continue-on-error: true
