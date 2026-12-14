@@ -1,0 +1,152 @@
+# Seed reading list: candidate works. scripts/seed_list.py checks every entry against
+# OpenAlex (then Crossref) and writes only the ones it can match to
+# literature/seed/seed-list.ris and .bib, which you import into Zotero.
+# Entries that can't be matched are listed in data/derived/seed_check.csv and left out.
+# Fields: key (citation key used on site pages), au (first author's surname), year, title,
+# doi (optional; checked, never trusted on its own), themes (from config/taxonomy.yaml).
+works:
+  # Studentification and student geographies
+  - {key: smith2007studentification, au: Smith, year: 2007, title: "Studentification and 'apprentice' gentrifiers within Britain's provincial towns and cities: extending the meaning of gentrification", themes: [studentification, education-gentrification]}
+  - {key: smith2005gentrification, au: Smith, year: 2005, title: "'Studentification': the gentrification factory?", themes: [studentification]}
+  - {key: hubbard2008regulating, au: Hubbard, year: 2008, title: "Regulating the social impacts of studentification: a Loughborough case study", themes: [studentification]}
+  - {key: hubbard2009geographies, au: Hubbard, year: 2009, title: "Geographies of studentification and purpose-built student accommodation: leading separate lives?", themes: [studentification, student-housing]}
+  - {key: sage2012diverse, au: Sage, year: 2012, title: "The diverse geographies of studentification: living alongside people not like us", themes: [studentification]}
+  - {key: sage2012rapidity, au: Sage, year: 2012, title: "The rapidity of studentification and population change: there goes the (student)hood", themes: [studentification]}
+  - {key: smith2009student, au: Smith, year: 2009, title: "'Student geographies', urban restructuring, and the expansion of higher education", themes: [studentification]}
+  - {key: holton2013student, au: Holton, year: 2013, title: "Student geographies: exploring the diverse geographies of students and higher education", themes: [studentification]}
+  - {key: kinton2016destudentification, au: Kinton, year: 2016, title: "De-studentification: emptying housing and neighbourhoods of student populations", themes: [studentification, student-housing]}
+  - {key: kinton2018frontiers, au: Kinton, year: 2018, title: "New frontiers of studentification: the commodification of student housing as a driver of urban change", themes: [studentification, student-housing]}
+  - {key: revington2018pathways, au: Revington, year: 2018, title: "Pathways and processes: reviewing the role of young adults in urban structure", themes: [studentification]}
+  - {key: revington2021age, au: Revington, year: 2021, title: "Age segregation, intergenerationality, and class monopoly rent in the student housing submarket", themes: [student-housing]}
+  - {key: revington2020market, au: Revington, year: 2020, title: "Making a market for itself: the emergent financialization of student housing in Canada", themes: [student-housing]}
+  - {key: munro2009students, au: Munro, year: 2009, title: "Students in cities: a preliminary analysis of their patterns and effects", themes: [studentification]}
+  - {key: allinson2006overeducated, au: Allinson, year: 2006, title: "Over-educated, over-exuberant and over here? The impact of students on cities", themes: [studentification, town-gown]}
+  - {key: chatterton2010student, au: Chatterton, year: 2010, title: "The student city: an ongoing story of neoliberalism, gentrification, and commodification", themes: [studentification, education-gentrification]}
+  - {key: chatterton1999university, au: Chatterton, year: 1999, title: "University students and city centres – the formation of exclusive geographies: the case of Bristol, UK", themes: [studentification]}
+  - {key: he2015consuming, au: He, year: 2015, title: "Consuming urban living in 'villages in the city': studentification in Guangzhou, China", themes: [studentification], regions: [East Asia]}
+  - {key: gu2020living, au: Gu, year: 2020, title: "'Living off the campus': urban geography of student housing in Nanjing, China", themes: [student-housing]}
+  - {key: garmendia2012university, au: Garmendia, year: 2012, title: "University students sharing flats: when studentification becomes vertical", themes: [studentification, student-housing]}
+  - {key: nakazawa2017expanding, au: Nakazawa, year: 2017, title: "Expanding the scope of studentification studies", themes: [studentification]}
+  - {key: smith2014segregation, au: Smith, year: 2014, title: "The segregation of educated youth and dynamic geographies of studentification", themes: [studentification]}
+  - {key: moos2019knowledge, au: Moos, year: 2019, title: "The knowledge economy city: gentrification, studentification and youthification, and their connections to universities", themes: [studentification, education-gentrification]}
+  - {key: prada2019understanding, au: Prada, year: 2019, title: "Understanding studentification dynamics in low-income neighbourhoods: students as gentrifiers in Concepción (Chile)", themes: [studentification, education-gentrification]}
+  - {key: maletcalvo2018understanding, au: Malet Calvo, year: 2018, title: "Understanding international students beyond studentification: a new class of transnational urban consumers. The example of Erasmus students in Lisbon (Portugal)", themes: [studentification]}
+  - {key: collins2010international, au: Collins, year: 2010, title: "International students as urban agents: international education and urban transformation in Auckland, New Zealand", themes: [studentification]}
+  - {key: fincher2009unintended, au: Fincher, year: 2009, title: "The unintended segregation of transnational students in central Melbourne", themes: [studentification, student-housing]}
+  - {key: fincher2011enacting, au: Fincher, year: 2011, title: "Enacting separate social worlds: 'international' and 'local' students in public space in central Melbourne", themes: [studentification]}
+  - {key: reynolds2020geographies, au: Reynolds, year: 2020, title: "Geographies of purpose built student accommodation: exclusivity, precarity and (im)mobility", themes: [student-housing]}
+  # Universities as anchor institutions and urban developers
+  - {key: goddard2013university, au: Goddard, year: 2013, title: "The University and the City", themes: [anchor-institutions]}
+  - {key: goddard2014universities, au: Goddard, year: 2014, title: "Universities as anchor institutions in cities in a turbulent funding environment: vulnerable institutions and vulnerable places in England", themes: [anchor-institutions]}
+  - {key: perry2005university, au: Perry, year: 2005, title: "The University as Urban Developer: Case Studies and Analysis", themes: [anchor-institutions, land-use-change]}
+  - {key: wiewel2008global, au: Wiewel, year: 2008, title: "Global Universities and Urban Development: Case Studies and Analysis", themes: [anchor-institutions]}
+  - {key: harris2016universities, au: Harris, year: 2016, title: "Universities as anchor institutions: economic and social potential for urban development", themes: [anchor-institutions]}
+  - {key: ehlenz2016neighborhood, au: Ehlenz, year: 2016, title: "Neighborhood revitalization and the anchor institution: assessing the impact of the University of Pennsylvania's West Philadelphia initiatives on University City", themes: [anchor-institutions, education-gentrification]}
+  - {key: ehlenz2018defining, au: Ehlenz, year: 2018, title: "Defining university anchor institution strategies: comparing theory to practice", themes: [anchor-institutions]}
+  - {key: birch2013universities, au: Birch, year: 2013, title: "Universities as anchor institutions", themes: [anchor-institutions]}
+  - {key: bromley2006campus, au: Bromley, year: 2006, title: "On and off campus: colleges and universities as local stakeholders", themes: [anchor-institutions, town-gown]}
+  - {key: benneworth2010building, au: Benneworth, year: 2010, title: "Building localized interactions between universities and cities through university spatial development", themes: [anchor-institutions, land-use-change]}
+  - {key: addie2017urban, au: Addie, year: 2017, title: "From the urban university to universities in urban society", themes: [anchor-institutions]}
+  - {key: addie2015beyond, au: Addie, year: 2015, title: "Beyond town and gown: universities, territoriality and the mobilization of new urban structures in Canada", themes: [anchor-institutions, town-gown]}
+  - {key: cortes2004estimating, au: Cortes, year: 2004, title: "Estimating the impacts urban universities on neighborhood housing markets: an empirical analysis", themes: [anchor-institutions, land-use-change]}
+  - {key: benneworth2007urban, au: Benneworth, year: 2007, title: "Urban competitiveness in the knowledge economy: universities as new planning animateurs", themes: [anchor-institutions, education-cities-knowledge-parks]}
+  - {key: vanwinden2007european, au: van Winden, year: 2007, title: "European cities in the knowledge economy: towards a typology", themes: [education-cities-knowledge-parks]}
+  - {key: goldstein2004university, au: Goldstein, year: 2004, title: "The contributions of universities to regional economic development: a quasi-experimental approach", themes: [anchor-institutions]}
+  - {key: drucker2007regional, au: Drucker, year: 2007, title: "The regional economic impact of universities: a review of the literature", themes: [anchor-institutions]}
+  - {key: uyarra2010conceptualizing, au: Uyarra, year: 2010, title: "Conceptualizing the regional roles of universities, implications and contradictions", themes: [anchor-institutions]}
+  # Town and gown
+  - {key: gumprecht2003american, au: Gumprecht, year: 2003, title: "The American college town", themes: [town-gown]}
+  - {key: gumprecht2008american, au: Gumprecht, year: 2008, title: "The American College Town", themes: [town-gown]}
+  - {key: russo2003student, au: Russo, year: 2003, title: "Student communities and landscapes of creativity: how Venice – 'the world's most touristed city' – is changing", themes: [town-gown, studentification]}
+  # Knowledge-based urban development, triple helix, knowledge parks
+  - {key: etzkowitz2000dynamics, au: Etzkowitz, year: 2000, title: "The dynamics of innovation: from National Systems and 'Mode 2' to a Triple Helix of university–industry–government relations", themes: [education-cities-knowledge-parks]}
+  - {key: etzkowitz2008triple, au: Etzkowitz, year: 2008, title: "The Triple Helix: University-Industry-Government Innovation in Action", themes: [education-cities-knowledge-parks]}
+  - {key: yigitcanlar2008rising, au: Yigitcanlar, year: 2008, title: "Rising knowledge cities: the role of urban knowledge precincts", themes: [education-cities-knowledge-parks]}
+  - {key: knight1995knowledge, au: Knight, year: 1995, title: "Knowledge-based development: policy and planning implications for cities", themes: [education-cities-knowledge-parks]}
+  - {key: florida2002rise, au: Florida, year: 2002, title: "The Rise of the Creative Class", themes: [education-cities-knowledge-parks]}
+  - {key: saxenian1994regional, au: Saxenian, year: 1994, title: "Regional Advantage: Culture and Competition in Silicon Valley and Route 128", themes: [education-cities-knowledge-parks]}
+  - {key: castells1994technopoles, au: Castells, year: 1994, title: "Technopoles of the World: The Making of Twenty-First-Century Industrial Complexes", themes: [education-cities-knowledge-parks]}
+  - {key: massey1992high, au: Massey, year: 1992, title: "High Tech Fantasies: Science Parks in Society, Science and Space", themes: [education-cities-knowledge-parks]}
+  - {key: link2003science, au: Link, year: 2003, title: "Science parks and the generation of university-based knowledge: an exploratory study", themes: [education-cities-knowledge-parks]}
+  - {key: carrillo2006knowledge, au: Carrillo, year: 2006, title: "Knowledge Cities: Approaches, Experiences and Perspectives", themes: [education-cities-knowledge-parks]}
+  - {key: yigitcanlar2014knowledge, au: Yigitcanlar, year: 2014, title: "Position paper: benchmarking the performance of global and emerging knowledge cities", themes: [education-cities-knowledge-parks]}
+  - {key: katz2014rise, au: Katz, year: 2014, title: "The Rise of Innovation Districts: A New Geography of Innovation in America", themes: [education-cities-knowledge-parks]}
+  # Education hubs, education cities, international branch campuses
+  - {key: knight2011education, au: Knight, year: 2011, title: "Education hubs: a fad, a brand, an innovation?", themes: [education-cities-knowledge-parks, international-branch-campuses]}
+  - {key: knight2014international, au: Knight, year: 2014, title: "International Education Hubs: Student, Talent, Knowledge-Innovation Models", themes: [education-cities-knowledge-parks]}
+  - {key: wilkins2012international, au: Wilkins, year: 2012, title: "The international branch campus as transnational strategy in higher education", themes: [international-branch-campuses]}
+  - {key: lane2011global, au: Lane, year: 2011, title: "Global expansion of international branch campuses: managerial and leadership challenges", themes: [international-branch-campuses]}
+  - {key: olds2007global, au: Olds, year: 2007, title: "Global assemblage: Singapore, foreign universities, and the construction of a 'global education hub'", themes: [education-cities-knowledge-parks, international-branch-campuses]}
+  - {key: sidhu2011emerging, au: Sidhu, year: 2011, title: "Emerging education hubs: the case of Singapore", themes: [education-cities-knowledge-parks]}
+  - {key: kleibert2021transnational, au: Kleibert, year: 2021, title: "Transnational education zones: towards an urban political economy of 'education cities'", themes: [education-cities-knowledge-parks, international-branch-campuses]}
+  - {key: vora2018teach, au: Vora, year: 2018, title: "Teach for Arabia: American Universities, Liberalism, and Transnational Qatar", themes: [international-branch-campuses]}
+  - {key: ewers2013knowledge, au: Ewers, year: 2013, title: "From knowledge transfer to learning: the acquisition and assimilation of human capital in the United Arab Emirates and the other Gulf States", themes: [education-cities-knowledge-parks]}
+  - {key: altbach2010why, au: Altbach, year: 2010, title: "Why branch campuses may be unsustainable", themes: [international-branch-campuses]}
+  - {key: healey2015managing, au: Healey, year: 2015, title: "Managing the international branch campus: an analysis of the factors which influence the role of the campus manager", themes: [international-branch-campuses]}
+  # Shadow education and coaching
+  - {key: bray1999shadow, au: Bray, year: 1999, title: "The Shadow Education System: Private Tutoring and its Implications for Planners", themes: [coaching-economy]}
+  - {key: bray2009confronting, au: Bray, year: 2009, title: "Confronting the Shadow Education System: What Government Policies for What Private Tutoring?", themes: [coaching-economy]}
+  - {key: bray2012shadow, au: Bray, year: 2012, title: "Shadow Education: Private Supplementary Tutoring and Its Implications for Policy Makers in Asia", themes: [coaching-economy]}
+  - {key: bray2017schooling, au: Bray, year: 2017, title: "Schooling and its supplements: changing global patterns and implications for comparative education", themes: [coaching-economy]}
+  - {key: bhorkar2018expansion, au: Bhorkar, year: 2018, title: "The expansion and roles of private tutoring in India: from supplementation to supplantation", themes: [coaching-economy], regions: [India]}
+  - {key: ghosh2018school, au: Ghosh, year: 2018, title: "School systems as breeding grounds for shadow education: factors contributing to private supplementary tutoring in West Bengal, India", themes: [coaching-economy]}
+  - {key: sujatha2014private, au: Sujatha, year: 2014, title: "Private tuition in India: trends and issues", themes: [coaching-economy]}
+  - {key: kim2010private, au: Kim, year: 2010, title: "Private tutoring and demand for education in South Korea", themes: [coaching-economy]}
+  - {key: dawson2010private, au: Dawson, year: 2010, title: "Private tutoring and mass schooling in East Asia: reflections of inequality in Japan, South Korea, and Cambodia", themes: [coaching-economy]}
+  - {key: zhang2020comparative, au: Zhang, year: 2020, title: "Comparative research on shadow education: achievements, challenges, and the agenda ahead", themes: [coaching-economy]}
+  - {key: entrich2018shadow, au: Entrich, year: 2018, title: "Shadow Education and Social Inequalities in Japan: Evolving Patterns and Conceptual Implications", themes: [coaching-economy]}
+  - {key: baker2001worldwide, au: Baker, year: 2001, title: "Worldwide shadow education: outside-school learning, institutional quality of schooling, and cross-national mathematics achievement", themes: [coaching-economy]}
+  - {key: stevenson1992shadow, au: Stevenson, year: 1992, title: "Shadow education and allocation in formal schooling: transition to university in Japan", themes: [coaching-economy]}
+  - {key: aurini2013out, au: Aurini, year: 2013, title: "Out of the Shadows: The Global Intensification of Supplementary Education", themes: [coaching-economy]}
+  # Indian higher education, youth and waiting
+  - {key: jeffrey2010timepass, au: Jeffrey, year: 2010, title: "Timepass: youth, class, and time among unemployed young men in India", themes: [coaching-economy], regions: [India]}
+  - {key: jeffrey2010timepassbook, au: Jeffrey, year: 2010, title: "Timepass: Youth, Class, and the Politics of Waiting in India", themes: [coaching-economy]}
+  - {key: jeffrey2008degrees, au: Jeffrey, year: 2008, title: "Degrees Without Freedom? Education, Masculinities, and Unemployment in North India", themes: [coaching-economy]}
+  - {key: agarwal2009indian, au: Agarwal, year: 2009, title: "Indian Higher Education: Envisioning the Future", themes: [higher-education-policy]}
+  - {key: kapur2004indian, au: Kapur, year: 2004, title: "Indian higher education reform: from half-baked socialism to half-baked capitalism", themes: [higher-education-policy]}
+  - {key: varghese2015private, au: Varghese, year: 2015, title: "Challenges of massification of higher education in India", themes: [higher-education-policy]}
+  - {key: tilak2015higher, au: Tilak, year: 2015, title: "Higher education in South Asia: crisis and challenges", themes: [higher-education-policy]}
+  - {key: marginson2016high, au: Marginson, year: 2016, title: "High participation systems of higher education", themes: [higher-education-policy]}
+  # Gentrification, displacement and Southern urbanism
+  - {key: smith1979toward, au: Smith, year: 1979, title: "Toward a theory of gentrification: a back to the city movement by capital, not people", themes: [education-gentrification, urban-theory]}
+  - {key: ley1986alternative, au: Ley, year: 1986, title: "Alternative explanations for inner-city gentrification: a Canadian assessment", themes: [urban-theory]}
+  - {key: lees2008gentrification, au: Lees, year: 2008, title: "Gentrification", themes: [urban-theory]}
+  - {key: lees2016planetary, au: Lees, year: 2016, title: "Planetary Gentrification", themes: [urban-theory]}
+  - {key: davidson2005newbuild, au: Davidson, year: 2005, title: "New-build 'gentrification' and London's riverside renaissance", themes: [urban-theory]}
+  - {key: slater2006eviction, au: Slater, year: 2006, title: "The eviction of critical perspectives from gentrification research", themes: [urban-theory]}
+  - {key: ghertner2015why, au: Ghertner, year: 2015, title: "Why gentrification theory fails in 'much of the world'", themes: [urban-theory], regions: [India]}
+  - {key: ghertner2015rule, au: Ghertner, year: 2015, title: "Rule by Aesthetics: World-Class City Making in Delhi", themes: [urban-theory], regions: [Delhi]}
+  - {key: doshi2013politics, au: Doshi, year: 2013, title: "The politics of the evicted: redevelopment, subjectivity, and difference in Mumbai's slum frontier", themes: [urban-theory]}
+  - {key: shin2016economic, au: Shin, year: 2016, title: "Economic transition and speculative urbanisation in China: gentrification versus dispossession", themes: [urban-theory]}
+  - {key: wu2016state, au: Wu, year: 2016, title: "State dominance in urban redevelopment: beyond gentrification in urban China", themes: [urban-theory]}
+  - {key: roy2005urban, au: Roy, year: 2005, title: "Urban informality: toward an epistemology of planning", themes: [urban-theory]}
+  - {key: roy2009why, au: Roy, year: 2009, title: "Why India cannot plan its cities: informality, insurgence and the idiom of urbanization", themes: [urban-theory], regions: [India]}
+  - {key: bhan2009this, au: Bhan, year: 2009, title: "'This is no longer the city I once knew'. Evictions, the urban poor and the right to the city in millennial Delhi", themes: [urban-theory], regions: [Delhi]}
+  - {key: bhan2016public, au: Bhan, year: 2016, title: "In the Public's Interest: Evictions, Citizenship, and Inequality in Contemporary Delhi", themes: [urban-theory], regions: [Delhi]}
+  - {key: dupont2011dream, au: Dupont, year: 2011, title: "The dream of Delhi as a global city", themes: [urban-theory], regions: [Delhi]}
+  - {key: denis2012subaltern, au: Denis, year: 2012, title: "Subaltern urbanisation in India", themes: [urban-theory], regions: [India]}
+  - {key: goldman2011speculative, au: Goldman, year: 2011, title: "Speculative urbanism and the making of the next world city", themes: [urban-theory, land-use-change], regions: [India]}
+  - {key: searle2016landscapes, au: Searle, year: 2016, title: "Landscapes of Accumulation: Real Estate and the Neoliberal Imagination in Contemporary India", themes: [urban-theory, land-use-change]}
+  # Right to the city
+  - {key: harvey2008right, au: Harvey, year: 2008, title: "The right to the city", themes: [urban-theory]}
+  - {key: harvey2003right, au: Harvey, year: 2003, title: "The right to the city", themes: [urban-theory]}
+  - {key: purcell2002excavating, au: Purcell, year: 2002, title: "Excavating Lefebvre: the right to the city and its urban politics of the inhabitant", themes: [urban-theory]}
+  - {key: marcuse2009critical, au: Marcuse, year: 2009, title: "From critical urban theory to the right to the city", themes: [urban-theory]}
+  - {key: lefebvre1996writings, au: Lefebvre, year: 1996, title: "Writings on Cities", themes: [urban-theory]}
+  - {key: mitchell2003right, au: Mitchell, year: 2003, title: "The Right to the City: Social Justice and the Fight for Public Space", themes: [urban-theory]}
+  # Student mobility, youth and education geographies
+  - {key: waters2006geographies, au: Waters, year: 2006, title: "Geographies of cultural capital: education, international migration and family strategies between Hong Kong and Canada", themes: [studentification]}
+  - {key: holloway2010geographies, au: Holloway, year: 2010, title: "Geographies of education and the significance of children, youth and families", themes: [methods]}
+  - {key: raghuram2013theorising, au: Raghuram, year: 2013, title: "Theorising the spaces of student migration", themes: [studentification]}
+  - {key: brooks2011student, au: Brooks, year: 2011, title: "Student Mobilities, Migration and the Internationalization of Higher Education", themes: [international-branch-campuses]}
+  - {key: findlay2011world, au: Findlay, year: 2011, title: "An assessment of supply and demand-side theorizations of international student mobility", themes: [international-branch-campuses]}
+  # Gender, safety and mobility
+  - {key: phadke2011why, au: Phadke, year: 2011, title: "Why Loiter? Women and Risk on Mumbai Streets", themes: [mobility-safety-gender]}
+  - {key: viswanath2007shall, au: Viswanath, year: 2007, title: "'Shall we go out?' Women's safety in public spaces in Delhi", themes: [mobility-safety-gender], regions: [Delhi]}
+  - {key: tonkiss2005space, au: Tonkiss, year: 2005, title: "Space, the City and Social Theory: Social Relations and Urban Forms", themes: [urban-theory]}
+  # Methods and land-use change measurement
+  - {key: pesaresi2016operating, au: Pesaresi, year: 2016, title: "Operating procedure for the production of the Global Human Settlement Layer from Landsat data of the epochs 1975, 1990, 2000, and 2014", themes: [methods, land-use-change]}
+  - {key: elvidge2017viirs, au: Elvidge, year: 2017, title: "VIIRS night-time lights", themes: [methods, land-use-change]}
+  - {key: haklay2010good, au: Haklay, year: 2010, title: "How good is volunteered geographical information? A comparative study of OpenStreetMap and Ordnance Survey datasets", themes: [methods]}
+  - {key: barrington2017world, au: Barrington-Leigh, year: 2017, title: "The world's user-generated road map is more than 80% complete", themes: [methods]}
+  - {key: boeing2017osmnx, au: Boeing, year: 2017, title: "OSMnx: new methods for acquiring, constructing, analyzing, and visualizing complex street networks", themes: [methods]}

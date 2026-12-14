@@ -134,6 +134,35 @@ def check_literature() -> None:
         warns.append(f"{len(bad)} literature entries are not verified against OpenAlex or Crossref (see Library page)")
 
 
+def check_seed_and_citations(files: list[Path]) -> None:
+    """Seed candidates that failed the reference check, and [@key] citations with no entry."""
+    import csv
+    import re
+    seed = ROOT / "data" / "derived" / "seed_check.csv"
+    if seed.exists():
+        with seed.open(encoding="utf-8") as fh:
+            rows = list(csv.DictReader(fh))
+        bad = [r["key"] for r in rows if r.get("verified") != "yes"]
+        if bad:
+            warns.append(f"{len(bad)} seed candidates could not be verified and are left out of the seed list: "
+                         + ", ".join(bad[:15]) + (" ..." if len(bad) > 15 else ""))
+    bib = ROOT / "references" / "references.bib"
+    keys = set(re.findall(r"@\w+\{([^,\s]+),", bib.read_text(encoding="utf-8"))) if bib.exists() else set()
+    cite = re.compile(r"(?<![\w.])-?@([A-Za-z][\w:.#$%&+?<>~/-]*\w)")
+    for f in files:
+        rel = f.relative_to(ROOT).as_posix()
+        if f.suffix not in {".qmd", ".md"} or not rel.startswith(("theory/", "cases/", "glossary/", "atlas/", "about/")):
+            continue
+        text = f.read_text(encoding="utf-8")
+        text = re.sub(r"```.*?```", "", text, flags=re.S)
+        text = re.sub(r"`[^`]*`", "", text)
+        text = re.sub(r"\S+@\S+\.\w+", "", text)  # e-mail-like strings are not citations
+        found = {k for k in cite.findall(text) if "[" in text}
+        missing = sorted(k for k in found if k not in keys and not k.startswith(("fig-", "tbl-", "sec-", "eq-")))
+        if missing:
+            warns.append(f"{rel}: cites {', '.join(missing)}, which is not in references/references.bib")
+
+
 def check_front_matter(files: list[Path]) -> None:
     needs = {
         "ideas/": ["title", "status"],
@@ -164,6 +193,7 @@ def main() -> int:
     check_fieldnotes(files)
     check_case_citations(files)
     check_literature()
+    check_seed_and_citations(files)
     check_front_matter(files)
     gh = os.environ.get("GITHUB_ACTIONS") == "true"
     for w in warns:

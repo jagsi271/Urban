@@ -25,3 +25,8 @@ table.sortable th[aria-sort="descending"]::after { content: " ▼"; }
 table.atlas-pop { font-size: .8rem; margin: .4rem 0 .2rem; border-collapse: collapse; }
 table.atlas-pop th, table.atlas-pop td { padding: .1rem .4rem; text-align: right; border-bottom: 1px solid #e2e8f0; }
 table.atlas-pop td:first-child { text-align: left; }
+
+// Library
+.lib-status { margin: .5rem 0; }
+.lib-table td small { color: #64748b; }
+.lib-table td:nth-child(2) { min-width: 16rem; }

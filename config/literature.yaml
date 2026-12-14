@@ -1,0 +1,13 @@
+# Zotero sync settings (scripts/literature_sync.py, run by the "Literature" GitHub Action).
+# The repository is public, so whatever is synced shows on the Library page.
+
+# Sync one collection only: put its 8-character key here (from the collection's web URL
+# on zotero.org). Leave empty to sync the whole library.
+collection: ""
+
+# Items carrying any of these Zotero tags are never synced.
+exclude_tags:
+  - private
+  - do-not-publish
+
+max_items: 5000

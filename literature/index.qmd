@@ -1,9 +1,65 @@
 ---
 title: "Library"
+toc: false
+page-layout: full
+listing:
+  id: notes-listing
+  contents: "notes/*.md"
+  type: table
+  fields: [title, reading_status, themes]
+  field-display-names:
+    reading_status: Status
+    themes: Themes
+  sort: "title"
 ---
 
-Your Zotero library, synced by a scheduled GitHub Action. Every entry is checked against
-OpenAlex or Crossref, and anything that can't be matched is flagged <span class="badge-unverified">unverified</span>.
-Your reading notes live in `literature/notes/`, one file per paper, named by Zotero item key.
+Your Zotero library, copied here once a day by a GitHub Action. Each entry is checked against
+OpenAlex or Crossref; anything that can't be matched by DOI, or by title, year and first author,
+is marked <span class="badge-unverified">unverified</span> with the reason. Only verified entries go into
+`references/references.bib`, which is what the theory and case pages cite.
 
-<span class="badge-phase">Phase 3</span> Sync, verification, tag filters and the seed reading list arrive in phase 3.
+::: {.callout-warning appearance="simple"}
+**This site is public**, so the whole library listed here can be seen by anyone. To share only part of
+it, name a Zotero collection in `config/literature.yaml`, or tag items `private` to leave them out.
+:::
+
+<div id="lib-status" class="lib-status">Loading…</div>
+
+<div class="atlas-filters">
+<input id="l-search" type="search" placeholder="Search title, author or venue" aria-label="Search the library">
+<select id="l-tag" aria-label="Tag"><option value="">All tags</option></select>
+<select id="l-type" aria-label="Type"><option value="">All types</option></select>
+<select id="l-check" aria-label="Check"><option value="">Checked and unchecked</option><option value="yes">Verified only</option><option value="no">Unverified only</option></select>
+</div>
+
+<div class="table-wrap"><table id="lib-table" class="sortable lib-table"><thead><tr>
+<th data-k="year">Year</th><th data-k="title">Title</th><th data-k="authors">Authors</th><th data-k="container">Venue</th><th data-k="check">Check</th><th data-k="note">Note</th>
+</tr></thead><tbody></tbody></table></div>
+
+<script src="../assets/library.js"></script>
+
+## Seed reading list {#seed}
+
+<div id="seed-status">Loading…</div>
+
+A starting set of works on studentification, anchor institutions, knowledge cities, education hubs,
+coaching and shadow education, gentrification, the right to the city and student mobility. It is an
+import file only, so it is not listed on this site. Every entry was matched against OpenAlex or Crossref,
+and its details come from there, not from a hand-typed list.
+
+- [seed-list.ris](seed/seed-list.ris): for Zotero, Mendeley or EndNote
+- [seed-list.bib](seed/seed-list.bib): BibTeX, for LaTeX or Zotero
+
+**To import it into Zotero:** download `seed-list.ris`, then in Zotero choose **File → Import…**,
+pick the file and tick "Place imported collections and items into new collection". On the tablet, open
+zotero.org, sign in, and use **Import** under the library menu if your Zotero version offers it, or
+import on a computer. The candidates and their check results are in `config/seed_candidates.yaml` and
+`data/derived/seed_check.csv`.
+
+## Reading notes
+
+One Markdown file per paper in `literature/notes/`, named by Zotero item key, from
+`_templates/paper-note.md`. A paper with a note shows a link in the table above.
+
+::: {#notes-listing}
+:::

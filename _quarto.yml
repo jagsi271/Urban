@@ -5,6 +5,8 @@ project:
   resources:
     - data/derived/**
     - assets/*.js
+    - literature/seed/seed-list.ris
+    - literature/seed/seed-list.bib
   # Folders starting with "_" (like _templates) are never rendered.
   render:
     - "**/*.qmd"

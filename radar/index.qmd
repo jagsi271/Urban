@@ -9,7 +9,8 @@ listing:
   fields: [date, title, description]
 ---
 
-Every Monday a GitHub Action searches OpenAlex for new work on the keywords in
-`config/radar.yaml` and writes a dated digest here, leaving out what's already in your Zotero library.
-
-<span class="badge-phase">Phase 3</span>
+Every Monday morning a GitHub Action searches OpenAlex for new work on the searches in
+`config/radar.yaml` and writes a dated digest here. It leaves out anything already in your Zotero
+library, the seed list or an earlier digest, so each work appears once. The digest lists what OpenAlex
+returns and is not checked or filtered by hand, so some entries will be off topic. To change the searches,
+edit `config/radar.yaml` on GitHub.

@@ -1,5 +1,5 @@
-# Weekly radar (phase 3): OpenAlex search terms run every Monday.
-# Edit freely; one line per search. Quotes make a phrase search.
+# Weekly radar: OpenAlex search terms run every Monday (scripts/radar.py).
+# Edit freely; one line per search. Quotes make a phrase search; AND / OR / NOT work.
 keywords:
   - studentification
   - '"student housing"'
@@ -11,5 +11,7 @@ keywords:
   - '"education city" OR "knowledge park" OR "university town"'
   - '"international branch campus"'
   - '"university" AND "gentrification"'
-since_days: 7
+# Look back this many days by publication date. OpenAlex adds works with a delay, so a
+# longer window catches late arrivals; each work is listed only once across digests.
+lookback_days: 30
 max_per_keyword: 25

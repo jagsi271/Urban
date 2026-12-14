@@ -1,0 +1,50 @@
+name: Weekly radar
+
+# Every Monday: new OpenAlex works for the searches in config/radar.yaml, minus what is
+# already in your Zotero library, the seed list or an earlier digest. OPENALEX_API_KEY is optional.
+
+on:
+  schedule:
+    - cron: "0 1 * * 1"   # Monday 06:30 India time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: literature
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Search OpenAlex
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python scripts/radar.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add radar/ data/derived/radar_seen.json
+          if git diff --cached --quiet; then
+            echo "CHANGED=0" >> "$GITHUB_ENV"
+          else
+            git commit -m "Weekly radar ($(date -u +%Y-%m-%d))"
+            git pull --rebase origin main
+            git push origin HEAD:main
+            echo "CHANGED=1" >> "$GITHUB_ENV"
+          fi
+      - name: Rebuild the site
+        if: env.CHANGED == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish.yml --ref main
