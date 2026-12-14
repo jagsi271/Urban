@@ -1,0 +1,53 @@
+{
+ "tier2": {
+  "IN": {
+   "source": "Wikidata Query Service (CC0)",
+   "selection": "items with an AISHE code (P6392) and a coordinate (P625)",
+   "pulled_at": "2026-12-14 13:47 UTC",
+   "institutions": 4762,
+   "usable_for_counts": 4416,
+   "by_aishe_kind": {
+    "college": 3539,
+    "university": 1118,
+    "standalone institution": 95,
+    "college; university": 7,
+    "unknown": 2,
+    "college; standalone institution": 1
+   }
+  }
+ },
+ "categories": {
+  "student_housing": "PGs, hostels and student housing",
+  "eateries": "Eateries and cafés",
+  "stationery_photocopy": "Stationery and photocopy shops",
+  "libraries_reading_rooms": "Libraries and reading rooms",
+  "coaching": "Coaching centres",
+  "transit_stops": "Transit stops",
+  "landuse": "Residential vs commercial land use (share of ring area)"
+ },
+ "osm": {
+  "IN": {
+   "source": "OpenStreetMap extract from Geofabrik (https://download.geofabrik.de/asia/india-latest.osm.pbf)",
+   "osm_snapshot": "2026-12-13T21:20:59Z",
+   "processed_at": "2026-12-14 14:46 UTC",
+   "features_read": 2426077,
+   "features_by_group": {
+    "student_housing": 11815,
+    "eateries": 65359,
+    "stationery_photocopy": 4936,
+    "libraries_reading_rooms": 8676,
+    "coaching": 1873,
+    "transit_stops": 56996
+   },
+   "points": {
+    "anchors": 34,
+    "tier2": 4416
+   },
+   "buffers_m": [
+    500,
+    1000,
+    2000
+   ]
+  }
+ }
+}

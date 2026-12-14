@@ -1,0 +1,76 @@
+point_id,anchor_name,pattern,rank,osm_name,osm_id,osm_tags,osm_lat,osm_lon,distance_m,coords_checked
+delhi-north-campus/arts-faculty,"University of Delhi, Arts Faculty",University of Delhi,1,University of Delhi,node/6362341629,,28.688345,77.214788,469,False
+delhi-north-campus/arts-faculty,"University of Delhi, Arts Faculty",University of Delhi,2,University of Delhi,node/6362341626,,28.688152,77.214808,469,False
+delhi-north-campus/kamla-nagar,Kamla Nagar market,Kamla Nagar,1,Kamla Nagar,relation/3694062,landuse=residential,28.681082,77.204279,54,False
+delhi-north-campus/kamla-nagar,Kamla Nagar market,Kamla Nagar,2,Kamla Nagar,way/971289711,landuse=residential,28.681271,77.203104,91,False
+delhi-north-campus/kamla-nagar,Kamla Nagar market,Kamla Nagar,3,Kamla Nagar,node/2823928902,place=suburb,28.680675,77.20395,92,False
+delhi-north-campus/hudson-lane,Hudson Lane,Hudson Lane,1,Hudson Lane NDPL Office,node/13511267404,,28.694097,77.204287,158,False
+delhi-north-campus/hudson-lane,Hudson Lane,Hudson Lane,2,Hudson Lane NDPL Office,node/13511267405,,28.693698,77.204714,212,False
+delhi-munirka-ber-sarai/ber-sarai,Ber Sarai,Ber Sarai,1,Ber Sarai,relation/3892888,landuse=residential,28.548221,77.181122,221,False
+delhi-munirka-ber-sarai/ber-sarai,Ber Sarai,Ber Sarai,2,Ber Sarai,way/1095295338,landuse=residential,28.548421,77.180976,234,False
+delhi-munirka-ber-sarai/ber-sarai,Ber Sarai,Ber Sarai,3,Ber Sarai,way/1095295338,landuse=residential,28.548421,77.180976,234,False
+delhi-munirka-ber-sarai/katwaria-sarai,Katwaria Sarai,Katwaria Sarai,1,Katwaria Sarai,node/5304347315,,28.540414,77.18517,685,False
+delhi-munirka-ber-sarai/katwaria-sarai,Katwaria Sarai,Katwaria Sarai,2,Katwaria Sarai,node/5545512792,,28.540441,77.185543,721,False
+delhi-munirka-ber-sarai/katwaria-sarai,Katwaria Sarai,Katwaria Sarai,3,Katwaria Sarai,node/325491415,place=neighbourhood,28.541894,77.186277,848,False
+delhi-munirka-ber-sarai/munirka,Munirka village,Munirka,1,Munirka,node/2707129357,place=locality,28.554886,77.171084,153,False
+delhi-munirka-ber-sarai/munirka,Munirka village,Munirka,2,Munirka/Family Planning Association of India,node/5134453887,,28.556684,77.174279,235,False
+delhi-munirka-ber-sarai/munirka,Munirka village,Munirka,3,Munirka/Family Planning Association of India,node/5253725787,,28.557019,77.174531,272,False
+delhi-mukherjee-nagar/mukherjee-nagar,Mukherjee Nagar,Mukherjee Nagar,1,Mukherjee Nagar Police Station (Guru Tegh Bahadur Nagar),way/351080768,amenity=police,28.700278,77.209249,637,False
+delhi-mukherjee-nagar/mukherjee-nagar,Mukherjee Nagar,Mukherjee Nagar,2,Mukherjee Nagar Police Station (Guru Tegh Bahadur Nagar),way/351080768,amenity=police,28.700277,77.209273,637,False
+delhi-mukherjee-nagar/mukherjee-nagar,Mukherjee Nagar,Mukherjee Nagar,3,Mukherjee Nagar Police Station (Guru Tegh Bahadur Nagar),way/1530653132,amenity=police,28.700106,77.209199,656,False
+delhi-old-rajinder-nagar/old-rajinder-nagar,Old Rajinder Nagar,Old Rajinder Nagar,,,,,,,,False
+delhi-laxmi-nagar/laxmi-nagar,Laxmi Nagar,Laxmi Nagar,1,Laxmi Nagar,node/9415047898,,28.630597,77.277523,11,False
+delhi-laxmi-nagar/laxmi-nagar,Laxmi Nagar,Laxmi Nagar,2,Laxmi Nagar,node/4444470083,,28.630885,77.277892,57,False
+delhi-laxmi-nagar/laxmi-nagar,Laxmi Nagar,Laxmi Nagar,3,Laxmi Nagar,node/5822184064,,28.631282,77.278804,154,False
+greater-noida-knowledge-park/knowledge-park-2,"Knowledge Park II, Greater Noida",Knowledge Park II,1,Knowledge Park II,node/13652324957,,28.461851,77.496605,646,False
+greater-noida-knowledge-park/knowledge-park-2,"Knowledge Park II, Greater Noida",Knowledge Park II,2,Knowledge Park II,node/13652324969,,28.462179,77.497053,690,False
+greater-noida-knowledge-park/knowledge-park-2,"Knowledge Park II, Greater Noida",Knowledge Park II,3,Knowledge Park II,way/696190204,,28.457021,77.50027,1147,False
+greater-noida-knowledge-park/noida-sector-62,Noida Sector 62 institutional area,Noida Sector 62 institutional,,,,,,,,False
+sonipat-education-city/rai-education-city,"Rajiv Gandhi Education City, Rai",Rajiv Gandhi Education City,1,"Fire Station, Rajiv Gandhi Education City",way/1418186598,amenity=fire_station,28.944425,77.102037,175,False
+sonipat-education-city/rai-education-city,"Rajiv Gandhi Education City, Rai",Rajiv Gandhi Education City,2,"Fire Station, Rajiv Gandhi Education City",way/1418186598,amenity=fire_station,28.944265,77.102034,193,False
+sonipat-education-city/rai-education-city,"Rajiv Gandhi Education City, Rai",Rajiv Gandhi Education City,3,Rajiv Gandhi Education City,way/153226347,place=locality,28.937913,77.109444,1155,False
+gurugram-education-belt/gurugram-placeholder,Gurugram (area still to be defined),Gurugram (area still to be defined),,,,,,,,False
+ahmedabad-cept-iima/cept,CEPT University,CEPT University,1,Cept University Entrance,node/3779614561,,23.038787,72.550417,165,False
+ahmedabad-cept-iima/cept,CEPT University,CEPT University,2,CEPT University Parking Space,node/3239343341,amenity=parking,23.038541,72.550564,192,False
+ahmedabad-cept-iima/cept,CEPT University,CEPT University,3,CEPT University,way/190709072,amenity=university,23.037365,72.550042,260,False
+ahmedabad-cept-iima/iim-a,IIM Ahmedabad (old campus),IIM Ahmedabad (old campus),,,,,,,,False
+ahmedabad-cept-iima/gujarat-university,Gujarat University,Gujarat University,1,Gujarat University,way/328552718,amenity=university,23.037229,72.543905,138,False
+ahmedabad-cept-iima/gujarat-university,Gujarat University,Gujarat University,2,Gujarat University,way/328552718,amenity=university,23.037012,72.543731,142,False
+ahmedabad-cept-iima/gujarat-university,Gujarat University,Gujarat University,3,Gujarat University Library,way/376974751,amenity=library,23.038276,72.547883,355,False
+gandhinagar-education-cluster/iit-gandhinagar,"IIT Gandhinagar, Palaj",IIT Gandhinagar,1,Old Mess IIT Gandhinagar,way/693611738,amenity=food_court,23.210859,72.685634,182,False
+gandhinagar-education-cluster/iit-gandhinagar,"IIT Gandhinagar, Palaj",IIT Gandhinagar,2,Old Mess IIT Gandhinagar,way/693611738,amenity=food_court,23.210792,72.685626,184,False
+gandhinagar-education-cluster/iit-gandhinagar,"IIT Gandhinagar, Palaj",IIT Gandhinagar,3,IIT Gandhinagar,node/5216737197,amenity=college,23.214821,72.686573,453,False
+gandhinagar-education-cluster/pdeu,Pandit Deendayal Energy University,Pandit Deendayal Energy University,1,Pandit Deendayal Energy University,way/361583948,amenity=university,23.155303,72.665261,191,False
+gandhinagar-education-cluster/pdeu,Pandit Deendayal Energy University,Pandit Deendayal Energy University,2,Pandit Deendayal Energy University,way/361583948,amenity=university,23.15518,72.665664,213,False
+kota-coaching/talwandi,Talwandi,Talwandi,1,City Dispensary Talwandi,node/7271430302,,25.148851,75.838986,440,False
+kota-coaching/landmark-city,"Landmark City, Kunhari",Landmark City,,,,,,,,False
+pune-kothrud-university/kothrud,Kothrud,Kothrud,1,Kothrud,way/1428534377,landuse=residential,18.507869,73.809082,172,False
+pune-kothrud-university/kothrud,Kothrud,Kothrud,2,Kothrud,way/1428534377,landuse=residential,18.507869,73.809082,172,False
+pune-kothrud-university/kothrud,Kothrud,Kothrud,3,Kothrud,node/2194045720,,18.503889,73.807673,402,False
+pune-kothrud-university/sppu,Savitribai Phule Pune University,Savitribai Phule Pune University,1,Savitribai Phule Pune University,way/995138926,amenity=university,18.553135,73.826822,205,False
+pune-kothrud-university/sppu,Savitribai Phule Pune University,Savitribai Phule Pune University,2,Savitribai Phule Pune University,way/995138926,amenity=university,18.553247,73.827169,243,False
+pune-kothrud-university/sppu,Savitribai Phule Pune University,Savitribai Phule Pune University,3,Savitribai Phule Pune University,node/13647113362,,18.542347,73.827173,1152,False
+bengaluru/iisc,Indian Institute of Science,Indian Institute of Science,1,Indian Institute of Science,relation/9676004,amenity=university,13.022271,77.566183,93,False
+bengaluru/iisc,Indian Institute of Science,Indian Institute of Science,2,Indian Institute of Science,way/33133158,,13.022271,77.566183,93,False
+bengaluru/iisc,Indian Institute of Science,Indian Institute of Science,3,Indian Institute of Science,way/33133158,,13.02249,77.566256,97,False
+bengaluru/jnanabharathi,"Bangalore University, Jnanabharathi",Bangalore University,1,Bangalore University Quarters,node/9167881071,,12.951778,77.499756,393,False
+bengaluru/jnanabharathi,"Bangalore University, Jnanabharathi",Bangalore University,2,Bangalore University Bus stop,node/3371451049,,12.952086,77.499989,406,False
+bengaluru/jnanabharathi,"Bangalore University, Jnanabharathi",Bangalore University,3,Bangalore University,relation/14073160,amenity=university,12.94499,77.506549,665,False
+hyderabad-gachibowli/uoh,University of Hyderabad,University of Hyderabad,1,University of Hyderabad,node/6654362285,amenity=college,17.457626,78.330882,481,False
+hyderabad-gachibowli/uoh,University of Hyderabad,University of Hyderabad,2,University of Hyderabad,way/277804473,amenity=university,17.451721,78.328116,558,False
+hyderabad-gachibowli/uoh,University of Hyderabad,University of Hyderabad,3,University of Hyderabad,way/277804473,amenity=university,17.451756,78.328349,563,False
+hyderabad-gachibowli/iiit-h,IIIT Hyderabad,IIIT Hyderabad,,,,,,,,False
+prayagraj-coaching/allahabad-university-katra,University of Allahabad – Katra,University of Allahabad – Katra,,,,,,,,False
+patna-coaching/ashok-rajpath,Patna University – Ashok Rajpath,Patna University – Ashok Rajpath,,,,,,,,False
+indore-coaching/bhawarkua,Bhawarkua,Bhawarkua,,,,,,,,False
+manipal/mahe,Manipal Academy of Higher Education,Manipal Academy of Higher Education,,,,,,,,False
+vellore/vit,"VIT, Katpadi",VIT,1,VIT,node/10219868365,,12.968142,79.156252,99,False
+vellore/vit,"VIT, Katpadi",VIT,2,VIT,node/6367812228,,12.968128,79.155531,109,False
+vellore/vit,"VIT, Katpadi",VIT,3,VIT Guest House,relation/21227412,tourism=guest_house,12.967787,79.158851,337,False
+vellore/cmc,Christian Medical College,Christian Medical College,1,Christian Medical College Hospital,way/120272987,amenity=hospital,12.924861,79.135194,26,False
+vellore/cmc,Christian Medical College,Christian Medical College,2,Christian Medical College Hospital,way/120272987,amenity=hospital,12.92476,79.135175,33,False
+vellore/cmc,Christian Medical College,Christian Medical College,3,Christian Medical College Schell Eye Hospital,node/7825122294,amenity=hospital,12.913067,79.133448,1338,False
+kharagpur/iit-kgp,IIT Kharagpur,IIT Kharagpur,1,Old Building IIT Kharagpur,way/1481028088,tourism=museum,22.319584,87.315448,720,False
+kharagpur/iit-kgp,IIT Kharagpur,IIT Kharagpur,2,Old Building IIT Kharagpur,way/1481028088,tourism=museum,22.319592,87.315452,721,False
+kharagpur/iit-kgp,IIT Kharagpur,IIT Kharagpur,3,Puri Gate Entry IIT Kharagpur,way/1481028059,tourism=information,22.322307,87.310039,814,False
+pilani/bits,BITS Pilani,BITS Pilani,,,,,,,,False
