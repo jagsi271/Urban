@@ -128,3 +128,22 @@ osm_categories:
     label: Residential vs commercial land use (share of ring area)
     area: true
     filters: ['landuse=residential|commercial|retail']
+
+# Change over time around each site (scripts/change_over_time.py, "Change over time" Action).
+# Summary values only; the rasters are downloaded, read and deleted on GitHub's servers.
+change_over_time:
+  # Which points get values: tier1 (the anchors in sites.yaml) or tier1_and_tier2 (also every
+  # usable Tier 2 institution; much slower, and the result file grows to several MB).
+  points: tier1
+  ghsl:
+    # GHS-BUILT-S R2023A epochs. 2025 and 2030 exist too, but they are JRC projections.
+    epochs: [1975, 1980, 1985, 1990, 1995, 2000, 2005, 2010, 2015, 2020, 2025]
+    projected_from: 2025
+    radii_m: [500, 1000, 2000]
+  night_lights:
+    # Harmonized DMSP-VIIRS night lights, Li et al. (2020), figshare article 9828827.
+    # About 1 km cells, so only the 1 km and 2 km rings are meaningful.
+    figshare_article: 9828827
+    years: all
+    radii_m: [1000, 2000]
+    lit_threshold_dn: 7

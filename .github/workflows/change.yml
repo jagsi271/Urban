@@ -1,0 +1,66 @@
+name: Change over time
+
+# Built-up area (GHSL) and night-time lights around every site, for each year the data
+# covers. Rasters are downloaded, read and deleted on GitHub's servers; only summary values
+# in data/derived/ are committed. Runs once a year (new night-light years appear yearly),
+# or by hand: Actions tab -> Change over time -> Run workflow. Rerun it after moving or
+# adding a point in config/sites.yaml.
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "ghsl or lights to rebuild one source; leave empty for both"
+        required: false
+        default: ""
+  schedule:
+    - cron: "0 3 15 2 *"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: change-over-time
+  cancel-in-progress: false
+
+jobs:
+  change:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        run: pip install -r requirements.txt -r requirements-atlas.txt
+      - name: Built-up area and night lights per ring
+        env:
+          ONLY: ${{ inputs.only }}
+        run: |
+          if [ -n "$ONLY" ]; then
+            python scripts/change_over_time.py --only "$ONLY"
+          else
+            python scripts/change_over_time.py
+          fi
+      - name: Check file sizes
+        run: python scripts/check_repo.py
+      - name: Commit the new numbers
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/derived/change_over_time.csv data/derived/change_meta.json
+          if git diff --cached --quiet; then
+            echo "No changes."
+            echo "CHANGED=0" >> "$GITHUB_ENV"
+          else
+            git commit -m "Change over time: rebuild ($(date -u +%Y-%m-%d))"
+            for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
+            echo "CHANGED=1" >> "$GITHUB_ENV"
+          fi
+      - name: Rebuild the site
+        if: env.CHANGED == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish.yml --ref main

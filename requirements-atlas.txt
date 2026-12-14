@@ -2,3 +2,4 @@
 # Also needs the osmium command-line tool: sudo apt install osmium-tool
 numpy>=1.26
 shapely>=2.0
+rasterio>=1.3   # scripts/change_over_time.py
