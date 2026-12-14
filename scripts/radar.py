@@ -51,6 +51,22 @@ def known() -> tuple[set[str], set[str]]:
     return ids, titles
 
 
+def on_topic(kw: str, title: str, inverted: dict | None) -> bool:
+    """OpenAlex's search also matches full text, which brings in many off-topic works.
+    Keep a work only if its title or abstract holds the search terms: any OR branch whose
+    AND parts (quoted phrases or words) all appear."""
+    words = []
+    for w, pos in (inverted or {}).items():
+        for p in pos:
+            words.append((p, w))
+    text = " " + refcheck.norm(title + " " + " ".join(w for _, w in sorted(words))) + " "
+    for branch in re.split(r"\s+OR\s+", kw):
+        parts = [p for p in re.split(r"\s+AND\s+", branch) if p.strip()]
+        if parts and all(" " + refcheck.norm(p.strip().strip('"')) in text for p in parts):
+            return True
+    return False
+
+
 def main() -> int:
     cfg = yaml.safe_load(CFG.read_text())
     lookback = int(cfg.get("lookback_days", 30))
@@ -68,8 +84,8 @@ def main() -> int:
             "search": kw,
             "filter": f"from_publication_date:{since},to_publication_date:{today}",
             "sort": "publication_date:desc",
-            "per_page": per_kw,
-            "select": refcheck.SELECT,
+            "per_page": 100,
+            "select": refcheck.SELECT + ",abstract_inverted_index",
             })
         except urllib.error.HTTPError as e:
             failed += 1
@@ -78,7 +94,11 @@ def main() -> int:
             continue
         entries = []
         for w in (data or {}).get("results", []):
+            if len(entries) >= per_kw:
+                break
             rec = refcheck._from_openalex(w)
+            if not on_topic(kw, rec["title"], w.get("abstract_inverted_index")):
+                continue
             keys = {k.lower() for k in (rec["doi"], rec["openalex_id"]) if k}
             nt = refcheck.norm(rec["title"])
             if not rec["title"] or keys & ids or nt in titles:
