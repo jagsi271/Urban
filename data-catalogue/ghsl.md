@@ -10,7 +10,7 @@ access: open
 access_method: Direct download from the JRC data catalogue; also in Google Earth Engine
 url: https://data.jrc.ec.europa.eu/dataset/9f06f36f-4b11-47ec-abb0-4f8b7b1d72ea
 used_by_scripts:
-- scripts/ (phase 5)
+- scripts/change_over_time.py
 last_checked: '2026-12-14'
 draft: false
 ---
@@ -41,5 +41,13 @@ doi:[10.2905/9F06F36F-4B11-47EC-ABB0-4F8B7B1D72EA](https://doi.org/10.2905/9F06F
 
 ## How this workspace uses it
 
-Phase 5 script: built-up share inside each ring for every epoch, so areas can be compared
-before and after an institution opened. Summary values only. Rasters stay in `data/raw/`.
+`scripts/change_over_time.py` (run by the **Change over time** Action) downloads the
+10-degree tiles of the WGS84 version (3 arc-seconds, about 90 m cells) that cover the Tier 1
+points, for every epoch from 1975 to 2025. For each point and ring (500 m, 1 km, 2 km) it adds
+up the built-up square metres of the cells whose centres fall inside the ring and divides by
+the ring's area. The result is a built-up share in per cent. Tiles are deleted after use; only
+the summary table `data/derived/change_over_time.csv` is kept. 2025 is a projection and is
+shaded on the charts. 2030 is left out.
+
+Shown on each case page under "Timeline of urban change", in the atlas popups and on the
+comparison page.

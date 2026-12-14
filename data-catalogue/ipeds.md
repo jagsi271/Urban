@@ -35,5 +35,5 @@ Free download, no account needed for the complete data files.
 
 ## How this workspace uses it
 
-Not scripted. Phase 5: enrolment for Penn and Drexel (Philadelphia), UC Berkeley and the
+Not scripted. Possible use: enrolment for Penn and Drexel (Philadelphia), UC Berkeley and the
 University of Michigan (Ann Arbor).

@@ -12,3 +12,6 @@ draft: false
 ## Academic note
 
 ## References
+
+::: {#refs}
+:::

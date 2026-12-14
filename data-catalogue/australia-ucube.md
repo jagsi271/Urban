@@ -35,4 +35,4 @@ before reusing tables.
 
 ## How this workspace uses it
 
-Not scripted. Phase 5: student numbers for the Melbourne and Sydney cases.
+Not scripted. Possible use: student numbers for the Melbourne and Sydney cases.

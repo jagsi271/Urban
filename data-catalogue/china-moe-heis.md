@@ -36,4 +36,4 @@ list from here, so check it before relying on it.
 
 ## How this workspace uses it
 
-Not scripted. Phase 5: which institutions are in the Guangzhou and Songjiang university towns.
+Not scripted. Possible use: which institutions are in the Guangzhou and Songjiang university towns.

@@ -17,4 +17,6 @@ listing:
 About 30 core terms, each with a plain-language definition, a short academic note and
 one to three checked references, marked <span class="badge-review">needs my review</span> until approved.
 
-<span class="badge-phase">Phase 6</span>
+Terms marked *needs my review* were written from the checked seed list and wait for your
+approval. To add a term, copy `_templates/glossary-term.md` into `glossary/`. Only cite works
+that are in `references/references.bib`, so every reference stays checked.

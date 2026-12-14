@@ -35,4 +35,4 @@ Free to download. Use is under the portal's public-data terms.
 
 ## How this workspace uses it
 
-Not scripted. Phase 5: founding dates and campus addresses for the Sinchon universities.
+Not scripted. Possible use: founding dates and campus addresses for the Sinchon universities.

@@ -4,6 +4,11 @@ listing:
   contents: ["**/*.md", "!index.qmd"]
   type: table
   fields: [title, kind, audience, language]
+  field-display-names:
+    title: "Instrument or how-to"
+    kind: "Kind"
+    audience: "For"
+    language: "Language"
   sort: "title"
   filter-ui: true
 ---
@@ -12,4 +17,7 @@ Survey instruments for students, landlords and PG owners, shopkeepers, long-term
 coaching staff; interview guides; consent forms in English and Hindi; observation checklists;
 and how-tos for buffer analysis, Overpass queries and GHSL/VIIRS change detection.
 
-<span class="badge-phase">Phase 6</span>
+Everything here is a draft to adapt: pilot each instrument and get your ethics committee's
+approval before fieldwork. Instruments never ask for names or phone numbers; respondents are
+recorded by anonymised ID (see [anonymising field data](howto/anonymising-field-data.md)).
+To add an instrument, copy `_templates/method.md` into the right folder.
