@@ -133,11 +133,23 @@ the Literature workflow checks each one against OpenAlex and Crossref and writes
 Copy `_templates/paper-note.md` to `literature/notes/<zotero-item-key>.md` and fill it in. The
 Library links to it and the notes list picks it up.
 
-### Changing radar keywords
+### Weekly radar: how it runs
 
-Edit `config/radar.yaml` (one search per line; quotes for phrases, AND / OR / NOT allowed).
-The **Weekly radar** workflow runs every Monday at 06:30 India time, or any time from
-**Actions → Weekly radar → Run workflow**.
+Nothing needs doing by hand. Every Monday at 06:30 India time GitHub runs the **Weekly radar**
+workflow on its own servers: it searches OpenAlex, writes `radar/<date>.md`, commits it and rebuilds
+the site. You don't need a computer on, and no one needs to start it.
+
+**Changing the searches from the tablet:** open `config/radar.yaml` in the GitHub app or on
+github.com, tap the pencil (Edit), change the lines under `keywords:` (one search per line; quotes
+for phrases, AND / OR / NOT allowed) and commit. The next Monday run uses the new list. To see
+results straight away, open **Actions → Weekly radar → Run workflow**.
+
+**If the radar stops:** GitHub pauses scheduled workflows in a public repository after 60 days with
+no activity in the repository. GitHub's documentation doesn't say whether the workflows' own
+commits count as activity, so if you go two months without editing anything, check **Actions**
+now and then. To turn a paused workflow back on: **Actions** tab → choose **Weekly radar** (and
+**Literature**) in the list on the left → **Enable workflow**, then **Run workflow** once.
+Any edit you commit, even a small one from the tablet, counts as activity.
 
 ### Citing
 

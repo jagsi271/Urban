@@ -67,6 +67,33 @@ def validate(sites: list[dict], tax: dict) -> list[str]:
     return errors
 
 
+def write_institutions(sites: list[dict]) -> None:
+    """data/derived/institutions.csv: one row per institution, with the checked founding year
+    from sites.yaml (founded + founded_source) and the unchecked Wikidata year beside it."""
+    wd = {}
+    wd_file = OUT / "institutions_wikidata.csv"
+    if wd_file.exists():
+        with wd_file.open(encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                wd[(r["site_id"], r["institution"])] = r
+    rows = []
+    for s in sites:
+        for i in s.get("institutions") or []:
+            w = wd.get((s["id"], i.get("name", "")), {})
+            rows.append({
+                "site_id": s["id"], "institution": i.get("name", ""), "type": i.get("type", ""),
+                "founded": i.get("founded") or "", "founded_source": i.get("founded_source") or "",
+                "wikidata": w.get("wikidata") or i.get("wikidata") or "",
+                "wikidata_inception": w.get("inception", ""), "wikidata_note": w.get("inception_note", ""),
+                "wikidata_match": w.get("match", ""),
+            })
+    with (OUT / "institutions.csv").open("w", newline="", encoding="utf-8") as fh:
+        wr = csv.DictWriter(fh, fieldnames=["site_id", "institution", "type", "founded", "founded_source",
+                                            "wikidata", "wikidata_inception", "wikidata_note", "wikidata_match"])
+        wr.writeheader()
+        wr.writerows(rows)
+
+
 def main() -> int:
     sites, tax = load()
     errors = validate(sites, tax)
@@ -118,6 +145,7 @@ def main() -> int:
         w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
         w.writeheader()
         w.writerows(rows)
+    write_institutions(sites)
     print(f"Wrote {len(rows)} sites and {len(features)} anchor points to data/derived/")
     return 0
 

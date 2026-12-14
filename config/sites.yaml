@@ -102,7 +102,7 @@ sites:
     anchors:
       - {id: laxmi-nagar, name: "Laxmi Nagar", lat: 28.6305, lon: 77.2775, coords_checked: true, coords_source: "Hand point within about 10 m of the OpenStreetMap feature named Laxmi Nagar (node/9415047898), 2026-12-14"}
     institutions:
-      - {name: Commerce, CA and computer coaching cluster, type: coaching, wikidata: "", founded: "", founded_source: ""}
+      - {name: "Commerce, CA and computer coaching cluster", type: coaching, wikidata: "", founded: "", founded_source: ""}
 
   # ---------------------------------------------------------------- NCR
   - id: greater-noida-knowledge-park
