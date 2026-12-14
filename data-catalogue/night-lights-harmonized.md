@@ -5,7 +5,7 @@ publisher: Li, Zhou, Zhao and Zhao (figshare)
 measures: Yearly night-time brightness on the DMSP scale (0 to 63)
 geography: Global; 30 arc-second grid (about 1 km)
 years: 1992–2024, yearly (2014 onwards converted from VIIRS)
-licence: Not confirmed yet (the paper describing it is CC BY)
+licence: Not stated on the figshare record (the paper is CC BY)
 access: open
 access_method: Direct download from figshare, no account
 url: https://doi.org/10.6084/m9.figshare.9828827.v10
@@ -27,7 +27,7 @@ Global, about 1 km cells, every year from 1992 to 2024 (version 10 on figshare).
 
 ## Licence and access
 
-Open download from figshare with no account. The figshare record's licence is still to be confirmed; the paper is open access under CC BY.Cite the data as: Li, X., Zhou, Y.,
+Open download from figshare with no account. The figshare record states no licence (checked through its API on 14 December 2026); the paper is open access under CC BY. Cite both when you use it. Cite the data as: Li, X., Zhou, Y.,
 Zhao, M. and Zhao, X. (2020), "A harmonized global nighttime light dataset 1992–2018",
 *Scientific Data* 7, 168, doi:[10.1038/s41597-020-0510-y](https://doi.org/10.1038/s41597-020-0510-y) (checked against OpenAlex on 14 December 2026), and the figshare record
 doi:[10.6084/m9.figshare.9828827.v10](https://doi.org/10.6084/m9.figshare.9828827.v10).

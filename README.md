@@ -39,6 +39,11 @@ site in about a minute or two.
   `parked` or `dropped` to move it between groups on the Idea log.
 - **Add a field note:** copy `_templates/field-note.md` into `fieldnotes/FN-YYYYMMDD-SITE-NN.md`.
   Use respondent IDs only. The quality check fails on anything that looks like a phone or email.
+- **Add a glossary term:** copy `_templates/glossary-term.md` into `glossary/<term>.md`. Cite only
+  keys that are in `references/references.bib` (the quality check warns otherwise). When you have
+  checked a term, change `review_status: needs my review` to `approved`. Same for theory pages.
+- **Add a survey, guide or checklist:** copy `_templates/method.md` into the matching folder under
+  `methods/` (`surveys/`, `interview-guides/`, `consent/`, `observation/`, `howto/`).
 - **Hide any page:** add `draft: true` to its front-matter.
 
 To create a file: open the folder → **Add file → Create new file** → paste the template → **Commit changes**.

@@ -13,8 +13,8 @@ of each phase.
 | 2 | Data catalogue and India atlas | Done |
 | 3 | Literature sync, weekly radar, theory map | Done (Zotero waits for your key) |
 | 4 | Tier 1 case studies and comparison page | Done (pages are skeletons for you to fill) |
-| 5 | International atlas and change-over-time layers | Not started |
-| 6 | Glossary and methods kit | Not started |
+| 5 | International atlas and change-over-time layers | In progress (scripts running) |
+| 6 | Glossary and methods kit | Done (glossary needs your review) |
 
 ## Approximated or not yet checked
 
@@ -41,8 +41,7 @@ of each phase.
   reports). Timelines, zoning and PG rules are all TODO.
 - **Key literature on case pages:** works from the checked seed list chosen by topic. Most do
   not study that site; the page says so.
-- **Comparison table:** counts are averages across a site's points; sites outside India show –
-  until phase 5.
+- **Comparison table:** counts and change figures are averages across a site's points.
 - **Feature groups found by name:** PGs, reading rooms, photocopy shops and coaching centres
   are partly found by words in their names (English only), so counts are approximate.
   The "hostel" tag also includes backpacker hostels.
@@ -53,9 +52,27 @@ of each phase.
   because the AISHE directory couldn't be downloaded by script (its server sends an
   incomplete security certificate). Founding years on that layer come from Wikidata and are
   unchecked.
+- **Night lights:** the change charts use the open harmonized DMSP and VIIRS series (about 1 km
+  cells, 0 to 63 scale, 1992 to 2024), not the 500 m VIIRS series, because VIIRS downloads from
+  EOG and NASA need a free account. From 2014 the values are VIIRS converted to the DMSP scale, so
+  a jump at 2014 may be the sensor change. Bright centres saturate at 63. The figshare record states no
+  licence (the paper is CC BY), so reuse terms for the data files are unclear.
+- **Built-up area:** GHSL 2025 is a JRC projection, shaded on the charts. Shares count 90 m cells
+  whose centres fall inside the ring, so the 500 m ring is approximate. Change figures cover Tier 1
+  points only.
+- **International atlas:** the US and UK use regional OpenStreetMap extracts around the sites
+  (Pennsylvania, northern California, Michigan; West Yorkshire, Oxfordshire, Cambridgeshire), not
+  whole countries. The Tier 2 layer outside India is Wikidata universities and colleges within
+  15 km of a Tier 1 site, not a full national list. Mapping detail varies a lot between countries.
+- **Glossary:** 35 terms written from the checked seed list, all marked needs your review. Three
+  are working terms with no checked reference that uses them as defined here: PG accommodation,
+  coaching hub, and the Delhi side of "village in the city"; each page says so.
+- **Methods kit:** every instrument is a draft to pilot and adapt, and needs ethics approval. The
+  Hindi consent forms are placeholders with Hindi headings; the text still needs a translator and
+  a back-translation check.
 - **Data catalogue:** the NSS round years and modules (migration in NSS 64th round and PLFS
-  2020–21) are not yet checked against MoSPI's own pages. Whether VIIRS downloads need an
-  account is not confirmed. NHB RESIDEX, NIRF, uCube and China's institution list don't state
+  2020–21) are not yet checked against MoSPI's own pages. VIIRS downloads need an account
+  (checked 14 December 2026). NHB RESIDEX, NIRF, uCube and China's institution list don't state
   a licence.
 
 - **Zotero sync:** built but not running yet. It starts once the repository secrets
