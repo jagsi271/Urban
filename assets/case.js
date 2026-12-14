@@ -26,7 +26,7 @@
     const hasCounts = s.anchors.some((a) => Object.keys(a.counts || {}).length);
 
     // Map
-    let html = '<div id="case-map" class="case-map"></div>';
+    let html = '<div id="case-map" class="case-map" style="height:48vh;min-height:320px"></div>';
     // Counts
     if (hasCounts) {
       const opts = s.anchors.map((a, i) => `<option value="${i}">${esc(a.name)}</option>`).join("");

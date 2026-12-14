@@ -46,4 +46,4 @@ the site's points, averaged across its points. Tap a column heading to sort.
 - What each category counts, and the limits of OpenStreetMap, are on the
   [atlas page](../atlas/index.qmd#data-and-coverage).
 
-<script src="../assets/compare.js"></script>
+<script src="../assets/compare.js?v=2"></script>
