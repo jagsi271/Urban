@@ -122,8 +122,30 @@ def write_case_data(sites: list[dict], site_rows: list[dict], inst_rows: list[di
         m = json.loads(mfile.read_text(encoding="utf-8"))
         meta = {c: {"osm_snapshot": v.get("osm_snapshot", ""), "processed_at": v.get("processed_at", "")}
                 for c, v in (m.get("osm") or {}).items()}
+    # Change over time (scripts/change_over_time.py): change[point_id][measure][radius][year]
+    change: dict[str, dict] = {}
+    chfile = OUT / "change_over_time.csv"
+    if chfile.exists():
+        with chfile.open(encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                if r["measure"] not in ("built_pct", "light_mean") or r["value"] == "":
+                    continue
+                (change.setdefault(r["point_id"], {}).setdefault(r["measure"], {})
+                 .setdefault(r["radius_m"], {}))[r["year"]] = float(r["value"])
+    change_meta = {}
+    cmfile = OUT / "change_meta.json"
+    if cmfile.exists():
+        cm = json.loads(cmfile.read_text(encoding="utf-8"))
+        g, n = cm.get("ghsl") or {}, cm.get("night_lights") or {}
+        change_meta = {
+            "computed_at": cm.get("computed_at", ""),
+            "ghsl_projected_from": g.get("projected_from"),
+            "ghsl_doi": g.get("doi", ""),
+            "lights_doi": n.get("paper_doi", ""),
+            "lights_viirs_from": min([int(y) for y, k in (n.get("sensor_by_year") or {}).items() if k == "simVIIRS"] or [0]) or None,
+        }
     by_site = {r["site_id"]: r for r in site_rows}
-    out = {"osm": meta, "fields": COUNT_FIELDS, "sites": []}
+    out = {"osm": meta, "change_meta": change_meta, "fields": COUNT_FIELDS, "sites": []}
     for s in sites:
         if s.get("tier") != 1:
             continue
@@ -136,6 +158,7 @@ def write_case_data(sites: list[dict], site_rows: list[dict], inst_rows: list[di
                 "checked": bool(a.get("coords_checked", s.get("coords_checked"))),
                 "source": a.get("coords_source", ""),
                 "counts": counts.get(f"{s['id']}/{a['id']}", {}),
+                "change": change.get(f"{s['id']}/{a['id']}", {}),
             } for a in s["anchors"]],
             "institutions": [i for i in inst_rows if i["site_id"] == s["id"]],
         })

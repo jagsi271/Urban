@@ -7,4 +7,4 @@ include-in-header:
       <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 include-after-body:
   - text: |
-      <script src="../assets/case.js?v=4"></script>
+      <script src="../assets/case.js?v=5"></script>

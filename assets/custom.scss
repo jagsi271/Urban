@@ -38,3 +38,15 @@ table.atlas-pop td:first-child { text-align: left; }
 .cmp-controls select, .cmp-controls input { padding: .2rem .35rem; border-radius: .3rem; border: 1px solid #8884; background: transparent; color: inherit; }
 #cmp-table th { cursor: pointer; white-space: nowrap; }
 #cmp-table td:first-child { min-width: 12rem; }
+
+/* Change-over-time charts on case pages (assets/case.js) */
+.case-chart { width: 100%; max-width: 640px; height: auto; display: block; }
+.case-chart .cc-title { font-size: 13px; font-weight: 600; fill: currentColor; }
+.case-chart .cc-axis { font-size: 10px; fill: currentColor; opacity: .7; }
+.case-chart .cc-grid { stroke: currentColor; opacity: .12; }
+.case-chart .cc-found { stroke: #059669; stroke-dasharray: 3 3; stroke-width: 1.5; }
+.case-chart .cc-sensor { stroke: #9ca3af; stroke-dasharray: 6 3; }
+.case-chart .cc-proj { fill: #9ca3af; opacity: .15; }
+.cc-legend { font-size: .85em; margin: .2rem 0 1rem; }
+.cc-key { margin-right: 1em; white-space: nowrap; }
+.cc-key span { display: inline-block; width: 14px; height: 3px; vertical-align: middle; margin-right: .3em; }

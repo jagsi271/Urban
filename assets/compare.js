@@ -24,11 +24,21 @@
     const m = v.reduce((p, c) => p + c, 0) / v.length;
     return k.endsWith("_pct") ? Math.round(m * 10) / 10 : Math.round(m);
   }
+  // Change over time (from scripts/change_over_time.py): [key, measure, year]
+  const CHG = [["b1990", "built_pct", 1990], ["b2020", "built_pct", 2020], ["l2000", "light_mean", 2000], ["l2024", "light_mean", 2024]];
+  function chg(s, r, measure, year) {
+    const rr = measure === "light_mean" && +r < 1000 ? "1000" : String(r);
+    const v = s.anchors.map((a) => (((a.change || {})[measure] || {})[rr] || {})[year]).filter((x) => x !== null && x !== undefined);
+    if (!v.length) return null;
+    return Math.round((v.reduce((p, c) => p + c, 0) / v.length) * 10) / 10;
+  }
   function val(s, k) {
     const r = $("cmp-radius").value;
     if (k === "founded") return founded(s).year ?? 9999;
     if (k === "points") return s.anchors.filter((a) => a.checked).length;
     if (CATS.some((c) => c[0] === k)) { const v = avg(s, r, k); return v === null ? -1 : v; }
+    const ch = CHG.find((c) => c[0] === k);
+    if (ch) { const v = chg(s, r, ch[1], ch[2]); return v === null ? -1 : v; }
     return String(s[k] || "").toLowerCase();
   }
   function render() {
@@ -53,11 +63,12 @@
       const f = founded(s);
       const name = s.case_page ? `<a href="../${esc(s.case_page)}">${esc(s.name)}</a>` : esc(s.name);
       const nChecked = s.anchors.filter((a) => a.checked).length;
-      const cells = CATS.map(([k]) => { const v = avg(s, r, k); return `<td>${v === null ? "–" : v}</td>`; }).join("");
+      const cells = CATS.map(([k]) => { const v = avg(s, r, k); return `<td>${v === null ? "–" : v}</td>`; }).join("") +
+        CHG.map(([, m, y]) => { const v = chg(s, r, m, y); return `<td>${v === null ? "–" : v}</td>`; }).join("");
       return `<tr><td>${name}</td><td>${esc(s.city)}</td><td>${esc(s.country)}</td><td>${esc(s.kind)}</td>` +
         `<td>${f.year ? esc(f.year) + (f.checked ? "" : '<sup title="From Wikidata, unchecked">*</sup>') : "–"}</td>` +
         `<td>${nChecked}/${s.anchors.length}</td>${cells}</tr>`;
-    }).join("") || '<tr><td colspan="14">Nothing matches these filters.</td></tr>';
+    }).join("") || '<tr><td colspan="18">Nothing matches these filters.</td></tr>';
     $("cmp-count").textContent = `${rows.length} of ${sites.length} sites`;
     tbl.querySelectorAll("th").forEach((th) => th.setAttribute("aria-sort", th.dataset.k === sortKey ? (sortDir > 0 ? "ascending" : "descending") : "none"));
   }
@@ -79,5 +90,5 @@
       render();
     }));
     render();
-  }).catch(() => { tbl.querySelector("tbody").innerHTML = '<tr><td colspan="14">The site data could not be loaded.</td></tr>'; });
+  }).catch(() => { tbl.querySelector("tbody").innerHTML = '<tr><td colspan="18">The site data could not be loaded.</td></tr>'; });
 })();

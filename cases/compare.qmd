@@ -29,6 +29,8 @@ the site's points, averaged across its points. Tap a column heading to sort.
 <th data-k="stationery_photocopy">Print</th><th data-k="libraries_reading_rooms">Library</th>
 <th data-k="coaching">Coaching</th><th data-k="transit_stops">Transit</th>
 <th data-k="landuse_residential_pct">Resid. %</th><th data-k="landuse_commercial_pct">Comm. %</th>
+<th data-k="b1990">Built % 1990</th><th data-k="b2020">Built % 2020</th>
+<th data-k="l2000">Light 2000</th><th data-k="l2024">Light 2024</th>
 </tr></thead>
 <tbody><tr><td colspan="14">Loading…</td></tr></tbody>
 </table>
@@ -41,9 +43,14 @@ the site's points, averaged across its points. Tap a column heading to sort.
   `config/sites.yaml` and replace it.
 - **Points checked** counts the site's map points that have been checked against a map.
   Unchecked points are approximate, so their counts are too.
-- Counts for sites outside India arrive with the international atlas in phase 5; until then
-  those cells show –.
+- **Built %** is the share of the ring covered by buildings in the JRC GHSL built-up layer for
+  that year. **Light** is the mean night-time brightness (0 to 63) in the harmonized DMSP and VIIRS
+  series; its cells are about 1 km wide, so the 500 m choice uses the 1 km ring for light.
+  Both are averaged across the site's points and are computed for Tier 1 points only. Charts with
+  every year are on each case page under "Timeline of urban change". Sources and limits are in the
+  [data catalogue](../data-catalogue/index.qmd).
+- A cell shows – where no data was computed for that site.
 - What each category counts, and the limits of OpenStreetMap, are on the
   [atlas page](../atlas/index.qmd#data-and-coverage).
 
-<script src="../assets/compare.js?v=2"></script>
+<script src="../assets/compare.js?v=3"></script>

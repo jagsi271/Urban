@@ -19,15 +19,21 @@ Leave a line as `- TODO` until you have a source.
 
 ## Location and atlas metrics
 
-<!-- The atlas table for this site is filled in automatically from phase 2. -->
+<!-- Easiest: run scripts/new_case_pages.py (or the Institutions Action), which writes this
+     page for every Tier 1 site in config/sites.yaml. If you copy this file by hand, put the
+     site's id from config/sites.yaml in data-site below. -->
+<div id="case-atlas" data-site="site-id" data-base="../data/derived/"></div>
 
 ## Institutions and founding dates
 
-| Institution | Type | Founded | Source |
-|---|---|---|---|
-| TODO | | | |
+<div id="case-institutions"></div>
+
+Years marked *unchecked* come from Wikidata and have not been checked. To record a checked
+year, add `founded:` and `founded_source:` to the institution in `config/sites.yaml`.
 
 ## Timeline of urban change
+
+<div id="case-change"></div>
 
 - TODO
 

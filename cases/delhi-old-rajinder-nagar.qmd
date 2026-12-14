@@ -32,6 +32,8 @@ year, add `founded:` and `founded_source:` to the institution in `config/sites.y
 
 ## Timeline of urban change
 
+<div id="case-change"></div>
+
 - 27 July 2024: basement flooding deaths at a coaching centre; see Governance and regulation below ([Scroll, 28 July 2024](https://scroll.in/latest/1071295/scroll_in)).
 - TODO
 

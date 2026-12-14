@@ -159,6 +159,8 @@ year, add `founded:` and `founded_source:` to the institution in `config/sites.y
 
 ## Timeline of urban change
 
+<div id="case-change"></div>
+
 {chr(10).join(timeline)}
 
 ## Governance and regulation
