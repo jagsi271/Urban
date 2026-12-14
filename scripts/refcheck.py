@@ -157,6 +157,10 @@ def _ok(rec: dict, title: str, surname: str, year) -> tuple[bool, float]:
     # A record with no authors can't confirm who wrote it, and book-review venues copy a book's
     # title exactly, so neither counts as a match.
     auth_ok = surname_in(surname, rec["authors"]) if rec["authors"] else not surname
+    # A journal review of a book lists the reviewer first and the book's author later, so for
+    # articles the expected author has to be the first one.
+    if auth_ok and rec["authors"] and rec.get("type") in ("journal-article", "article", "review"):
+        auth_ok = surname_in(surname, rec["authors"][:1])
     review = norm(rec.get("container", "")) in REVIEW_VENUES
     return sim >= 0.88 and year_ok and auth_ok and not review, sim
 

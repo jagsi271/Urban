@@ -16,4 +16,20 @@ One page per framework: studentification, anchor institutions, knowledge-based u
 triple helix, gentrification and displacement, right to the city, coaching and shadow education.
 Each shows <span class="badge-review">needs my review</span> until you approve it.
 
-<span class="badge-phase">Phase 3</span>
+## How the frameworks connect
+
+<span class="badge-review">needs my review</span> A draft synthesis, not a finding: arrows show links
+that the framework pages discuss, to help decide which lens fits which site.
+
+```{mermaid}
+flowchart LR
+  KBUD["Knowledge-based urban development"] -->|plans campuses and hubs| AI["Anchor institutions"]
+  TH["Triple helix"] -->|university-industry-state links| KBUD
+  AI -->|land and investment| G["Gentrification and displacement"]
+  S["Studentification"] -->|"apprentice" gentrifiers, PBSA| G
+  C["Coaching and shadow education"] -->|aspirants' housing, PGs| S
+  G -->|who is displaced| R["Right to the city"]
+  C -->|access to study space| R
+```
+
+## Frameworks

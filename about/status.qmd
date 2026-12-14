@@ -11,7 +11,7 @@ of each phase.
 |---|---|---|
 | 1 | Skeleton site, templates, `sites.yaml`, deploy, basic checks | Done |
 | 2 | Data catalogue and India atlas | Done |
-| 3 | Literature sync, weekly radar, theory map | Not started |
+| 3 | Literature sync, weekly radar, theory map | Done (Zotero waits for your key) |
 | 4 | Tier 1 case studies and comparison page | Not started |
 | 5 | International atlas and change-over-time layers | Not started |
 | 6 | Glossary and methods kit | Not started |
@@ -42,6 +42,21 @@ of each phase.
   2020–21) are not yet checked against MoSPI's own pages. Whether VIIRS downloads need an
   account is not confirmed. NHB RESIDEX, NIRF, uCube and China's institution list don't state
   a licence.
+
+- **Zotero sync:** built but not running yet. It starts once the repository secrets
+  `ZOTERO_API_KEY` and `ZOTERO_USER_ID` are added (README, "Connecting Zotero"). Until then the
+  Library is empty and `references/references.bib` holds the seed list only.
+- **Seed list:** 133 candidate works were checked against Crossref and OpenAlex; the ones that
+  matched by title, first author and year (within two years) are in the import file. The rest are
+  left out and listed in `data/derived/seed_check.csv`, mostly books and reports with no DOI
+  record (for example Lees, Slater and Wyly's *Gentrification*, Castells and Hall's *Technopoles*,
+  Etzkowitz's *The Triple Helix*). A match is automatic: the matched title is shown next to the
+  candidate title in that file, worth a glance before you rely on an entry.
+- **Weekly radar:** uses OpenAlex's free allowance without a key. It keeps only works whose title
+  or abstract holds the search terms, and shows them unread and unchecked, so some entries are off
+  topic. A search that fails on the day is noted in that week's digest.
+- **Theory map:** seven framework pages and the link diagram are a first synthesis from the seed
+  list and need your review. "Sites where it applies" lists candidate sites to test, not findings.
 
 ## Changed from the plan
 
