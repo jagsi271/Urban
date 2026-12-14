@@ -39,7 +39,7 @@
     }
     box.innerHTML = html;
 
-    if (typeof L !== "undefined") {
+    if (typeof L !== "undefined") try {
       const map = L.map("case-map", { scrollWheelZoom: false });
       L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
         maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
@@ -53,6 +53,9 @@
       });
       map.fitBounds(g.getBounds(), { padding: [10, 10] });
       L.control.scale({ metric: true, imperial: false }).addTo(map);
+    } catch (e) {
+      const m = document.getElementById("case-map");
+      if (m) m.outerHTML = `<p class="case-note">The map could not be drawn (${esc(e.message)}).</p>`;
     }
 
     function fill(i) {
@@ -85,5 +88,5 @@
         ? `<div class="table-wrap"><table class="case-inst"><thead><tr><th>Institution</th><th>Type</th><th>Founded (checked)</th><th>Wikidata year</th></tr></thead><tbody>${rows}</tbody></table></div>`
         : "<p>No institutions listed in <code>config/sites.yaml</code> yet.</p>";
     }
-  }).catch(() => { box.innerHTML = "<p>The site data could not be loaded.</p>"; });
+  }).catch((e) => { box.innerHTML = `<p>The site data could not be loaded (${esc(e && e.message)}).</p>`; });
 })();

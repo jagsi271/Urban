@@ -110,11 +110,11 @@ def page(site: dict, keys: set[str]) -> str:
     )
     gov: list[str] = []
     timeline: list[str] = []
+    if india_coaching:
+        gov.append(MOE_2024)
     if sid == "delhi-old-rajinder-nagar":
         gov += ORN_GOV
         timeline += ORN_TIMELINE
-    if india_coaching:
-        gov.append(MOE_2024)
     if sid == "kota-coaching":
         gov.append(RAJASTHAN_2025)
     gov.append("- Zoning and land use: TODO")
