@@ -869,40 +869,16 @@ KW  - seed-list
 N1  - Citation key: florida2002rise. Checked against OpenAlex.
 ER  - 
 
-TY  - JOUR
-AU  - Chandler, Alfred D.
+TY  - BOOK
 AU  - Saxenian, AnnaLee
-TI  - Regional Advantage: Culture and Competition in Silicon Valley and Route 128
-PY  - 1995
-JO  - The New England Quarterly
-VL  - 68
-IS  - 1
-SP  - 153
-PB  - JSTOR
-DO  - 10.2307/365972
-UR  - https://doi.org/10.2307/365972
+TI  - Regional advantage : culture and competition in Silicon Valley and Route 128
+PY  - 1994
+JO  - Harvard University Press eBooks
+PB  - Harvard University Press
+UR  - https://openalex.org/W3121694862
 KW  - education-cities-knowledge-parks
 KW  - seed-list
-N1  - Citation key: saxenian1994regional. Checked against Crossref.
-ER  - 
-
-TY  - JOUR
-AU  - Kenney, Martin F.
-AU  - Massey, Doreen
-AU  - Quintas, Paul
-AU  - Wield, David
-TI  - High Tech Fantasies: Science Parks in Society, Science and Space.
-PY  - 1993
-JO  - Contemporary Sociology A Journal of Reviews
-VL  - 22
-IS  - 3
-SP  - 428
-PB  - SAGE Publishing
-DO  - 10.2307/2074551
-UR  - https://doi.org/10.2307/2074551
-KW  - education-cities-knowledge-parks
-KW  - seed-list
-N1  - Citation key: massey1992high. Checked against OpenAlex.
+N1  - Citation key: saxenian1994regional. Checked against OpenAlex.
 ER  - 
 
 TY  - GEN
@@ -1244,19 +1220,13 @@ KW  - seed-list
 N1  - Citation key: zhang2020comparative. Checked against Crossref.
 ER  - 
 
-TY  - JOUR
-AU  - Bjork, Christopher
+TY  - BOOK
 AU  - Entrich, Steve R.
-TI  - Shadow Education and Social Inequalities in Japan: Evolving Patterns and Conceptual Implications.
-PY  - 2019
-JO  - Pacific Affairs
-VL  - 92
-IS  - 1
-SP  - 134
-EP  - 136
-PB  - Informa UK Limited
-DO  - 10.1080/17153379.2019.12559345
-UR  - https://doi.org/10.1080/17153379.2019.12559345
+TI  - Shadow Education and Social Inequalities in Japan
+PY  - 2018
+PB  - Springer International Publishing
+DO  - 10.1007/978-3-319-69119-0
+UR  - https://doi.org/10.1007/978-3-319-69119-0
 KW  - coaching-economy
 KW  - seed-list
 N1  - Citation key: entrich2018shadow. Checked against Crossref.
