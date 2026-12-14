@@ -37,6 +37,7 @@ import json
 import math
 import re
 import shutil
+import socket
 import subprocess
 import sys
 import time
@@ -47,6 +48,19 @@ from pathlib import Path
 import numpy as np
 import shapely
 import yaml
+
+# Some GitHub runners have a broken IPv6 route, which shows up as "Network is unreachable"
+# when a download is redirected. Prefer IPv4 addresses whenever a host has them.
+_getaddrinfo = socket.getaddrinfo
+
+
+def _prefer_ipv4(host, *args, **kwargs):
+    found = _getaddrinfo(host, *args, **kwargs)
+    v4 = [a for a in found if a[0] == socket.AF_INET]
+    return v4 or found
+
+
+socket.getaddrinfo = _prefer_ipv4
 from shapely import STRtree, union_all
 from shapely.geometry import Point, box, shape
 
