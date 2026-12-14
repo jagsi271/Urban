@@ -160,7 +160,10 @@ def verify(title: str, surname: str = "", year=None, doi: str = "") -> dict:
     doi = clean_doi(doi)
     # 1. DOI lookups (free in OpenAlex).
     if doi:
-        w = openalex("/works/doi:" + urllib.parse.quote(doi, safe="/"), {"select": SELECT})
+        try:
+            w = openalex("/works/doi:" + urllib.parse.quote(doi, safe="/"), {"select": SELECT})
+        except urllib.error.HTTPError:
+            w = None
         if w:
             rec = _from_openalex(w)
             ok, sim = _ok(rec, title or rec["title"], surname, year)
@@ -174,30 +177,45 @@ def verify(title: str, surname: str = "", year=None, doi: str = "") -> dict:
                 return {"verified": True, "verified_by": "Crossref", "reason": "DOI found in Crossref", "record": rec}
     if not title:
         return {"verified": False, "verified_by": "", "reason": "no DOI and no title to search", "record": {}}
-    # 2. Title search in OpenAlex (a filtered list, cheap).
+    # 2. Crossref bibliographic search first: free, so it spares the OpenAlex daily allowance.
+    best, best_sim, errors = None, 0.0, []
+    try:
+        cr, _ = get_json(CROSSREF + "/works", {"query.bibliographic": f"{title} {surname} {year or ''}".strip(), "rows": 8})
+        for m in ((cr or {}).get("message") or {}).get("items", []):
+            rec = _from_crossref(m)
+            ok, sim = _ok(rec, title, surname, year)
+            if ok and sim > best_sim:
+                best, best_sim = rec, sim
+    except urllib.error.HTTPError as e:
+        errors.append(f"Crossref HTTP {e.code}")
+    if best:
+        # Add the OpenAlex ID through a free DOI lookup, when there is a DOI.
+        if best.get("doi"):
+            try:
+                w = openalex("/works/doi:" + urllib.parse.quote(best["doi"], safe="/"), {"select": "id"})
+                if w and w.get("id"):
+                    best["openalex_id"] = w["id"].rsplit("/", 1)[-1]
+            except urllib.error.HTTPError:
+                pass
+        return {"verified": True, "verified_by": "Crossref", "reason": f"title match {best_sim:.2f}", "record": best}
+    # 3. OpenAlex title search (also finds books and reports with no DOI).
     words = norm(title).split()
-    q = " ".join(words[:12])
-    flt = f"title.search:{q}"
+    flt = "title.search:" + " ".join(words[:12])
     if year:
         flt += f",publication_year:{int(year) - 2}-{int(year) + 2}"
-    best, best_sim = None, 0.0
-    data = openalex("/works", {"filter": flt, "per_page": 10, "select": SELECT})
-    for w in (data or {}).get("results", []):
-        rec = _from_openalex(w)
-        ok, sim = _ok(rec, title, surname, year)
-        if ok and sim > best_sim:
-            best, best_sim = rec, sim
+    try:
+        data = openalex("/works", {"filter": flt, "per_page": 10, "select": SELECT})
+        for w in (data or {}).get("results", []):
+            rec = _from_openalex(w)
+            ok, sim = _ok(rec, title, surname, year)
+            if ok and sim > best_sim:
+                best, best_sim = rec, sim
+    except urllib.error.HTTPError as e:
+        errors.append(f"OpenAlex HTTP {e.code}")
     if best:
         return {"verified": True, "verified_by": "OpenAlex", "reason": f"title match {best_sim:.2f}", "record": best}
-    # 3. Crossref bibliographic query.
-    cr, _ = get_json(CROSSREF + "/works", {"query.bibliographic": f"{title} {surname} {year or ''}".strip(), "rows": 5})
-    for m in ((cr or {}).get("message") or {}).get("items", []):
-        rec = _from_crossref(m)
-        ok, sim = _ok(rec, title, surname, year)
-        if ok and sim > best_sim:
-            best, best_sim = rec, sim
-    if best:
-        return {"verified": True, "verified_by": "Crossref", "reason": f"title match {best_sim:.2f}", "record": best}
+    if errors:
+        return {"verified": False, "verified_by": "", "reason": "lookup failed (" + ", ".join(errors) + "); try again later", "record": {}}
     return {"verified": False, "verified_by": "", "reason": "no close match in OpenAlex or Crossref", "record": {}}
 
 

@@ -7,6 +7,9 @@ title: "Sources and licences"
 | [OpenStreetMap](https://www.openstreetmap.org/copyright) | Base map; atlas feature counts | © OpenStreetMap contributors, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/) |
 | [Geofabrik](https://download.geofabrik.de/) | India OpenStreetMap extract | ODbL 1.0 (same as OpenStreetMap) |
 | [Wikidata](https://www.wikidata.org/) | Indian institutions with AISHE codes (atlas layer) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [OpenAlex](https://openalex.org) | Reference checks, seed list details, weekly radar | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Crossref](https://www.crossref.org) | Reference checks (fallback) | Metadata is free to reuse ([Crossref terms](https://www.crossref.org/documentation/retrieve-metadata/rest-api/)) |
+| [Zotero](https://www.zotero.org) | Your library, via its web API | Your own data |
 | [Leaflet](https://leafletjs.com) | Interactive map | BSD-2-Clause |
 | [Quarto](https://quarto.org) | Site builder | MIT |
 

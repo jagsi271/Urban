@@ -97,9 +97,52 @@ Phase 5 adds the change-over-time scripts (GHSL built-up area, VIIRS night light
 
 Only India has an institution layer from Wikidata so far (`tier2_wikidata: true`).
 
+### Connecting Zotero
+
+The **Literature** workflow copies your Zotero library once a day (06:00 India time). It waits
+until two repository secrets exist:
+
+1. Sign in at zotero.org and open **Settings → Security** (zotero.org/settings/security, also
+   reachable as zotero.org/settings/keys). Under **Applications**, the line "Your user ID for use in
+   API calls is ……" gives your **user ID** (a number).
+2. On the same page choose **Create new private key**. Name it "Campus & City", tick
+   **Allow library access** only, leave notes and write access off, and save. Copy the key.
+3. In this repo on GitHub: **Settings → Secrets and variables → Actions → New repository secret**.
+   Add `ZOTERO_USER_ID` (the number) and `ZOTERO_API_KEY` (the key).
+4. Open **Actions → Literature → Run workflow** to sync now, or wait for the next morning.
+
+Optional: an OpenAlex API key (free, from openalex.org) as the secret `OPENALEX_API_KEY` raises
+the daily allowance for reference checks and the radar. Without it the scripts use OpenAlex's free
+no-key allowance and fall back to Crossref.
+
+The site is public, so the Library page shows whatever the sync copies. To limit it, set
+`collection:` in `config/literature.yaml` to one Zotero collection key, or tag items `private`.
+
+### Seed reading list
+
+`config/seed_candidates.yaml` lists candidate works (author, year, title, themes). When it changes,
+the Literature workflow checks each one against OpenAlex and Crossref and writes
+`literature/seed/seed-list.ris` and `.bib` from the matched records, plus
+`data/derived/seed_check.csv` showing what matched and what didn't. To re-check everything, run
+**Literature** with "Re-check the whole seed list" ticked. Import the `.ris` file into Zotero with
+**File → Import**.
+
+### Reading notes
+
+Copy `_templates/paper-note.md` to `literature/notes/<zotero-item-key>.md` and fill it in. The
+Library links to it and the notes list picks it up.
+
 ### Changing radar keywords
 
-Edit `config/radar.yaml`. The Monday run picks up the new list (phase 3 onward).
+Edit `config/radar.yaml` (one search per line; quotes for phrases, AND / OR / NOT allowed).
+The **Weekly radar** workflow runs every Monday at 06:30 India time, or any time from
+**Actions → Weekly radar → Run workflow**.
+
+### Citing
+
+Pages cite with `[@key]`, where `key` is an entry in `references/references.bib`. That file is
+rebuilt by the Literature workflow from the seed list and the verified part of your Zotero library
+(the Zotero citation key if you use Better BibTeX, otherwise author + year + first title word).
 
 ## Quality checks
 
@@ -107,7 +150,8 @@ Edit `config/radar.yaml`. The Monday run picks up the new list (phase 3 onward).
 
 - **Fails** on files over 5 MB, any PDF, phone numbers or emails in `fieldnotes/`, a broken
   `sites.yaml`, or broken internal links.
-- **Warns** on case-study facts without a citation, unverified references, missing front-matter
+- **Warns** on case-study facts without a citation, unverified references (Library and seed
+  list), `[@key]` citations that aren't in `references/references.bib`, missing front-matter
   fields, and broken external links.
 
 ## Moving the site to another host
