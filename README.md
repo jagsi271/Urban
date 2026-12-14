@@ -55,18 +55,47 @@ quarto render                        # full build into _site/ (drafts left out)
 
 Quarto: <https://quarto.org/docs/get-started/> (or `pip install quarto-cli`).
 
-### Rerunning the data scripts
+### Rerunning the atlas (OpenStreetMap counts and Wikidata institutions)
 
-Phase 2 adds the atlas scripts (OpenStreetMap counts per ring) and phase 5 the change-over-time
-scripts (GHSL built-up area, VIIRS night lights). Each one downloads what it needs into
-`data/raw/` and writes only small summaries to `data/derived/`. They also run as GitHub Actions
-that you can start from the **Actions** tab → choose the workflow → **Run workflow**.
-Exact commands are added here as each script lands.
+The easy way, from the tablet: **Actions** tab → **Atlas data** → **Run workflow**. Leave
+"country" empty to redo every country in `config/atlas.yaml`, or type one code such as `IN`.
+It also runs by itself on the 1st of each month. It takes about half an hour for India, saves
+the new numbers to `data/derived/` and rebuilds the site.
 
-### Adding a country to the Tier 2 atlas
+On a computer (Linux or macOS):
 
-Add its ISO code to `tier2.wikidata_countries` in `config/atlas.yaml` and rerun the atlas
-workflow (phase 2 onward).
+```bash
+sudo apt install osmium-tool          # macOS: brew install osmium-tool
+pip install -r requirements.txt -r requirements-atlas.txt
+python scripts/build_sites.py         # refresh the site points
+python scripts/tier2_wikidata.py      # Indian institutions with an AISHE code, from Wikidata
+python scripts/osm_atlas.py --country IN   # downloads the India extract (about 1.5 GB) into data/raw/osm/
+python scripts/osm_atlas.py --country IN --no-download   # recount with the extract you already have
+```
+
+Outputs:
+
+- `data/derived/atlas_counts.csv`: one row per point and ring, one column per feature group.
+- `data/derived/tier2_IN.csv`: the institution list, with a `usable` column and a note on
+  why a point was left out of the counts.
+- `data/derived/point_check.csv`: for each site anchor, the nearest OpenStreetMap features
+  whose name matches it, with distances. Use it to correct points in `config/sites.yaml`.
+- `data/derived/atlas_meta.json`: pull dates and totals, shown on the atlas page.
+
+To change what counts as a coaching centre, a PG and so on, edit `osm_categories` in
+`config/atlas.yaml`. Each line is either a tag (`amenity=library`, `shop=stationery|copyshop`)
+or a name pattern (`name~"coaching|classes"`).
+
+Phase 5 adds the change-over-time scripts (GHSL built-up area, VIIRS night lights) here.
+
+### Adding a country to the atlas
+
+1. Add the country to `countries` in `config/atlas.yaml` with its Geofabrik extract link
+   (find it on <https://download.geofabrik.de/>). For a big country, pick a region extract.
+2. Add its sites to `config/sites.yaml`.
+3. Run **Atlas data** with that country code.
+
+Only India has an institution layer from Wikidata so far (`tier2_wikidata: true`).
 
 ### Changing radar keywords
 
@@ -103,5 +132,5 @@ Nothing on the site needs a server-side language or database.
 
 ## Licences
 
-Map data © OpenStreetMap contributors (ODbL). Other sources are listed on the site under
+Map data and atlas counts © OpenStreetMap contributors (ODbL; `data/derived/atlas_counts.csv` is a derived database under the same licence). Institution list from Wikidata (CC0). Other sources are listed on the site under
 About → Sources and licences, and on each dataset's page.

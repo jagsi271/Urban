@@ -15,3 +15,13 @@ table.sortable th { cursor: pointer; user-select: none; white-space: nowrap; }
 table.sortable th[aria-sort="ascending"]::after { content: " ▲"; }
 table.sortable th[aria-sort="descending"]::after { content: " ▼"; }
 .table-wrap { overflow-x: auto; }
+// Atlas table: keep the name column in view while the rest scrolls sideways on a tablet.
+.atlas-table th:first-child, .atlas-table td:first-child {
+  position: sticky; left: 0; z-index: 1; background: var(--bs-body-bg, #fff);
+  min-width: 11rem; max-width: 16rem; white-space: normal;
+}
+.atlas-table td { white-space: nowrap; }
+.atlas-table td:first-child { box-shadow: 1px 0 0 #cbd5e1; }
+table.atlas-pop { font-size: .8rem; margin: .4rem 0 .2rem; border-collapse: collapse; }
+table.atlas-pop th, table.atlas-pop td { padding: .1rem .4rem; text-align: right; border-bottom: 1px solid #e2e8f0; }
+table.atlas-pop td:first-child { text-align: left; }

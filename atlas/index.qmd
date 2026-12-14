@@ -1,6 +1,6 @@
 ---
 title: "Atlas"
-subtitle: "Study sites, rings and comparison table"
+subtitle: "Study sites, institutions, rings and comparison table"
 toc: false
 page-layout: full
 include-in-header:
@@ -9,26 +9,31 @@ include-in-header:
       <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 ---
 
-Tap a point to draw rings at 500 m, 1 km and 2 km. Blue points are Tier 1 case-study sites.
-Locations come from `config/sites.yaml`.
+Tap a point to draw rings at 500 m, 1 km and 2 km and see what OpenStreetMap shows inside
+each ring. Blue points are Tier 1 case-study sites and grey points are Tier 2 atlas sites,
+both from `config/sites.yaml`. The green layer (switch it on at the top right) holds Indian
+institutions that have an AISHE code and a precise location on Wikidata.
 
-::: {.callout-warning appearance="simple"}
-**Phase 1 skeleton.** Point locations are approximate neighbourhood centres entered by hand and
-not yet checked. OpenStreetMap counts inside each ring, the Tier 2 layer of Indian
-institutions, and built-up area and night-light change arrive in phases 2 and 5.
+::: {.callout-note appearance="simple"}
+**What the counts mean.** Each number is how many mapped features fall inside the ring. A
+low number can mean "not mapped" rather than "not there", and mapping is much fuller in some
+cities than others. Several groups are found partly by name (for example "PG", "xerox",
+"coaching"), so they are approximate. See [Data and coverage](#data-and-coverage) below.
 :::
 
-<div id="atlas-map" data-src="../data/derived/sites.geojson"></div>
+<div id="atlas-map" data-base="../data/derived/"></div>
 
 ### Comparison table
 
 <div class="atlas-filters">
-<input id="f-search" type="search" placeholder="Search" aria-label="Search sites">
-<select id="f-country" aria-label="Country"><option value="">All countries</option></select>
-<select id="f-city" aria-label="City"><option value="">All cities</option></select>
-<select id="f-kind" aria-label="Kind of area"><option value="">All kinds</option></select>
-<select id="f-type" aria-label="Institution type"><option value="">All institution types</option></select>
+<input id="f-search" type="search" placeholder="Search name, place or AISHE code" aria-label="Search">
+<select id="f-view" aria-label="Columns"><option value="details">Show: details</option><option value="counts">Show: OpenStreetMap counts</option></select>
+<select id="f-ring" aria-label="Ring for counts"><option value="500">500 m ring</option><option value="1000" selected>1 km ring</option><option value="2000">2 km ring</option></select>
 <select id="f-tier" aria-label="Tier"><option value="">All tiers</option></select>
+<select id="f-kind" aria-label="Kind"><option value="">All kinds</option></select>
+<select id="f-type" aria-label="Institution type"><option value="">All institution types</option></select>
+<select id="f-country" aria-label="Country"><option value="">All countries</option></select>
+<select id="f-city" aria-label="City or area"><option value="">All cities and areas</option></select>
 </div>
 
 ```{=html}
@@ -36,13 +41,40 @@ institutions, and built-up area and night-light change arrive in phases 2 and 5.
 <div class="table-wrap" id="atlas-table-wrap"></div>
 ```
 
-Tap a column heading to sort. "Earliest founded" fills in as founding dates are added with sources.
+Tap a column heading to sort, and tap a name to jump to it on the map. Site rows use the
+site's first anchor point for their counts. "Founded" for Wikidata rows comes from Wikidata
+and is unchecked; for sites it fills in as founding dates are added with sources.
 
-### Data and coverage
+### Data and coverage {#data-and-coverage}
 
-- **Site list:** `config/sites.yaml`, built into `data/derived/sites.geojson` on every deploy.
-- **Base map:** © OpenStreetMap contributors, ODbL.
-- **Coverage gaps:** OpenStreetMap is uneven across India; PGs, reading rooms and coaching
-  centres are often unmapped. Each count will show its pull date and a note on completeness.
+```{=html}
+<div id="atlas-meta"><p><small>Loading pull dates…</small></p></div>
+```
+
+- **Site points:** `config/sites.yaml`, built into `data/derived/sites.geojson` on every
+  deploy. Points marked "approximate" have not been checked against a map yet.
+- **Feature counts:** OpenStreetMap data for India from the Geofabrik extract, counted by
+  `scripts/osm_atlas.py` in the *Atlas data* GitHub Action (monthly, or run it by hand).
+  Results are in `data/derived/atlas_counts.csv`. The tags and name patterns for each group
+  are in `config/atlas.yaml`.
+- **Institutions:** Wikidata items with an AISHE code (property P6392), pulled by
+  `scripts/tier2_wikidata.py` into `data/derived/tier2_IN.csv`. Only points precise to about
+  110 m, and not shared by three or more institutions, get counts. Many AISHE institutions
+  have no Wikidata entry, so this layer is incomplete.
+
+**Known gaps**
+
+- PGs and reading rooms are rarely tagged in OpenStreetMap; they are found mostly by name.
+  The "hostel" tag also catches backpacker hostels.
+- Coaching centres are found by tag and by words like "classes", "tutorials", "IAS", "NEET".
+  Names in Hindi or other scripts are not matched yet.
+- Land use is only the share of the ring covered by areas tagged residential or
+  commercial/retail. Large parts of many Indian towns have no land-use tag, so the two
+  shares often add up to far less than 100%.
+- Counts are for one snapshot. Change over time comes in Phase 5 from GHSL and VIIRS.
+
+**Credits and licences:** base map and counts © OpenStreetMap contributors, ODbL 1.0
+(the counts file is a derived database under the same licence); institution list from
+Wikidata, CC0; extracts by Geofabrik GmbH. See the [data catalogue](../data-catalogue/index.qmd).
 
 <script src="../assets/atlas.js"></script>

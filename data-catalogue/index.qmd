@@ -17,4 +17,4 @@ listing:
 One page per dataset: what it measures, geography and years, licence, access route, known
 problems and which script uses it. **Access** is `open`, `registration`, `paid` or `restricted`.
 
-<span class="badge-phase">Phase 2</span> Dataset pages are added in phase 2.
+Pages were last checked on the date shown on each page. A licence the publisher does not state is marked "Not stated".

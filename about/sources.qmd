@@ -4,7 +4,9 @@ title: "Sources and licences"
 
 | Source | Used for | Licence or terms |
 |---|---|---|
-| [OpenStreetMap](https://www.openstreetmap.org/copyright) | Base map; feature counts (phase 2) | © OpenStreetMap contributors, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/) |
+| [OpenStreetMap](https://www.openstreetmap.org/copyright) | Base map; atlas feature counts | © OpenStreetMap contributors, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/) |
+| [Geofabrik](https://download.geofabrik.de/) | India OpenStreetMap extract | ODbL 1.0 (same as OpenStreetMap) |
+| [Wikidata](https://www.wikidata.org/) | Indian institutions with AISHE codes (atlas layer) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | [Leaflet](https://leafletjs.com) | Interactive map | BSD-2-Clause |
 | [Quarto](https://quarto.org) | Site builder | MIT |
 

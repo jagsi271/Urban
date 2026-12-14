@@ -10,7 +10,7 @@ of each phase.
 | Phase | What | Status |
 |---|---|---|
 | 1 | Skeleton site, templates, `sites.yaml`, deploy, basic checks | Done |
-| 2 | Data catalogue and India atlas | Not started |
+| 2 | Data catalogue and India atlas | Done |
 | 3 | Literature sync, weekly radar, theory map | Not started |
 | 4 | Tier 1 case studies and comparison page | Not started |
 | 5 | International atlas and change-over-time layers | Not started |
@@ -18,13 +18,34 @@ of each phase.
 
 ## Approximated or not yet checked
 
-- **Site locations:** every anchor point in `config/sites.yaml` is a hand-entered,
-  approximate neighbourhood centre (`coords_checked: false`). They are checked against
-  OpenStreetMap and Wikidata in phase 2, before any counts are trusted.
+- **Site locations:** anchor points in `config/sites.yaml` were entered by hand. Phase 2
+  compared each with the nearest matching OpenStreetMap feature (`data/derived/point_check.csv`)
+  and corrected the ones that were off; the rest stay marked approximate on the map.
+  SITECHECK
 - **Areas still to define:** the Gurugram education belt and the Bengaluru focus area have
   placeholder points only.
 - **Founding dates:** left empty until each can be filled with a citation (phase 4).
+- **Feature groups found by name:** PGs, reading rooms, photocopy shops and coaching centres
+  are partly found by words in their names (English only), so counts are approximate.
+  The "hostel" tag also includes backpacker hostels.
+- **Land use:** only the share of each ring tagged residential or commercial/retail in
+  OpenStreetMap. Much of India has no land-use tag, so these shares are low and uneven.
+- **Institution layer:** only Indian institutions that have a Wikidata entry with an AISHE
+  code and a precise location. How much of the full AISHE list this covers is not known yet,
+  because the AISHE directory couldn't be downloaded by script (its server sends an
+  incomplete security certificate). Founding years on that layer come from Wikidata and are
+  unchecked.
+- **Data catalogue:** the NSS round years and modules (migration in NSS 64th round and PLFS
+  2020–21) are not yet checked against MoSPI's own pages. Whether VIIRS downloads need an
+  account is not confirmed. NHB RESIDEX, NIRF, uCube and China's institution list don't state
+  a licence.
+
+## Changed from the plan
+
+- **Overpass replaced by Geofabrik.** The public Overpass server refuses queries from GitHub's
+  runners, so the atlas downloads the whole India extract from Geofabrik and counts locally.
+  Results are the same tags; the run just takes longer.
 
 ## Not working yet
 
-- Nothing in phase 1.
+- Nothing known.
