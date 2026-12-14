@@ -21,7 +21,6 @@ of each phase.
 - **Site locations:** anchor points in `config/sites.yaml` were entered by hand. Phase 2
   compared each with the nearest matching OpenStreetMap feature (`data/derived/point_check.csv`)
   and corrected the ones that were off; the rest stay marked approximate on the map.
-  SITECHECK
 - **Areas still to define:** the Gurugram education belt and the Bengaluru focus area have
   placeholder points only.
 - **Founding dates:** left empty until each can be filled with a citation (phase 4).
