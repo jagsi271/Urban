@@ -1,0 +1,42 @@
+site_id,institution,wikidata,wikidata_label,inception,inception_note,match
+delhi-north-campus,University of Delhi (North Campus),Q665105,University of Delhi,1922,,matched by name; check it is the right item
+delhi-munirka-ber-sarai,Jawaharlal Nehru University,Q1147063,Jawaharlal Nehru University,1969,,matched by name; check it is the right item
+delhi-munirka-ber-sarai,Indian Institute of Technology Delhi,Q1194650,Indian Institute of Technology Delhi,1961,,matched by name; check it is the right item
+sonipat-education-city,Ashoka University,Q4805801,Ashoka University,2014,,matched by name; check it is the right item
+sonipat-education-city,O.P. Jindal Global University,Q7072154,O.P. Jindal Global (Institution of Eminence Deemed to be University),2009,,matched by name; check it is the right item
+ahmedabad-cept-iima,CEPT University,Q2945613,CEPT University,1962,,matched by name; check it is the right item
+ahmedabad-cept-iima,Indian Institute of Management Ahmedabad,Q46027,Indian Institute of Management Ahmedabad,1961,,matched by name; check it is the right item
+ahmedabad-cept-iima,Gujarat University,Q507349,Gujarat University,1949,,matched by name; check it is the right item
+gandhinagar-education-cluster,Indian Institute of Technology Gandhinagar,Q3440920,Indian Institute of Technology Gandhinagar,2008,,matched by name; check it is the right item
+gandhinagar-education-cluster,Pandit Deendayal Energy University,Q7130652,Pandit Deendayal Energy University,2007,,matched by name; check it is the right item
+pune-kothrud-university,Savitribai Phule Pune University,Q3135913,Savitribai Phule Pune University,1948,"several dates on Wikidata: 1948, 1949",matched by name; check it is the right item
+bengaluru,Indian Institute of Science,Q948720,"Indian Institute of Science, Bengaluru",1909,,matched by name; check it is the right item
+bengaluru,Bangalore University,Q3519221,Bangalore University,1886,"several dates on Wikidata: 1886, 1964",matched by name; check it is the right item
+hyderabad-gachibowli,University of Hyderabad,Q1191166,University of Hyderabad,1974,,matched by name; check it is the right item
+hyderabad-gachibowli,International Institute of Information Technology Hyderabad,,,,,no match found
+prayagraj-coaching,University of Allahabad,Q2005647,University of Allahabad,1887,,matched by name; check it is the right item
+patna-coaching,Patna University,Q506277,Patna University,1917,,matched by name; check it is the right item
+manipal,Manipal Academy of Higher Education,Q4095278,Manipal Academy of Higher Education,1956,,matched by name; check it is the right item
+vellore,Vellore Institute of Technology,Q3298919,Vellore Institute of Technology,1984,,matched by name; check it is the right item
+vellore,Christian Medical College Vellore,Q3532259,Christian Medical College Vellore,1900,,matched by name; check it is the right item
+kharagpur,Indian Institute of Technology Kharagpur,Q1661243,Indian Institute of Technology Kharagpur,1951,,matched by name; check it is the right item
+pilani,Birla Institute of Technology and Science Pilani,Q2648311,Birla Institute of Technology and Science,1929,,matched by name; check it is the right item
+leeds-headingley,University of Leeds,Q503424,University of Leeds,1904,,matched by name; check it is the right item
+leeds-headingley,Leeds Beckett University,Q2392351,Leeds Beckett University,1992,,matched by name; check it is the right item
+philadelphia-university-city,University of Pennsylvania,Q49117,University of Pennsylvania,1740,,matched by name; check it is the right item
+philadelphia-university-city,Drexel University,Q603034,Drexel University,1891,,matched by name; check it is the right item
+berkeley,University of California Berkeley,Q168756,"University of California, Berkeley",1868,,matched by name; check it is the right item
+ann-arbor,University of Michigan,Q230492,University of Michigan,1817,,matched by name; check it is the right item
+oxford-cambridge,University of Oxford,Q34433,University of Oxford,1096,,matched by name; check it is the right item
+oxford-cambridge,University of Cambridge,Q35794,University of Cambridge,1209,,matched by name; check it is the right item
+seoul-sinchon,Yonsei University,Q39988,Yonsei University,1957,,matched by name; check it is the right item
+seoul-sinchon,Sogang University,Q374457,Sogang University,1960,,matched by name; check it is the right item
+seoul-sinchon,Ewha Womans University,Q41114,Ewha Womans University,1886,,matched by name; check it is the right item
+melbourne-pbsa,University of Melbourne,Q319078,University of Melbourne,1853,,matched by name; check it is the right item
+melbourne-pbsa,RMIT University,Q1057890,RMIT University,1887,,matched by name; check it is the right item
+sydney-pbsa,University of Sydney,Q487556,University of Sydney,1850,,matched by name; check it is the right item
+sydney-pbsa,UNSW Sydney,Q734764,University of New South Wales,1949,,matched by name; check it is the right item
+johannesburg-braamfontein,University of the Witwatersrand,Q534643,University of the Witwatersrand,1896,,matched by name; check it is the right item
+nairobi-university-area,University of Nairobi,Q649998,University of Nairobi,1956,"several dates on Wikidata: 1956, 1970",matched by name; check it is the right item
+nairobi-university-area,Kenyatta University,Q46756,Kenyatta University,1985,,matched by name; check it is the right item
+lagos-university-area,University of Lagos,Q1782980,University of Lagos,1962,,matched by name; check it is the right item
