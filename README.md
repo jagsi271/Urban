@@ -59,7 +59,7 @@ Quarto: <https://quarto.org/docs/get-started/> (or `pip install quarto-cli`).
 
 The easy way, from the tablet: **Actions** tab → **Atlas data** → **Run workflow**. Leave
 "country" empty to redo every country in `config/atlas.yaml`, or type one code such as `IN`.
-It also runs by itself on the 1st of each month. It takes about half an hour for India, saves
+It also runs by itself on the 1st of each month. The India run took about an hour on 14 Dec 2026. It saves
 the new numbers to `data/derived/` and rebuilds the site.
 
 On a computer (Linux or macOS):

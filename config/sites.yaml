@@ -12,10 +12,14 @@
 #                 education-city | knowledge-park | college-town | branch-campus-zone |
 #                 student-housing-market | exam-prep-district
 #   city, region, country (ISO 3166-1 alpha-2), world_region (see config/taxonomy.yaml)
-#   anchors       list of {id, name, lat, lon}
-#   coords_checked  false until the coordinates have been checked against OSM/Wikidata.
-#                 All coordinates below are approximate neighbourhood centres entered by hand
-#                 on 2026-12-14 and must be checked in phase 2 before any metric is trusted.
+#   anchors       list of {id, name, lat, lon}, plus optional:
+#                   coords_checked: true   once the point has been checked against a map
+#                   coords_source: "..."   what it was checked against, and when
+#                   osm_name: "A|B"        words to look for in OpenStreetMap names when the
+#                                          atlas checks this point (see data/derived/point_check.csv)
+#   coords_checked  (site level) default for its anchors. Points were first entered by hand
+#                 on 2026-12-14; India points were checked against OpenStreetMap the same day.
+#                 Points without coords_checked: true are still approximate.
 #   institutions  list of {name, type, wikidata, founded, founded_source}
 #                 type: university | college | institute | coaching | branch-campus | school
 #                 founded and founded_source stay empty until filled with a citation.
@@ -36,9 +40,9 @@ sites:
     country: IN
     world_region: Delhi
     anchors:
-      - {id: arts-faculty, name: "University of Delhi, Arts Faculty", lat: 28.6880, lon: 77.2100}
-      - {id: kamla-nagar, name: "Kamla Nagar market", lat: 28.6815, lon: 77.2040}
-      - {id: hudson-lane, name: "Hudson Lane", lat: 28.6955, lon: 77.2040}
+      - {id: arts-faculty, name: "University of Delhi, Arts Faculty", lat: 28.6880, lon: 77.2100, osm_name: "Faculty of Arts|Arts Faculty"}
+      - {id: kamla-nagar, name: "Kamla Nagar market", lat: 28.68068, lon: 77.20395, coords_checked: true, coords_source: "OpenStreetMap node/2823928902 (Kamla Nagar), moved 92 m, 2026-12-14"}
+      - {id: hudson-lane, name: "Hudson Lane", lat: 28.6955, lon: 77.2040, coords_checked: true, coords_source: "Hand point within about 160 m of an OpenStreetMap feature named after Hudson Lane (node/13511267404), 2026-12-14"}
     institutions:
       - {name: University of Delhi (North Campus), type: university, wikidata: "", founded: "", founded_source: ""}
 
@@ -51,9 +55,9 @@ sites:
     country: IN
     world_region: Delhi
     anchors:
-      - {id: ber-sarai, name: "Ber Sarai", lat: 28.5465, lon: 77.1800}
-      - {id: katwaria-sarai, name: "Katwaria Sarai", lat: 28.5385, lon: 77.1785}
-      - {id: munirka, name: "Munirka village", lat: 28.5560, lon: 77.1720}
+      - {id: ber-sarai, name: "Ber Sarai", lat: 28.5465, lon: 77.1800, coords_checked: true, coords_source: "Hand point within about 220 m of the Ber Sarai residential area in OpenStreetMap (relation/3892888), 2026-12-14"}
+      - {id: katwaria-sarai, name: "Katwaria Sarai", lat: 28.5385, lon: 77.1785, osm_name: "Katwaria Sarai"}
+      - {id: munirka, name: "Munirka village", lat: 28.55489, lon: 77.17108, coords_checked: true, coords_source: "OpenStreetMap node/2707129357 (Munirka), moved 153 m, 2026-12-14"}
     institutions:
       - {name: Jawaharlal Nehru University, type: university, wikidata: "", founded: "", founded_source: ""}
       - {name: Indian Institute of Technology Delhi, type: institute, wikidata: "", founded: "", founded_source: ""}
@@ -67,7 +71,7 @@ sites:
     country: IN
     world_region: Delhi
     anchors:
-      - {id: mukherjee-nagar, name: "Mukherjee Nagar", lat: 28.7060, lon: 77.2090}
+      - {id: mukherjee-nagar, name: "Mukherjee Nagar", lat: 28.7060, lon: 77.2090, osm_name: "Mukh[ae]rj[ei]e? Nagar"}
     institutions:
       - {name: Civil-services coaching cluster, type: coaching, wikidata: "", founded: "", founded_source: ""}
 
@@ -80,7 +84,7 @@ sites:
     country: IN
     world_region: Delhi
     anchors:
-      - {id: old-rajinder-nagar, name: "Old Rajinder Nagar", lat: 28.6415, lon: 77.1855}
+      - {id: old-rajinder-nagar, name: "Old Rajinder Nagar", lat: 28.6415, lon: 77.1855, osm_name: "Rajinder Nagar|Rajendra Nagar"}
     institutions:
       - {name: Civil-services coaching cluster, type: coaching, wikidata: "", founded: "", founded_source: ""}
     notes: >-
@@ -96,7 +100,7 @@ sites:
     country: IN
     world_region: Delhi
     anchors:
-      - {id: laxmi-nagar, name: "Laxmi Nagar", lat: 28.6305, lon: 77.2775}
+      - {id: laxmi-nagar, name: "Laxmi Nagar", lat: 28.6305, lon: 77.2775, coords_checked: true, coords_source: "Hand point within about 10 m of the OpenStreetMap feature named Laxmi Nagar (node/9415047898), 2026-12-14"}
     institutions:
       - {name: Commerce, CA and computer coaching cluster, type: coaching, wikidata: "", founded: "", founded_source: ""}
 
@@ -110,8 +114,8 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: knowledge-park-2, name: "Knowledge Park II, Greater Noida", lat: 28.4620, lon: 77.4900}
-      - {id: noida-sector-62, name: "Noida Sector 62 institutional area", lat: 28.6270, lon: 77.3720}
+      - {id: knowledge-park-2, name: "Knowledge Park II, Greater Noida", lat: 28.4620, lon: 77.4900, osm_name: "Knowledge Park"}
+      - {id: noida-sector-62, name: "Noida Sector 62 institutional area", lat: 28.6270, lon: 77.3720, osm_name: "Sector[- ]?62"}
     institutions: []
 
   - id: sonipat-education-city
@@ -123,7 +127,7 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: rai-education-city, name: "Rajiv Gandhi Education City, Rai", lat: 28.9460, lon: 77.1020}
+      - {id: rai-education-city, name: "Rajiv Gandhi Education City, Rai", lat: 28.9460, lon: 77.1020, coords_checked: true, coords_source: "Hand point within about 180 m of an OpenStreetMap feature inside Rajiv Gandhi Education City (way/1418186598), 2026-12-14"}
     institutions:
       - {name: Ashoka University, type: university, wikidata: "", founded: "", founded_source: ""}
       - {name: O.P. Jindal Global University, type: university, wikidata: "", founded: "", founded_source: ""}
@@ -151,9 +155,9 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: cept, name: "CEPT University", lat: 23.0395, lon: 72.5490}
-      - {id: iim-a, name: "IIM Ahmedabad (old campus)", lat: 23.0315, lon: 72.5355}
-      - {id: gujarat-university, name: "Gujarat University", lat: 23.0365, lon: 72.5450}
+      - {id: cept, name: "CEPT University", lat: 23.03737, lon: 72.55004, coords_checked: true, coords_source: "OpenStreetMap way/190709072 (CEPT University), moved 260 m, 2026-12-14"}
+      - {id: iim-a, name: "IIM Ahmedabad (old campus)", lat: 23.0315, lon: 72.5355, osm_name: "Indian Institute of Management|IIM"}
+      - {id: gujarat-university, name: "Gujarat University", lat: 23.03723, lon: 72.54390, coords_checked: true, coords_source: "OpenStreetMap way/328552718 (Gujarat University), moved 138 m, 2026-12-14"}
     institutions:
       - {name: CEPT University, type: university, wikidata: "", founded: "", founded_source: ""}
       - {name: Indian Institute of Management Ahmedabad, type: institute, wikidata: "", founded: "", founded_source: ""}
@@ -168,8 +172,8 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: iit-gandhinagar, name: "IIT Gandhinagar, Palaj", lat: 23.2115, lon: 72.6840}
-      - {id: pdeu, name: "Pandit Deendayal Energy University", lat: 23.1570, lon: 72.6650}
+      - {id: iit-gandhinagar, name: "IIT Gandhinagar, Palaj", lat: 23.21482, lon: 72.68657, coords_checked: true, coords_source: "OpenStreetMap node/5216737197 (IIT Gandhinagar), moved 453 m, 2026-12-14"}
+      - {id: pdeu, name: "Pandit Deendayal Energy University", lat: 23.15530, lon: 72.66526, coords_checked: true, coords_source: "OpenStreetMap way/361583948 (Pandit Deendayal Energy University), moved 191 m, 2026-12-14"}
     institutions:
       - {name: Indian Institute of Technology Gandhinagar, type: institute, wikidata: "", founded: "", founded_source: ""}
       - {name: Pandit Deendayal Energy University, type: university, wikidata: "", founded: "", founded_source: ""}
@@ -183,8 +187,8 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: talwandi, name: "Talwandi", lat: 25.1450, lon: 75.8400}
-      - {id: landmark-city, name: "Landmark City, Kunhari", lat: 25.2150, lon: 75.8550}
+      - {id: talwandi, name: "Talwandi", lat: 25.1450, lon: 75.8400, osm_name: "Talwandi"}
+      - {id: landmark-city, name: "Landmark City, Kunhari", lat: 25.2150, lon: 75.8550, osm_name: "Landmark City|Kunhar|Kunhadi"}
     institutions:
       - {name: Engineering and medical entrance coaching cluster, type: coaching, wikidata: "", founded: "", founded_source: ""}
 
@@ -197,8 +201,8 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: kothrud, name: "Kothrud", lat: 18.5075, lon: 73.8075}
-      - {id: sppu, name: "Savitribai Phule Pune University", lat: 18.5525, lon: 73.8250}
+      - {id: kothrud, name: "Kothrud", lat: 18.5075, lon: 73.8075, coords_checked: true, coords_source: "Hand point within about 170 m of the Kothrud residential area in OpenStreetMap (way/1428534377), 2026-12-14"}
+      - {id: sppu, name: "Savitribai Phule Pune University", lat: 18.55314, lon: 73.82682, coords_checked: true, coords_source: "OpenStreetMap way/995138926 (Savitribai Phule Pune University), moved 205 m, 2026-12-14"}
     institutions:
       - {name: Savitribai Phule Pune University, type: university, wikidata: "", founded: "", founded_source: ""}
 
@@ -211,8 +215,8 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: iisc, name: "Indian Institute of Science", lat: 13.0220, lon: 77.5670}
-      - {id: jnanabharathi, name: "Bangalore University, Jnanabharathi", lat: 12.9490, lon: 77.5020}
+      - {id: iisc, name: "Indian Institute of Science", lat: 13.02227, lon: 77.56618, coords_checked: true, coords_source: "OpenStreetMap relation/9676004 (Indian Institute of Science), moved 93 m, 2026-12-14"}
+      - {id: jnanabharathi, name: "Bangalore University, Jnanabharathi", lat: 12.94499, lon: 77.50655, coords_checked: true, coords_source: "OpenStreetMap relation/14073160 (Bangalore University), moved 665 m, 2026-12-14"}
     institutions:
       - {name: Indian Institute of Science, type: institute, wikidata: "", founded: "", founded_source: ""}
       - {name: Bangalore University, type: university, wikidata: "", founded: "", founded_source: ""}
@@ -227,8 +231,8 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: uoh, name: "University of Hyderabad", lat: 17.4565, lon: 78.3265}
-      - {id: iiit-h, name: "IIIT Hyderabad", lat: 17.4455, lon: 78.3490}
+      - {id: uoh, name: "University of Hyderabad", lat: 17.45172, lon: 78.32812, coords_checked: true, coords_source: "OpenStreetMap way/277804473 (University of Hyderabad), moved 558 m, 2026-12-14"}
+      - {id: iiit-h, name: "IIIT Hyderabad", lat: 17.4455, lon: 78.3490, osm_name: "International Institute of Information Technology|IIIT"}
     institutions:
       - {name: University of Hyderabad, type: university, wikidata: "", founded: "", founded_source: ""}
       - {name: International Institute of Information Technology Hyderabad, type: institute, wikidata: "", founded: "", founded_source: ""}
@@ -242,7 +246,7 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: allahabad-university-katra, name: "University of Allahabad – Katra", lat: 25.4625, lon: 81.8590}
+      - {id: allahabad-university-katra, name: "University of Allahabad – Katra", lat: 25.4625, lon: 81.8590, osm_name: "University of Allahabad|Allahabad University|Katra"}
     institutions:
       - {name: University of Allahabad, type: university, wikidata: "", founded: "", founded_source: ""}
 
@@ -255,7 +259,7 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: ashok-rajpath, name: "Patna University – Ashok Rajpath", lat: 25.6200, lon: 85.1600}
+      - {id: ashok-rajpath, name: "Patna University – Ashok Rajpath", lat: 25.6200, lon: 85.1600, osm_name: "Patna University|Ashok Raj ?path|Patna College"}
     institutions:
       - {name: Patna University, type: university, wikidata: "", founded: "", founded_source: ""}
 
@@ -268,7 +272,7 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: bhawarkua, name: "Bhawarkua", lat: 22.6930, lon: 75.8670}
+      - {id: bhawarkua, name: "Bhawarkua", lat: 22.6930, lon: 75.8670, osm_name: "Bh[ae]n?wa?r ?ku[a]?n?"}
     institutions: []
 
   - id: manipal
@@ -280,7 +284,7 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: mahe, name: "Manipal Academy of Higher Education", lat: 13.3525, lon: 74.7930}
+      - {id: mahe, name: "Manipal Academy of Higher Education", lat: 13.3525, lon: 74.7930, osm_name: "Manipal"}
     institutions:
       - {name: Manipal Academy of Higher Education, type: university, wikidata: "", founded: "", founded_source: ""}
 
@@ -293,8 +297,8 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: vit, name: "VIT, Katpadi", lat: 12.9690, lon: 79.1560}
-      - {id: cmc, name: "Christian Medical College", lat: 12.9250, lon: 79.1350}
+      - {id: vit, name: "VIT, Katpadi", lat: 12.9690, lon: 79.1560, coords_checked: true, coords_source: "Hand point within about 100 m of the OpenStreetMap feature named VIT (node/10219868365), 2026-12-14"}
+      - {id: cmc, name: "Christian Medical College", lat: 12.9250, lon: 79.1350, coords_checked: true, coords_source: "Hand point within about 30 m of Christian Medical College Hospital in OpenStreetMap (way/120272987), 2026-12-14"}
     institutions:
       - {name: Vellore Institute of Technology, type: university, wikidata: "", founded: "", founded_source: ""}
       - {name: Christian Medical College Vellore, type: college, wikidata: "", founded: "", founded_source: ""}
@@ -308,7 +312,7 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: iit-kgp, name: "IIT Kharagpur", lat: 22.3150, lon: 87.3105}
+      - {id: iit-kgp, name: "IIT Kharagpur", lat: 22.31958, lon: 87.31545, coords_checked: true, coords_source: "OpenStreetMap way/1481028088 (Old Building IIT Kharagpur), moved 720 m, 2026-12-14"}
     institutions:
       - {name: Indian Institute of Technology Kharagpur, type: institute, wikidata: "", founded: "", founded_source: ""}
 
@@ -321,7 +325,7 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: bits, name: "BITS Pilani", lat: 28.3640, lon: 75.5870}
+      - {id: bits, name: "BITS Pilani", lat: 28.3640, lon: 75.5870, osm_name: "Birla Institute|BITS"}
     institutions:
       - {name: Birla Institute of Technology and Science Pilani, type: institute, wikidata: "", founded: "", founded_source: ""}
 

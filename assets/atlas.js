@@ -112,7 +112,9 @@
           .bindPopup(
             `<strong>${esc(p.site_name)}</strong><br>${esc(p.anchor_name)}<br>` +
               `${esc(p.city)}, ${esc(p.country)} · ${esc(p.kind)} · Tier ${esc(p.tier)}` +
-              (p.coords_checked ? "" : "<br><em>Location approximate, not yet checked</em>") +
+              (p.coords_checked
+                ? (p.coords_source ? `<br><small>Location checked: ${esc(p.coords_source)}</small>` : "")
+                : "<br><em>Location approximate, not yet checked</em>") +
               caseLink + countsTable(C[pid]),
             { maxWidth: 320 }
           );

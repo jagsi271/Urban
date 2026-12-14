@@ -97,7 +97,7 @@ def main() -> int:
             "institutions": inst_names,
             "institution_types": ", ".join(inst_types),
             "earliest_founded": min(founded) if founded else "",
-            "coords_checked": bool(s.get("coords_checked")),
+            "coords_checked": all(bool(a.get("coords_checked", s.get("coords_checked"))) for a in s["anchors"]),
             "case_page": f"cases/{s['id']}.html" if case_page.exists() else "",
         }
         rows.append({**base, "anchors": len(s["anchors"])})
@@ -105,7 +105,9 @@ def main() -> int:
             features.append({
                 "type": "Feature",
                 "geometry": {"type": "Point", "coordinates": [round(float(a["lon"]), 5), round(float(a["lat"]), 5)]},
-                "properties": {**base, "anchor_id": a["id"], "anchor_name": a.get("name", a["id"])},
+                "properties": {**base, "anchor_id": a["id"], "anchor_name": a.get("name", a["id"]),
+                               "coords_checked": bool(a.get("coords_checked", s.get("coords_checked"))),
+                               "coords_source": a.get("coords_source", "")},
             })
 
     (OUT / "sites.geojson").write_text(
