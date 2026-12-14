@@ -17,77 +17,81 @@ KW  - seed-list
 N1  - Citation key: smith2007studentification. Checked against Crossref.
 ER  - 
 
-TY  - JOUR
-AU  - Smith, Darren P.
-TI  - 'Studentification': the gentrification factory?
-PY  - 2005
-UR  - https://openalex.org/W1507682365
+TY  - CHAP
+TI  - ‘Studentification ication’: the gentrification factory?
+PY  - 2004
+T2  - Gentrification in a Global Context
+SP  - 83
+EP  - 100
+PB  - Routledge
+DO  - 10.4324/9780203392089-10
+UR  - https://doi.org/10.4324/9780203392089-10
 KW  - studentification
 KW  - seed-list
-N1  - Citation key: smith2005gentrification. Checked against OpenAlex.
+N1  - Citation key: smith2005gentrification. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
 AU  - Hubbard, Phil
 TI  - Regulating the Social Impacts of Studentification: A Loughborough Case Study
 PY  - 2008
-JO  - Environment and Planning A Economy and Space
+JO  - Environment and Planning A: Economy and Space
 VL  - 40
 IS  - 2
 SP  - 323
 EP  - 341
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.1068/a396
 UR  - https://doi.org/10.1068/a396
 KW  - studentification
 KW  - seed-list
-N1  - Citation key: hubbard2008regulating. Checked against OpenAlex.
+N1  - Citation key: hubbard2008regulating. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
 AU  - Hubbard, Phil
 TI  - Geographies of Studentification and Purpose-Built Student Accommodation: Leading Separate Lives?
 PY  - 2009
-JO  - Environment and Planning A Economy and Space
+JO  - Environment and Planning A: Economy and Space
 VL  - 41
 IS  - 8
 SP  - 1903
 EP  - 1923
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.1068/a4149
 UR  - https://doi.org/10.1068/a4149
 KW  - studentification
 KW  - student-housing
 KW  - seed-list
-N1  - Citation key: hubbard2009geographies. Checked against OpenAlex.
+N1  - Citation key: hubbard2009geographies. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
 AU  - Sage, Joanna
-AU  - Smith, Darren P.
+AU  - Smith, Darren
 AU  - Hubbard, Phil
-TI  - The Diverse Geographies of Studentification: Living Alongside People Not Like Us
+TI  - The Diverse Geographies of Studentification: Living Alongside People<i>Not</i>Like Us
 PY  - 2012
 JO  - Housing Studies
 VL  - 27
 IS  - 8
 SP  - 1057
 EP  - 1078
-PB  - Taylor & Francis
+PB  - Informa UK Limited
 DO  - 10.1080/02673037.2012.728570
 UR  - https://doi.org/10.1080/02673037.2012.728570
 KW  - studentification
 KW  - seed-list
-N1  - Citation key: sage2012diverse. Checked against OpenAlex.
+N1  - Citation key: sage2012diverse. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
 AU  - Sage, Joanna
-AU  - Smith, Darren P.
+AU  - Smith, Darren
 AU  - Hubbard, Phil
 TI  - The Rapidity of Studentification and Population Change: There Goes the (Student)hood
-PY  - 2011
-JO  - Population Space and Place
+PY  - 2012
+JO  - Population, Space and Place
 VL  - 18
 IS  - 5
 SP  - 597
@@ -97,24 +101,24 @@ DO  - 10.1002/psp.690
 UR  - https://doi.org/10.1002/psp.690
 KW  - studentification
 KW  - seed-list
-N1  - Citation key: sage2012rapidity. Checked against OpenAlex.
+N1  - Citation key: sage2012rapidity. Checked against Crossref.
 ER  - 
 
-TY  - GEN
-AU  - Smith, Darren P.
+TY  - JOUR
+AU  - Smith, Darren P
 TI  - ‘Student Geographies’, Urban Restructuring, and the Expansion of Higher Education
 PY  - 2009
-JO  - Environment and Planning A Economy and Space
+JO  - Environment and Planning A: Economy and Space
 VL  - 41
 IS  - 8
 SP  - 1795
 EP  - 1804
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.1068/a42257
 UR  - https://doi.org/10.1068/a42257
 KW  - studentification
 KW  - seed-list
-N1  - Citation key: smith2009student. Checked against OpenAlex.
+N1  - Citation key: smith2009student. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -132,27 +136,27 @@ DO  - 10.1111/gec3.12013
 UR  - https://doi.org/10.1111/gec3.12013
 KW  - studentification
 KW  - seed-list
-N1  - Citation key: holton2013student. Checked against OpenAlex.
+N1  - Citation key: holton2013student. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
 AU  - Kinton, Chloe
-AU  - Smith, Darren P.
+AU  - Smith, Darren P
 AU  - Harrison, John
 TI  - De-studentification: emptying housing and neighbourhoods of student populations
 PY  - 2016
-JO  - Environment and Planning A Economy and Space
+JO  - Environment and Planning A: Economy and Space
 VL  - 48
 IS  - 8
 SP  - 1617
 EP  - 1635
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.1177/0308518x16642446
 UR  - https://doi.org/10.1177/0308518x16642446
 KW  - studentification
 KW  - student-housing
 KW  - seed-list
-N1  - Citation key: kinton2016destudentification. Checked against OpenAlex.
+N1  - Citation key: kinton2016destudentification. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -162,7 +166,7 @@ AU  - Harrison, John
 AU  - Culora, Andreas
 TI  - New frontiers of studentification: The commodification of student housing as a driver of urban change
 PY  - 2018
-JO  - Geographical Journal
+JO  - The Geographical Journal
 VL  - 184
 IS  - 3
 SP  - 242
@@ -173,24 +177,24 @@ UR  - https://doi.org/10.1111/geoj.12263
 KW  - studentification
 KW  - student-housing
 KW  - seed-list
-N1  - Citation key: kinton2018frontiers. Checked against OpenAlex.
+N1  - Citation key: kinton2018frontiers. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
 AU  - Revington, Nick
 TI  - Pathways and Processes: Reviewing the Role of Young Adults in Urban Structure
-PY  - 2017
+PY  - 2018
 JO  - The Professional Geographer
 VL  - 70
 IS  - 1
 SP  - 1
 EP  - 10
-PB  - Routledge
+PB  - Informa UK Limited
 DO  - 10.1080/00330124.2017.1288574
 UR  - https://doi.org/10.1080/00330124.2017.1288574
 KW  - studentification
 KW  - seed-list
-N1  - Citation key: revington2018pathways. Checked against OpenAlex.
+N1  - Citation key: revington2018pathways. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -207,44 +211,44 @@ DO  - 10.1111/anti.12710
 UR  - https://doi.org/10.1111/anti.12710
 KW  - student-housing
 KW  - seed-list
-N1  - Citation key: revington2021age. Checked against OpenAlex.
+N1  - Citation key: revington2021age. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
 AU  - Revington, Nick
 AU  - August, Martine
 TI  - Making a market for itself: The emergent financialization of student housing in Canada
-PY  - 2019
-JO  - Environment and Planning A Economy and Space
+PY  - 2020
+JO  - Environment and Planning A: Economy and Space
 VL  - 52
 IS  - 5
 SP  - 856
 EP  - 877
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.1177/0308518x19884577
 UR  - https://doi.org/10.1177/0308518x19884577
 KW  - student-housing
 KW  - seed-list
-N1  - Citation key: revington2020market. Checked against OpenAlex.
+N1  - Citation key: revington2020market. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
 AU  - Munro, Moira
-AU  - Turok, Ivan Nicholas
+AU  - Turok, Ivan
 AU  - Livingston, Mark
 TI  - Students in Cities: A Preliminary Analysis of Their Patterns and Effects
 PY  - 2009
-JO  - Environment and Planning A Economy and Space
+JO  - Environment and Planning A: Economy and Space
 VL  - 41
 IS  - 8
 SP  - 1805
 EP  - 1825
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.1068/a41133
 UR  - https://doi.org/10.1068/a41133
 KW  - studentification
 KW  - seed-list
-N1  - Citation key: munro2009students. Checked against OpenAlex.
+N1  - Citation key: munro2009students. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -256,31 +260,31 @@ VL  - 21
 IS  - 1
 SP  - 79
 EP  - 94
-PB  - Taylor & Francis
+PB  - Informa UK Limited
 DO  - 10.1080/02697450600901541
 UR  - https://doi.org/10.1080/02697450600901541
 KW  - studentification
 KW  - town-gown
 KW  - seed-list
-N1  - Citation key: allinson2006overeducated. Checked against OpenAlex.
+N1  - Citation key: allinson2006overeducated. Checked against Crossref.
 ER  - 
 
-TY  - GEN
+TY  - JOUR
 AU  - Chatterton, Paul
 TI  - The Student City: An Ongoing Story of Neoliberalism, Gentrification, and Commodification
 PY  - 2010
-JO  - Environment and Planning A Economy and Space
+JO  - Environment and Planning A: Economy and Space
 VL  - 42
 IS  - 3
 SP  - 509
 EP  - 514
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.1068/a42293
 UR  - https://doi.org/10.1068/a42293
 KW  - studentification
 KW  - education-gentrification
 KW  - seed-list
-N1  - Citation key: chatterton2010student. Checked against OpenAlex.
+N1  - Citation key: chatterton2010student. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -303,39 +307,39 @@ ER  -
 TY  - JOUR
 AU  - He, Shenjing
 TI  - Consuming urban living in ‘villages in the city’: Studentification in Guangzhou, China
-PY  - 2014
+PY  - 2015
 JO  - Urban Studies
 VL  - 52
 IS  - 15
 SP  - 2849
 EP  - 2873
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.1177/0042098014543703
 UR  - https://doi.org/10.1177/0042098014543703
 KW  - studentification
 KW  - East Asia
 KW  - seed-list
-N1  - Citation key: he2015consuming. Checked against OpenAlex.
+N1  - Citation key: he2015consuming. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
-AU  - Antín, Maddi Garmendia
-AU  - Tordesillas, José María Coronado
-AU  - Francés, José María Ureña
+AU  - Garmendia, Maddi
+AU  - Coronado, José M.
+AU  - Ureña, José M.
 TI  - University Students Sharing Flats: When Studentification Becomes Vertical
-PY  - 2011
+PY  - 2012
 JO  - Urban Studies
 VL  - 49
 IS  - 12
 SP  - 2651
 EP  - 2668
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.1177/0042098011428176
 UR  - https://doi.org/10.1177/0042098011428176
 KW  - studentification
 KW  - student-housing
 KW  - seed-list
-N1  - Citation key: garmendia2012university. Checked against OpenAlex.
+N1  - Citation key: garmendia2012university. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -345,17 +349,16 @@ PY  - 2017
 JO  - Geography Compass
 VL  - 11
 IS  - 1
-SP  - e12300
 PB  - Wiley
 DO  - 10.1111/gec3.12300
 UR  - https://doi.org/10.1111/gec3.12300
 KW  - studentification
 KW  - seed-list
-N1  - Citation key: nakazawa2017expanding. Checked against OpenAlex.
+N1  - Citation key: nakazawa2017expanding. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
-AU  - Smith, Darren P.
+AU  - Smith, Darren P
 AU  - Hubbard, Phil
 TI  - The segregation of educated youth and dynamic geographies of studentification
 PY  - 2014
@@ -369,7 +372,7 @@ DO  - 10.1111/area.12054
 UR  - https://doi.org/10.1111/area.12054
 KW  - studentification
 KW  - seed-list
-N1  - Citation key: smith2014segregation. Checked against OpenAlex.
+N1  - Citation key: smith2014segregation. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -378,19 +381,19 @@ AU  - Revington, Nick
 AU  - Wilkin, Tristan
 AU  - Andrey, Jean
 TI  - The knowledge economy city: Gentrification, studentification and youthification, and their connections to universities
-PY  - 2018
+PY  - 2019
 JO  - Urban Studies
 VL  - 56
 IS  - 6
 SP  - 1075
 EP  - 1092
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.1177/0042098017745235
 UR  - https://doi.org/10.1177/0042098017745235
 KW  - studentification
 KW  - education-gentrification
 KW  - seed-list
-N1  - Citation key: moos2019knowledge. Checked against OpenAlex.
+N1  - Citation key: moos2019knowledge. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -414,22 +417,22 @@ ER  -
 TY  - JOUR
 AU  - Calvo, Daniel Malet
 TI  - Understanding international students beyond studentification: A new class of transnational urban consumers. The example of Erasmus students in Lisbon (Portugal)
-PY  - 2017
+PY  - 2018
 JO  - Urban Studies
 VL  - 55
 IS  - 10
 SP  - 2142
 EP  - 2158
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.1177/0042098017708089
 UR  - https://doi.org/10.1177/0042098017708089
 KW  - studentification
 KW  - seed-list
-N1  - Citation key: maletcalvo2018understanding. Checked against OpenAlex.
+N1  - Citation key: maletcalvo2018understanding. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
-AU  - Collins, Francis L.
+AU  - Collins, Francis Leo
 TI  - International students as urban agents: International education and urban transformation in Auckland, New Zealand
 PY  - 2010
 JO  - Geoforum
@@ -442,7 +445,7 @@ DO  - 10.1016/j.geoforum.2010.06.009
 UR  - https://doi.org/10.1016/j.geoforum.2010.06.009
 KW  - studentification
 KW  - seed-list
-N1  - Citation key: collins2010international. Checked against OpenAlex.
+N1  - Citation key: collins2010international. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -450,18 +453,18 @@ AU  - Fincher, Ruth
 AU  - Shaw, Kate
 TI  - The Unintended Segregation of Transnational Students in Central Melbourne
 PY  - 2009
-JO  - Environment and Planning A Economy and Space
+JO  - Environment and Planning A: Economy and Space
 VL  - 41
 IS  - 8
 SP  - 1884
 EP  - 1902
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.1068/a41126
 UR  - https://doi.org/10.1068/a41126
 KW  - studentification
 KW  - student-housing
 KW  - seed-list
-N1  - Citation key: fincher2009unintended. Checked against OpenAlex.
+N1  - Citation key: fincher2009unintended. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -479,7 +482,7 @@ DO  - 10.1016/j.geoforum.2011.05.002
 UR  - https://doi.org/10.1016/j.geoforum.2011.05.002
 KW  - studentification
 KW  - seed-list
-N1  - Citation key: fincher2011enacting. Checked against OpenAlex.
+N1  - Citation key: fincher2011enacting. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -489,13 +492,12 @@ PY  - 2020
 JO  - Geography Compass
 VL  - 14
 IS  - 11
-SP  - e12543
 PB  - Wiley
 DO  - 10.1111/gec3.12543
 UR  - https://doi.org/10.1111/gec3.12543
 KW  - student-housing
 KW  - seed-list
-N1  - Citation key: reynolds2020geographies. Checked against OpenAlex.
+N1  - Citation key: reynolds2020geographies. Checked against Crossref.
 ER  - 
 
 TY  - BOOK
@@ -503,101 +505,100 @@ AU  - Goddard, John
 AU  - Vallance, Paul
 TI  - The University and the City
 PY  - 2013
-JO  - Routledge eBooks
 PB  - Routledge
 DO  - 10.4324/9780203068366
 UR  - https://doi.org/10.4324/9780203068366
 KW  - anchor-institutions
 KW  - seed-list
-N1  - Citation key: goddard2013university. Checked against OpenAlex.
+N1  - Citation key: goddard2013university. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
-AU  - Goddard, John
-AU  - Coombes, Mike
-AU  - Kempton, Louise
-AU  - Vallance, Paul
+AU  - Goddard, J.
+AU  - Coombes, M.
+AU  - Kempton, L.
+AU  - Vallance, P.
 TI  - Universities as anchor institutions in cities in a turbulent funding environment: vulnerable institutions and vulnerable places in England
 PY  - 2014
-JO  - Cambridge Journal of Regions Economy and Society
+JO  - Cambridge Journal of Regions, Economy and Society
 VL  - 7
 IS  - 2
 SP  - 307
 EP  - 325
-PB  - Oxford University Press
+PB  - Oxford University Press (OUP)
 DO  - 10.1093/cjres/rsu004
 UR  - https://doi.org/10.1093/cjres/rsu004
 KW  - anchor-institutions
 KW  - seed-list
-N1  - Citation key: goddard2014universities. Checked against OpenAlex.
+N1  - Citation key: goddard2014universities. Checked against Crossref.
 ER  - 
 
-TY  - GEN
+TY  - JOUR
 TI  - The University as urban developer: case studies and analysis
 PY  - 2006
 JO  - Choice Reviews Online
 VL  - 43
 IS  - 07
-SP  - 43-4104
-EP  - 43-4104
-PB  - Association of College and Research Libraries
+SP  - 43
+EP  - 4104
+PB  - American Library Association
 DO  - 10.5860/choice.43-4104
 UR  - https://doi.org/10.5860/choice.43-4104
 KW  - anchor-institutions
 KW  - land-use-change
 KW  - seed-list
-N1  - Citation key: perry2005university. Checked against OpenAlex.
+N1  - Citation key: perry2005university. Checked against Crossref.
 ER  - 
 
 TY  - CHAP
-AU  - Harris, Michael S.
-AU  - Holley, Karri A.
+AU  - Harris, Michael
+AU  - Holley, Karri
 TI  - Universities as Anchor Institutions: Economic and Social Potential for Urban Development
 PY  - 2016
-T2  - Higher education
+T2  - Higher Education: Handbook of Theory and Research
 SP  - 393
 EP  - 439
-PB  - Springer Nature (Netherlands)
+PB  - Springer International Publishing
 DO  - 10.1007/978-3-319-26829-3_8
 UR  - https://doi.org/10.1007/978-3-319-26829-3_8
 KW  - anchor-institutions
 KW  - seed-list
-N1  - Citation key: harris2016universities. Checked against OpenAlex.
+N1  - Citation key: harris2016universities. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
 AU  - Ehlenz, Meagan M.
-TI  - Neighborhood Revitalization and the Anchor Institution: Assessing the Impact of the University of Pennsylvania’s West Philadelphia Initiatives on University City
+TI  - Neighborhood Revitalization and the Anchor Institution
 PY  - 2016
 JO  - Urban Affairs Review
 VL  - 52
 IS  - 5
 SP  - 714
 EP  - 750
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.1177/1078087415601220
 UR  - https://doi.org/10.1177/1078087415601220
 KW  - anchor-institutions
 KW  - education-gentrification
 KW  - seed-list
-N1  - Citation key: ehlenz2016neighborhood. Checked against OpenAlex.
+N1  - Citation key: ehlenz2016neighborhood. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
 AU  - Ehlenz, Meagan M.
 TI  - Defining University Anchor Institution Strategies: Comparing Theory to Practice
-PY  - 2017
-JO  - Planning Theory & Practice
+PY  - 2018
+JO  - Planning Theory &amp; Practice
 VL  - 19
 IS  - 1
 SP  - 74
 EP  - 92
-PB  - Routledge
+PB  - Informa UK Limited
 DO  - 10.1080/14649357.2017.1406980
 UR  - https://doi.org/10.1080/14649357.2017.1406980
 KW  - anchor-institutions
 KW  - seed-list
-N1  - Citation key: ehlenz2018defining. Checked against OpenAlex.
+N1  - Citation key: ehlenz2018defining. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -627,13 +628,13 @@ VL  - 21
 IS  - 1
 SP  - 1
 EP  - 24
-PB  - Taylor & Francis
+PB  - Informa UK Limited
 DO  - 10.1080/02697450600901400
 UR  - https://doi.org/10.1080/02697450600901400
 KW  - anchor-institutions
 KW  - town-gown
 KW  - seed-list
-N1  - Citation key: bromley2006campus. Checked against OpenAlex.
+N1  - Citation key: bromley2006campus. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -647,73 +648,73 @@ VL  - 18
 IS  - 10
 SP  - 1611
 EP  - 1629
-PB  - Taylor & Francis
+PB  - Informa UK Limited
 DO  - 10.1080/09654313.2010.504345
 UR  - https://doi.org/10.1080/09654313.2010.504345
 KW  - anchor-institutions
 KW  - land-use-change
 KW  - seed-list
-N1  - Citation key: benneworth2010building. Checked against OpenAlex.
+N1  - Citation key: benneworth2010building. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
-AU  - Addie, Jean‐Paul D.
+AU  - Addie, Jean-Paul D.
 TI  - From the urban university to universities in urban society
-PY  - 2016
+PY  - 2017
 JO  - Regional Studies
 VL  - 51
 IS  - 7
 SP  - 1089
 EP  - 1099
-PB  - Routledge
+PB  - Informa UK Limited
 DO  - 10.1080/00343404.2016.1224334
 UR  - https://doi.org/10.1080/00343404.2016.1224334
 KW  - anchor-institutions
 KW  - seed-list
-N1  - Citation key: addie2017urban. Checked against OpenAlex.
+N1  - Citation key: addie2017urban. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
-AU  - Addie, Jean‐Paul D.
+AU  - Addie, Jean-Paul D.
 AU  - Keil, Roger
 AU  - Olds, Kris
 TI  - Beyond Town and Gown: Universities, Territoriality and the Mobilization of New Urban Structures in Canada
-PY  - 2014
-JO  - Territory Politics Governance
+PY  - 2015
+JO  - Territory, Politics, Governance
 VL  - 3
 IS  - 1
 SP  - 27
 EP  - 50
-PB  - Taylor & Francis
+PB  - Informa UK Limited
 DO  - 10.1080/21622671.2014.924875
 UR  - https://doi.org/10.1080/21622671.2014.924875
 KW  - anchor-institutions
 KW  - town-gown
 KW  - seed-list
-N1  - Citation key: addie2015beyond. Checked against OpenAlex.
+N1  - Citation key: addie2015beyond. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
 AU  - Cortes, Alvaro
-TI  - Estimating the Impacts Urban Universities on Neighborhood Housing Markets: An Empirical Analysis
+TI  - Estimating the Impacts Urban Universities on Neighborhood Housing Markets
 PY  - 2004
 JO  - Urban Affairs Review
 VL  - 39
 IS  - 3
 SP  - 342
 EP  - 375
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.1177/1078087403255654
 UR  - https://doi.org/10.1177/1078087403255654
 KW  - anchor-institutions
 KW  - land-use-change
 KW  - seed-list
-N1  - Citation key: cortes2004estimating. Checked against OpenAlex.
+N1  - Citation key: cortes2004estimating. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
 AU  - Benneworth, Paul
-AU  - Hospers, Gert‐Jan
+AU  - Hospers, Gert-Jan
 TI  - Urban competitiveness in the knowledge economy: Universities as new planning animateurs
 PY  - 2007
 JO  - Progress in Planning
@@ -727,13 +728,13 @@ UR  - https://doi.org/10.1016/j.progress.2007.02.003
 KW  - anchor-institutions
 KW  - education-cities-knowledge-parks
 KW  - seed-list
-N1  - Citation key: benneworth2007urban. Checked against OpenAlex.
+N1  - Citation key: benneworth2007urban. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
 AU  - van Winden, Willem
 AU  - van den Berg, Leo
-AU  - Pol, Peter M.J.
+AU  - Pol, Peter
 TI  - European Cities in the Knowledge Economy: Towards a Typology
 PY  - 2007
 JO  - Urban Studies
@@ -741,17 +742,17 @@ VL  - 44
 IS  - 3
 SP  - 525
 EP  - 549
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.1080/00420980601131886
 UR  - https://doi.org/10.1080/00420980601131886
 KW  - education-cities-knowledge-parks
 KW  - seed-list
-N1  - Citation key: vanwinden2007european. Checked against OpenAlex.
+N1  - Citation key: vanwinden2007european. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
 AU  - Goldstein, Harvey
-AU  - Renault, Catherine Searle
+AU  - Renault, Catherine
 TI  - Contributions of Universities to Regional Economic Development: A Quasi-experimental Approach
 PY  - 2004
 JO  - Regional Studies
@@ -759,12 +760,12 @@ VL  - 38
 IS  - 7
 SP  - 733
 EP  - 746
-PB  - Routledge
+PB  - Informa UK Limited
 DO  - 10.1080/0034340042000265232
 UR  - https://doi.org/10.1080/0034340042000265232
 KW  - anchor-institutions
 KW  - seed-list
-N1  - Citation key: goldstein2004university. Checked against OpenAlex.
+N1  - Citation key: goldstein2004university. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -776,12 +777,12 @@ VL  - 18
 IS  - 8
 SP  - 1227
 EP  - 1246
-PB  - Taylor & Francis
+PB  - Informa UK Limited
 DO  - 10.1080/09654311003791275
 UR  - https://doi.org/10.1080/09654311003791275
 KW  - anchor-institutions
 KW  - seed-list
-N1  - Citation key: uyarra2010conceptualizing. Checked against OpenAlex.
+N1  - Citation key: uyarra2010conceptualizing. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -793,25 +794,24 @@ VL  - 93
 IS  - 1
 SP  - 51
 EP  - 80
-PB  - Taylor & Francis
+PB  - Informa UK Limited
 DO  - 10.1111/j.1931-0846.2003.tb00020.x
 UR  - https://doi.org/10.1111/j.1931-0846.2003.tb00020.x
 KW  - town-gown
 KW  - seed-list
-N1  - Citation key: gumprecht2003american. Checked against OpenAlex.
+N1  - Citation key: gumprecht2003american. Checked against Crossref.
 ER  - 
 
-TY  - BOOK
+TY  - EDBOOK
 AU  - Gumprecht, Blake
 TI  - The American College Town
 PY  - 2010
-JO  - University of Massachusetts Press eBooks
 PB  - University of Massachusetts Press
 DO  - 10.65516/9781613761007
 UR  - https://doi.org/10.65516/9781613761007
 KW  - town-gown
 KW  - seed-list
-N1  - Citation key: gumprecht2008american. Checked against OpenAlex.
+N1  - Citation key: gumprecht2008american. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -829,13 +829,13 @@ DO  - 10.1016/s0048-7333(99)00055-4
 UR  - https://doi.org/10.1016/s0048-7333(99)00055-4
 KW  - education-cities-knowledge-parks
 KW  - seed-list
-N1  - Citation key: etzkowitz2000dynamics. Checked against OpenAlex.
+N1  - Citation key: etzkowitz2000dynamics. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
-AU  - Yiğitcanlar, Tan
-AU  - Velibeyoğlu, Koray
-AU  - Martínez-Fernández, Cristina
+AU  - Yigitcanlar, Tan
+AU  - Velibeyoglu, Koray
+AU  - Martinez‐Fernandez, Cristina
 TI  - Rising knowledge cities: the role of urban knowledge precincts
 PY  - 2008
 JO  - Journal of Knowledge Management
@@ -843,12 +843,12 @@ VL  - 12
 IS  - 5
 SP  - 8
 EP  - 20
-PB  - Emerald Publishing Limited
+PB  - Emerald
 DO  - 10.1108/13673270810902902
 UR  - https://doi.org/10.1108/13673270810902902
 KW  - education-cities-knowledge-parks
 KW  - seed-list
-N1  - Citation key: yigitcanlar2008rising. Checked against OpenAlex.
+N1  - Citation key: yigitcanlar2008rising. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -860,12 +860,12 @@ VL  - 32
 IS  - 2
 SP  - 225
 EP  - 260
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.1080/00420989550013068
 UR  - https://doi.org/10.1080/00420989550013068
 KW  - education-cities-knowledge-parks
 KW  - seed-list
-N1  - Citation key: knight1995knowledge. Checked against OpenAlex.
+N1  - Citation key: knight1995knowledge. Checked against Crossref.
 ER  - 
 
 TY  - BOOK
@@ -878,35 +878,40 @@ KW  - seed-list
 N1  - Citation key: florida2002rise. Checked against OpenAlex.
 ER  - 
 
-TY  - BOOK
-AU  - Saxenian, AnnaLee
-TI  - Regional advantage : culture and competition in Silicon Valley and Route 128
-PY  - 1994
-JO  - Harvard University Press eBooks
-PB  - Harvard University Press
-UR  - https://openalex.org/W3121694862
+TY  - JOUR
+AU  - Starr, Paul
+AU  - Saxenian, Annalee
+TI  - Regional Advantage: Culture and Competition in Silicon Valley and Route 128.
+PY  - 1995
+JO  - Contemporary Sociology
+VL  - 24
+IS  - 3
+SP  - 381
+PB  - SAGE Publications
+DO  - 10.2307/2076522
+UR  - https://doi.org/10.2307/2076522
 KW  - education-cities-knowledge-parks
 KW  - seed-list
-N1  - Citation key: saxenian1994regional. Checked against OpenAlex.
+N1  - Citation key: saxenian1994regional. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
-AU  - Kenney, Martin F.
+AU  - Kenney, Martin
 AU  - Massey, Doreen
 AU  - Quintas, Paul
 AU  - Wield, David
 TI  - High Tech Fantasies: Science Parks in Society, Science and Space.
 PY  - 1993
-JO  - Contemporary Sociology A Journal of Reviews
+JO  - Contemporary Sociology
 VL  - 22
 IS  - 3
 SP  - 428
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.2307/2074551
 UR  - https://doi.org/10.2307/2074551
 KW  - education-cities-knowledge-parks
 KW  - seed-list
-N1  - Citation key: massey1992high. Checked against OpenAlex.
+N1  - Citation key: massey1992high. Checked against Crossref.
 ER  - 
 
 TY  - GEN
@@ -920,7 +925,7 @@ N1  - Citation key: carrillo2006knowledge. Checked against OpenAlex.
 ER  - 
 
 TY  - JOUR
-AU  - Yiğitcanlar, Tan
+AU  - Yigitcanlar, Tan
 TI  - Position paper: Benchmarking the performance of global and emerging knowledge cities
 PY  - 2014
 JO  - Expert Systems with Applications
@@ -933,7 +938,7 @@ DO  - 10.1016/j.eswa.2014.03.032
 UR  - https://doi.org/10.1016/j.eswa.2014.03.032
 KW  - education-cities-knowledge-parks
 KW  - seed-list
-N1  - Citation key: yigitcanlar2014knowledge. Checked against OpenAlex.
+N1  - Citation key: yigitcanlar2014knowledge. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -945,26 +950,24 @@ VL  - 15
 IS  - 3
 SP  - 221
 EP  - 240
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.1177/1028315311398046
 UR  - https://doi.org/10.1177/1028315311398046
 KW  - education-cities-knowledge-parks
 KW  - international-branch-campuses
 KW  - seed-list
-N1  - Citation key: knight2011education. Checked against OpenAlex.
+N1  - Citation key: knight2011education. Checked against Crossref.
 ER  - 
 
 TY  - BOOK
-AU  - Knight, Jane
-TI  - International Education Hubs: Student, Talent, Knowledge-Innovation Models
-PY  - 2013
-JO  - Springer eBooks
-PB  - Springer Nature
+TI  - International Education Hubs
+PY  - 2014
+PB  - Springer Netherlands
 DO  - 10.1007/978-94-007-7025-6
 UR  - https://doi.org/10.1007/978-94-007-7025-6
 KW  - education-cities-knowledge-parks
 KW  - seed-list
-N1  - Citation key: knight2014international. Checked against OpenAlex.
+N1  - Citation key: knight2014international. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -977,12 +980,12 @@ VL  - 64
 IS  - 5
 SP  - 627
 EP  - 645
-PB  - Springer Science+Business Media
+PB  - Springer Science and Business Media LLC
 DO  - 10.1007/s10734-012-9516-5
 UR  - https://doi.org/10.1007/s10734-012-9516-5
 KW  - international-branch-campuses
 KW  - seed-list
-N1  - Citation key: wilkins2012international. Checked against OpenAlex.
+N1  - Citation key: wilkins2012international. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -999,7 +1002,7 @@ DO  - 10.1002/he.440
 UR  - https://doi.org/10.1002/he.440
 KW  - international-branch-campuses
 KW  - seed-list
-N1  - Citation key: lane2011global. Checked against OpenAlex.
+N1  - Citation key: lane2011global. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -1017,47 +1020,47 @@ UR  - https://doi.org/10.1016/j.worlddev.2006.05.014
 KW  - education-cities-knowledge-parks
 KW  - international-branch-campuses
 KW  - seed-list
-N1  - Citation key: olds2007global. Checked against OpenAlex.
+N1  - Citation key: olds2007global. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
-AU  - Sidhu, Ravinder Kaur
+AU  - Sidhu, Ravinder
 AU  - Ho, K.-C.
-AU  - Yeoh, Brenda S. A.
+AU  - Yeoh, Brenda
 TI  - Emerging education hubs: the case of Singapore
-PY  - 2010
+PY  - 2011
 JO  - Higher Education
 VL  - 61
 IS  - 1
 SP  - 23
 EP  - 40
-PB  - Springer Science+Business Media
+PB  - Springer Science and Business Media LLC
 DO  - 10.1007/s10734-010-9323-9
 UR  - https://doi.org/10.1007/s10734-010-9323-9
 KW  - education-cities-knowledge-parks
 KW  - seed-list
-N1  - Citation key: sidhu2011emerging. Checked against OpenAlex.
+N1  - Citation key: sidhu2011emerging. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
-AU  - Kleibert, Jana Maria
+AU  - Kleibert, Jana M
 AU  - Bobée, Alice
 AU  - Rottleb, Tim
-AU  - Schulze, Marc Philipp
+AU  - Schulze, Marc
 TI  - Transnational education zones: Towards an urban political economy of ‘education cities’
-PY  - 2020
+PY  - 2021
 JO  - Urban Studies
 VL  - 58
 IS  - 14
 SP  - 2845
 EP  - 2862
-PB  - SAGE Publishing
+PB  - SAGE Publications
 DO  - 10.1177/0042098020962418
 UR  - https://doi.org/10.1177/0042098020962418
 KW  - education-cities-knowledge-parks
 KW  - international-branch-campuses
 KW  - seed-list
-N1  - Citation key: kleibert2021transnational. Checked against OpenAlex.
+N1  - Citation key: kleibert2021transnational. Checked against Crossref.
 ER  - 
 
 TY  - BOOK
@@ -1073,7 +1076,7 @@ N1  - Citation key: vora2018teach. Checked against OpenAlex.
 ER  - 
 
 TY  - JOUR
-AU  - Ewers, Michael
+AU  - Ewers, Michael C.
 TI  - From knowledge transfer to learning: The acquisition and assimilation of human capital in the United Arab Emirates and the other Gulf States
 PY  - 2013
 JO  - Geoforum
@@ -1085,7 +1088,7 @@ DO  - 10.1016/j.geoforum.2012.12.019
 UR  - https://doi.org/10.1016/j.geoforum.2012.12.019
 KW  - education-cities-knowledge-parks
 KW  - seed-list
-N1  - Citation key: ewers2013knowledge. Checked against OpenAlex.
+N1  - Citation key: ewers2013knowledge. Checked against Crossref.
 ER  - 
 
 TY  - BOOK
@@ -1142,7 +1145,7 @@ DO  - 10.1086/692709
 UR  - https://doi.org/10.1086/692709
 KW  - coaching-economy
 KW  - seed-list
-N1  - Citation key: bray2017schooling. Checked against OpenAlex.
+N1  - Citation key: bray2017schooling. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -1160,7 +1163,7 @@ UR  - https://doi.org/10.1016/j.ijedudev.2018.03.003
 KW  - coaching-economy
 KW  - India
 KW  - seed-list
-N1  - Citation key: bhorkar2018expansion. Checked against OpenAlex.
+N1  - Citation key: bhorkar2018expansion. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -1178,7 +1181,7 @@ DO  - 10.1111/ejed.12412
 UR  - https://doi.org/10.1111/ejed.12412
 KW  - coaching-economy
 KW  - seed-list
-N1  - Citation key: ghosh2018school. Checked against OpenAlex.
+N1  - Citation key: ghosh2018school. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -1197,9 +1200,9 @@ ER  -
 
 TY  - JOUR
 AU  - Kim, Sunwoong
-AU  - Lee, Ju-Ho
+AU  - Lee, Ju‐Ho
 TI  - Private Tutoring and Demand for Education in South Korea
-PY  - 2009
+PY  - 2010
 JO  - Economic Development and Cultural Change
 VL  - 58
 IS  - 2
@@ -1210,11 +1213,11 @@ DO  - 10.1086/648186
 UR  - https://doi.org/10.1086/648186
 KW  - coaching-economy
 KW  - seed-list
-N1  - Citation key: kim2010private. Checked against OpenAlex.
+N1  - Citation key: kim2010private. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
-AU  - Dawson, Walter P.
+AU  - Dawson, Walter
 TI  - Private tutoring and mass schooling in East Asia: reflections of inequality in Japan, South Korea, and Cambodia
 PY  - 2010
 JO  - Asia Pacific Education Review
@@ -1222,16 +1225,16 @@ VL  - 11
 IS  - 1
 SP  - 14
 EP  - 24
-PB  - Springer Science+Business Media
+PB  - Springer Science and Business Media LLC
 DO  - 10.1007/s12564-009-9058-4
 UR  - https://doi.org/10.1007/s12564-009-9058-4
 KW  - coaching-economy
 KW  - seed-list
-N1  - Citation key: dawson2010private. Checked against OpenAlex.
+N1  - Citation key: dawson2010private. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
-AU  - Wei, Zhang
+AU  - Zhang, Wei
 AU  - Bray, Mark
 TI  - Comparative research on shadow education: Achievements, challenges, and the agenda ahead
 PY  - 2020
@@ -1245,20 +1248,25 @@ DO  - 10.1111/ejed.12413
 UR  - https://doi.org/10.1111/ejed.12413
 KW  - coaching-economy
 KW  - seed-list
-N1  - Citation key: zhang2020comparative. Checked against OpenAlex.
+N1  - Citation key: zhang2020comparative. Checked against Crossref.
 ER  - 
 
-TY  - BOOK
+TY  - JOUR
+AU  - Bjork, Christopher
 AU  - Entrich, Steve R.
-TI  - Shadow Education and Social Inequalities in Japan: Evolving Patterns and Conceptual Implications
-PY  - 2017
-JO  - Springer eBooks
-PB  - Springer Nature
-DO  - 10.1007/978-3-319-69119-0
-UR  - https://doi.org/10.1007/978-3-319-69119-0
+TI  - Shadow Education and Social Inequalities in Japan: Evolving Patterns and Conceptual Implications.
+PY  - 2019
+JO  - Pacific Affairs
+VL  - 92
+IS  - 1
+SP  - 134
+EP  - 136
+PB  - Informa UK Limited
+DO  - 10.1080/17153379.2019.12559345
+UR  - https://doi.org/10.1080/17153379.2019.12559345
 KW  - coaching-economy
 KW  - seed-list
-N1  - Citation key: entrich2018shadow. Checked against OpenAlex.
+N1  - Citation key: entrich2018shadow. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -1273,12 +1281,12 @@ VL  - 23
 IS  - 1
 SP  - 1
 EP  - 17
-PB  - SAGE Publishing
+PB  - American Educational Research Association (AERA)
 DO  - 10.3102/01623737023001001
 UR  - https://doi.org/10.3102/01623737023001001
 KW  - coaching-economy
 KW  - seed-list
-N1  - Citation key: baker2001worldwide. Checked against OpenAlex.
+N1  - Citation key: baker2001worldwide. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -1296,26 +1304,24 @@ DO  - 10.1086/229942
 UR  - https://doi.org/10.1086/229942
 KW  - coaching-economy
 KW  - seed-list
-N1  - Citation key: stevenson1992shadow. Checked against OpenAlex.
+N1  - Citation key: stevenson1992shadow. Checked against Crossref.
 ER  - 
 
-TY  - BOOK
-AU  - Aurini, Janice
-AU  - Davies, Scott
-AU  - Dierkes, Julian
-TI  - Out of the Shadows: The Global Intensification of Supplementary Education
+TY  - CHAP
+TI  - Out of the shadows: The global intensification of supplementary education
 PY  - 2013
-JO  - Emerald Group Publishing Limited eBooks
-PB  - Emerald Publishing Limited
-DO  - 10.1108/s1479-3679(2013)22
-UR  - https://doi.org/10.1108/s1479-3679(2013)22
+T2  - International Perspectives on Education and Society
+SP  - iii
+PB  - Emerald Group Publishing Limited
+DO  - 10.1108/s1479-3679(2013)0000022018
+UR  - https://doi.org/10.1108/s1479-3679(2013)0000022018
 KW  - coaching-economy
 KW  - seed-list
-N1  - Citation key: aurini2013out. Checked against OpenAlex.
+N1  - Citation key: aurini2013out. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
-AU  - Jeffrey, Craig
+AU  - JEFFREY, CRAIG
 TI  - Timepass: Youth, class, and time among unemployed young men in India
 PY  - 2010
 JO  - American Ethnologist
@@ -1329,7 +1335,7 @@ UR  - https://doi.org/10.1111/j.1548-1425.2010.01266.x
 KW  - coaching-economy
 KW  - India
 KW  - seed-list
-N1  - Citation key: jeffrey2010timepass. Checked against OpenAlex.
+N1  - Citation key: jeffrey2010timepass. Checked against Crossref.
 ER  - 
 
 TY  - BOOK
@@ -1362,13 +1368,12 @@ TY  - BOOK
 AU  - Agarwal, Pawan
 TI  - Indian Higher Education: Envisioning the Future
 PY  - 2009
-JO  - SAGE Publications India Pvt Ltd eBooks
-PB  - SAGE Publishing
+PB  - SAGE Publications India Pvt Ltd
 DO  - 10.4135/9788132104094
 UR  - https://doi.org/10.4135/9788132104094
 KW  - higher-education-policy
 KW  - seed-list
-N1  - Citation key: agarwal2009indian. Checked against OpenAlex.
+N1  - Citation key: agarwal2009indian. Checked against Crossref.
 ER  - 
 
 TY  - RPRT
@@ -1384,21 +1389,19 @@ KW  - seed-list
 N1  - Citation key: kapur2004indian. Checked against OpenAlex.
 ER  - 
 
-TY  - JOUR
+TY  - CHAP
 AU  - Marginson, Simon
 TI  - High Participation Systems of Higher Education
-PY  - 2016
-JO  - The Journal of Higher Education
-VL  - 87
-IS  - 2
-SP  - 243
-EP  - 271
-PB  - Taylor & Francis
-DO  - 10.1080/00221546.2016.11777401
-UR  - https://doi.org/10.1080/00221546.2016.11777401
+PY  - 2018
+T2  - High Participation Systems of Higher Education
+SP  - 3
+EP  - 38
+PB  - Oxford University Press
+DO  - 10.1093/oso/9780198828877.003.0001
+UR  - https://doi.org/10.1093/oso/9780198828877.003.0001
 KW  - higher-education-policy
 KW  - seed-list
-N1  - Citation key: marginson2016high. Checked against OpenAlex.
+N1  - Citation key: marginson2016high. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -1410,13 +1413,13 @@ VL  - 45
 IS  - 4
 SP  - 538
 EP  - 548
-PB  - Taylor & Francis
+PB  - Informa UK Limited
 DO  - 10.1080/01944367908977002
 UR  - https://doi.org/10.1080/01944367908977002
 KW  - education-gentrification
 KW  - urban-theory
 KW  - seed-list
-N1  - Citation key: smith1979toward. Checked against OpenAlex.
+N1  - Citation key: smith1979toward. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -1428,12 +1431,12 @@ VL  - 76
 IS  - 4
 SP  - 521
 EP  - 535
-PB  - American Association of Geographers
+PB  - Informa UK Limited
 DO  - 10.1111/j.1467-8306.1986.tb00134.x
 UR  - https://doi.org/10.1111/j.1467-8306.1986.tb00134.x
 KW  - urban-theory
 KW  - seed-list
-N1  - Citation key: ley1986alternative. Checked against OpenAlex.
+N1  - Citation key: ley1986alternative. Checked against Crossref.
 ER  - 
 
 TY  - JOUR
@@ -1452,5 +1455,515 @@ UR  - https://doi.org/10.1068/a3739
 KW  - urban-theory
 KW  - seed-list
 N1  - Citation key: davidson2005newbuild. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - SLATER, TOM
+TI  - The Eviction of Critical Perspectives from Gentrification Research
+PY  - 2006
+JO  - International Journal of Urban and Regional Research
+VL  - 30
+IS  - 4
+SP  - 737
+EP  - 757
+PB  - Wiley
+DO  - 10.1111/j.1468-2427.2006.00689.x
+UR  - https://doi.org/10.1111/j.1468-2427.2006.00689.x
+KW  - urban-theory
+KW  - seed-list
+N1  - Citation key: slater2006eviction. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - Ghertner, D. Asher
+TI  - Why gentrification theory fails in ‘much of the world’
+PY  - 2015
+JO  - City
+VL  - 19
+IS  - 4
+SP  - 552
+EP  - 563
+PB  - Informa UK Limited
+DO  - 10.1080/13604813.2015.1051745
+UR  - https://doi.org/10.1080/13604813.2015.1051745
+KW  - urban-theory
+KW  - India
+KW  - seed-list
+N1  - Citation key: ghertner2015why. Checked against Crossref.
+ER  - 
+
+TY  - BOOK
+AU  - Ghertner, D. Asher
+TI  - Rule By Aesthetics: World-Class City Making in Delhi
+PY  - 2015
+JO  - Oxford University Press eBooks
+PB  - Oxford University Press
+DO  - 10.1093/acprof:oso/9780199385560.001.0001
+UR  - https://doi.org/10.1093/acprof:oso/9780199385560.001.0001
+KW  - urban-theory
+KW  - Delhi
+KW  - seed-list
+N1  - Citation key: ghertner2015rule. Checked against OpenAlex.
+ER  - 
+
+TY  - JOUR
+AU  - Doshi, Sapana
+TI  - The Politics of the Evicted: Redevelopment, Subjectivity, and Difference in Mumbai's Slum Frontier
+PY  - 2013
+JO  - Antipode
+VL  - 45
+IS  - 4
+SP  - 844
+EP  - 865
+PB  - Wiley
+DO  - 10.1111/j.1467-8330.2012.01023.x
+UR  - https://doi.org/10.1111/j.1467-8330.2012.01023.x
+KW  - urban-theory
+KW  - seed-list
+N1  - Citation key: doshi2013politics. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - Shin, Hyun Bang
+TI  - Economic transition and speculative urbanisation in China: Gentrification versus dispossession
+PY  - 2016
+JO  - Urban Studies
+VL  - 53
+IS  - 3
+SP  - 471
+EP  - 489
+PB  - SAGE Publications
+DO  - 10.1177/0042098015597111
+UR  - https://doi.org/10.1177/0042098015597111
+KW  - urban-theory
+KW  - seed-list
+N1  - Citation key: shin2016economic. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - Wu, Fulong
+TI  - State Dominance in Urban Redevelopment
+PY  - 2016
+JO  - Urban Affairs Review
+VL  - 52
+IS  - 5
+SP  - 631
+EP  - 658
+PB  - SAGE Publications
+DO  - 10.1177/1078087415612930
+UR  - https://doi.org/10.1177/1078087415612930
+KW  - urban-theory
+KW  - seed-list
+N1  - Citation key: wu2016state. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - Roy, Ananya
+TI  - Urban Informality: Toward an Epistemology of Planning
+PY  - 2005
+JO  - Journal of the American Planning Association
+VL  - 71
+IS  - 2
+SP  - 147
+EP  - 158
+PB  - Informa UK Limited
+DO  - 10.1080/01944360508976689
+UR  - https://doi.org/10.1080/01944360508976689
+KW  - urban-theory
+KW  - seed-list
+N1  - Citation key: roy2005urban. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - Roy, Ananya
+TI  - Why India Cannot Plan Its Cities: Informality, Insurgence and the Idiom of Urbanization
+PY  - 2009
+JO  - Planning Theory
+VL  - 8
+IS  - 1
+SP  - 76
+EP  - 87
+PB  - SAGE Publications
+DO  - 10.1177/1473095208099299
+UR  - https://doi.org/10.1177/1473095208099299
+KW  - urban-theory
+KW  - India
+KW  - seed-list
+N1  - Citation key: roy2009why. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - Bhan, Gautam
+TI  - “This is no longer the city I once knew”. Evictions, the urban poor and the right to the city in millennial Delhi
+PY  - 2009
+JO  - Environment and Urbanization
+VL  - 21
+IS  - 1
+SP  - 127
+EP  - 142
+PB  - SAGE Publications
+DO  - 10.1177/0956247809103009
+UR  - https://doi.org/10.1177/0956247809103009
+KW  - urban-theory
+KW  - Delhi
+KW  - seed-list
+N1  - Citation key: bhan2009this. Checked against Crossref.
+ER  - 
+
+TY  - BOOK
+AU  - Bhan, Gautam
+TI  - In the Public's Interest: Evictions, Citizenship, and Inequality in Contemporary Delhi
+PY  - 2016
+PB  - University of Georgia Press
+DO  - 10.1353/book49012
+UR  - https://doi.org/10.1353/book49012
+KW  - urban-theory
+KW  - Delhi
+KW  - seed-list
+N1  - Citation key: bhan2016public. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - DUPONT, VÉRONIQUE D.N.
+TI  - The Dream of Delhi as a Global City
+PY  - 2011
+JO  - International Journal of Urban and Regional Research
+VL  - 35
+IS  - 3
+SP  - 533
+EP  - 554
+PB  - Wiley
+DO  - 10.1111/j.1468-2427.2010.01027.x
+UR  - https://doi.org/10.1111/j.1468-2427.2010.01027.x
+KW  - urban-theory
+KW  - Delhi
+KW  - seed-list
+N1  - Citation key: dupont2011dream. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - GOLDMAN, MICHAEL
+TI  - Speculative Urbanism and the Making of the Next World City
+PY  - 2011
+JO  - International Journal of Urban and Regional Research
+VL  - 35
+IS  - 3
+SP  - 555
+EP  - 581
+PB  - Wiley
+DO  - 10.1111/j.1468-2427.2010.01001.x
+UR  - https://doi.org/10.1111/j.1468-2427.2010.01001.x
+KW  - urban-theory
+KW  - land-use-change
+KW  - India
+KW  - seed-list
+N1  - Citation key: goldman2011speculative. Checked against Crossref.
+ER  - 
+
+TY  - BOOK
+AU  - Searle, Llerena Guiu
+TI  - Landscapes of Accumulation
+PY  - 2016
+PB  - University of Chicago Press
+DO  - 10.7208/chicago/9780226385235.001.0001
+UR  - https://doi.org/10.7208/chicago/9780226385235.001.0001
+KW  - urban-theory
+KW  - land-use-change
+KW  - seed-list
+N1  - Citation key: searle2016landscapes. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - Harvey, David
+TI  - The Right to the City
+PY  - 2008
+JO  - New Left Review
+VL  - 2
+IS  - 53
+SP  - 23
+EP  - 40
+PB  - New Left Review
+DO  - 10.64590/fmh
+UR  - https://doi.org/10.64590/fmh
+KW  - urban-theory
+KW  - seed-list
+N1  - Citation key: harvey2008right. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - Harvey, David
+TI  - The right to the city
+PY  - 2003
+JO  - International Journal of Urban and Regional Research
+VL  - 27
+IS  - 4
+SP  - 939
+EP  - 941
+PB  - Wiley
+DO  - 10.1111/j.0309-1317.2003.00492.x
+UR  - https://doi.org/10.1111/j.0309-1317.2003.00492.x
+KW  - urban-theory
+KW  - seed-list
+N1  - Citation key: harvey2003right. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - Purcell, Mark
+TI  - Excavating Lefebvre: The right to the city and its urban politics of the inhabitant
+PY  - 2002
+JO  - GeoJournal
+VL  - 58
+IS  - 2-3
+SP  - 99
+EP  - 108
+PB  - Springer Science and Business Media LLC
+DO  - 10.1023/b:gejo.0000010829.62237.8f
+UR  - https://doi.org/10.1023/b:gejo.0000010829.62237.8f
+KW  - urban-theory
+KW  - seed-list
+N1  - Citation key: purcell2002excavating. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - Marcuse, Peter
+TI  - From critical urban theory to the right to the city
+PY  - 2009
+JO  - City
+VL  - 13
+IS  - 2-3
+SP  - 185
+EP  - 197
+PB  - Informa UK Limited
+DO  - 10.1080/13604810902982177
+UR  - https://doi.org/10.1080/13604810902982177
+KW  - urban-theory
+KW  - seed-list
+N1  - Citation key: marcuse2009critical. Checked against Crossref.
+ER  - 
+
+TY  - BOOK
+AU  - Lefebvre, Henri
+AU  - Lebas, Elizabeth
+TI  - Writings on cities
+PY  - 1996
+UR  - https://openalex.org/W1516080007
+KW  - urban-theory
+KW  - seed-list
+N1  - Citation key: lefebvre1996writings. Checked against OpenAlex.
+ER  - 
+
+TY  - JOUR
+TI  - The right to the city: social justice and the fight for public space
+PY  - 2003
+JO  - Choice Reviews Online
+VL  - 41
+IS  - 04
+SP  - 41
+EP  - 2502
+PB  - American Library Association
+DO  - 10.5860/choice.41-2502
+UR  - https://doi.org/10.5860/choice.41-2502
+KW  - urban-theory
+KW  - seed-list
+N1  - Citation key: mitchell2003right. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - Waters, Johanna L
+TI  - Geographies of cultural capital: education, international migration and family strategies between Hong Kong and Canada
+PY  - 2006
+JO  - Transactions of the Institute of British Geographers
+VL  - 31
+IS  - 2
+SP  - 179
+EP  - 192
+PB  - Wiley
+DO  - 10.1111/j.1475-5661.2006.00202.x
+UR  - https://doi.org/10.1111/j.1475-5661.2006.00202.x
+KW  - studentification
+KW  - seed-list
+N1  - Citation key: waters2006geographies. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - Holloway, Sarah L.
+AU  - Hubbard, Phil
+AU  - Jöns, Heike
+AU  - Pimlott-Wilson, Helena
+TI  - Geographies of education and the significance of children, youth and families
+PY  - 2010
+JO  - Progress in Human Geography
+VL  - 34
+IS  - 5
+SP  - 583
+EP  - 600
+PB  - SAGE Publications
+DO  - 10.1177/0309132510362601
+UR  - https://doi.org/10.1177/0309132510362601
+KW  - methods
+KW  - seed-list
+N1  - Citation key: holloway2010geographies. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - Raghuram, Parvati
+TI  - Theorising the Spaces of Student Migration
+PY  - 2013
+JO  - Population, Space and Place
+VL  - 19
+IS  - 2
+SP  - 138
+EP  - 154
+PB  - Wiley
+DO  - 10.1002/psp.1747
+UR  - https://doi.org/10.1002/psp.1747
+KW  - studentification
+KW  - seed-list
+N1  - Citation key: raghuram2013theorising. Checked against Crossref.
+ER  - 
+
+TY  - BOOK
+AU  - Brooks, Rachel
+AU  - Waters, Johanna
+TI  - Student Mobilities, Migration and the Internationalization of Higher Education
+PY  - 2011
+PB  - Palgrave Macmillan UK
+DO  - 10.1057/9780230305588
+UR  - https://doi.org/10.1057/9780230305588
+KW  - international-branch-campuses
+KW  - seed-list
+N1  - Citation key: brooks2011student. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - Findlay, Allan M
+TI  - An Assessment of Supply and Demand-side Theorizations of International Student Mobility
+PY  - 2011
+JO  - International Migration
+VL  - 49
+IS  - 2
+SP  - 162
+EP  - 190
+PB  - Wiley
+DO  - 10.1111/j.1468-2435.2010.00643.x
+UR  - https://doi.org/10.1111/j.1468-2435.2010.00643.x
+KW  - international-branch-campuses
+KW  - seed-list
+N1  - Citation key: findlay2011world. Checked against Crossref.
+ER  - 
+
+TY  - BOOK
+AU  - Khan, Sameera
+AU  - Phadke, Shilpa
+TI  - Why Loiter?: Women and Risk on Mumbai Streets
+PY  - 2011
+UR  - https://openalex.org/W2889116346
+KW  - mobility-safety-gender
+KW  - seed-list
+N1  - Citation key: phadke2011why. Checked against OpenAlex.
+ER  - 
+
+TY  - BOOK
+AU  - Tonkiss, Fran
+TI  - Space, the City and Social Theory: Social Relations and Urban Forms
+PY  - 2005
+UR  - https://openalex.org/W1529617580
+KW  - urban-theory
+KW  - seed-list
+N1  - Citation key: tonkiss2005space. Checked against OpenAlex.
+ER  - 
+
+TY  - RPRT
+AU  - Martino, Pesaresi
+AU  - Ehrlich, Daniele
+AU  - Stefano, Ferri
+AU  - Aneta, Florczyk
+AU  - Freire, Sérgio
+AU  - Stamatia, Halkia
+AU  - Maria, Julea Andreea
+AU  - Thomas, Kemper
+AU  - Soille, Pierre
+AU  - Syrris, Vasileios
+TI  - Operating procedure for the production of the Global Human Settlement Layer from Landsat data of the epochs 1975, 1990, 2000, and 2014
+PY  - 2016
+JO  - Joint Research Centre (European Commission)
+PB  - European Commission
+UR  - https://openalex.org/W2418543604
+KW  - methods
+KW  - land-use-change
+KW  - seed-list
+N1  - Citation key: pesaresi2016operating. Checked against OpenAlex.
+ER  - 
+
+TY  - JOUR
+AU  - Elvidge, Christopher D
+AU  - Baugh, Kimberly
+AU  - Zhizhin, Mikhail
+AU  - Hsu, Feng Chi
+AU  - Ghosh, Tilottama
+TI  - VIIRS night-time lights
+PY  - 2017
+JO  - International Journal of Remote Sensing
+VL  - 38
+IS  - 21
+SP  - 5860
+EP  - 5879
+PB  - Informa UK Limited
+DO  - 10.1080/01431161.2017.1342050
+UR  - https://doi.org/10.1080/01431161.2017.1342050
+KW  - methods
+KW  - land-use-change
+KW  - seed-list
+N1  - Citation key: elvidge2017viirs. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - Haklay, Mordechai
+TI  - How Good is Volunteered Geographical Information? A Comparative Study of OpenStreetMap and Ordnance Survey Datasets
+PY  - 2010
+JO  - Environment and Planning B: Planning and Design
+VL  - 37
+IS  - 4
+SP  - 682
+EP  - 703
+PB  - SAGE Publications
+DO  - 10.1068/b35097
+UR  - https://doi.org/10.1068/b35097
+KW  - methods
+KW  - seed-list
+N1  - Citation key: haklay2010good. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - Barrington-Leigh, Christopher
+AU  - Millard-Ball, Adam
+TI  - The world’s user-generated road map is more than 80% complete
+PY  - 2017
+JO  - PLOS ONE
+VL  - 12
+IS  - 8
+SP  - e0180698
+PB  - Public Library of Science (PLoS)
+DO  - 10.1371/journal.pone.0180698
+UR  - https://doi.org/10.1371/journal.pone.0180698
+KW  - methods
+KW  - seed-list
+N1  - Citation key: barrington2017world. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
+AU  - Boeing, Geoff
+TI  - OSMnx: New methods for acquiring, constructing, analyzing, and visualizing complex street networks
+PY  - 2017
+JO  - Computers, Environment and Urban Systems
+VL  - 65
+SP  - 126
+EP  - 139
+PB  - Elsevier BV
+DO  - 10.1016/j.compenvurbsys.2017.05.004
+UR  - https://doi.org/10.1016/j.compenvurbsys.2017.05.004
+KW  - methods
+KW  - seed-list
+N1  - Citation key: boeing2017osmnx. Checked against Crossref.
 ER  - 
 
