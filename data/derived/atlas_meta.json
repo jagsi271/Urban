@@ -152,7 +152,7 @@
   "AE": {
    "source": "OpenStreetMap extract from Geofabrik (https://download.geofabrik.de/asia/gcc-states-latest.osm.pbf)",
    "osm_snapshot": "2026-12-13T21:20:59Z",
-   "processed_at": "2026-12-14 20:19 UTC",
+   "processed_at": "2026-12-14 21:36 UTC",
    "features_read": 446846,
    "features_by_group": {
     "student_housing": 717,
@@ -164,7 +164,7 @@
    },
    "points": {
     "anchors": 2,
-    "tier2": 0
+    "tier2": 18
    },
    "buffers_m": [
     500,
@@ -198,7 +198,7 @@
   "GB": {
    "source": "OpenStreetMap extract from Geofabrik (https://download.geofabrik.de/europe/united-kingdom/england/west-yorkshire-latest.osm.pbf, https://download.geofabrik.de/europe/united-kingdom/england/oxfordshire-latest.osm.pbf, https://download.geofabrik.de/europe/united-kingdom/england/cambridgeshire-latest.osm.pbf)",
    "osm_snapshot": "2026-12-13T21:20:59Z",
-   "processed_at": "2026-12-14 19:58 UTC",
+   "processed_at": "2026-12-14 21:32 UTC",
    "features_read": 361725,
    "features_by_group": {
     "student_housing": 594,
@@ -210,7 +210,7 @@
    },
    "points": {
     "anchors": 3,
-    "tier2": 0
+    "tier2": 164
    },
    "buffers_m": [
     500,
@@ -313,7 +313,7 @@
   "US": {
    "source": "OpenStreetMap extract from Geofabrik (https://download.geofabrik.de/north-america/us/pennsylvania-latest.osm.pbf, https://download.geofabrik.de/north-america/us/california/norcal-latest.osm.pbf, https://download.geofabrik.de/north-america/us/michigan-latest.osm.pbf)",
    "osm_snapshot": "2026-12-13T21:20:59Z",
-   "processed_at": "2026-12-14 20:46 UTC",
+   "processed_at": "2026-12-14 22:36 UTC",
    "features_read": 2454927,
    "features_by_group": {
     "student_housing": 3523,
@@ -325,7 +325,7 @@
    },
    "points": {
     "anchors": 3,
-    "tier2": 0
+    "tier2": 98
    },
    "buffers_m": [
     500,

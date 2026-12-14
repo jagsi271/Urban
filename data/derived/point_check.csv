@@ -75,23 +75,6 @@ kharagpur/iit-kgp,IIT Kharagpur,IIT Kharagpur,1,Old Building IIT Kharagpur,way/1
 kharagpur/iit-kgp,IIT Kharagpur,IIT Kharagpur,2,Old Building IIT Kharagpur,way/1481028088,tourism=museum,22.319592,87.315452,1,True
 kharagpur/iit-kgp,IIT Kharagpur,IIT Kharagpur,3,Puri Gate Entry IIT Kharagpur,way/1481028059,tourism=information,22.322307,87.310039,634,True
 pilani/bits,BITS Pilani,BITS Pilani,,,,,,,,True
-dubai-knowledge-park/knowledge-park,Dubai Knowledge Park,Dubai Knowledge Park,1,COTTI COFFEE -Dubai Knowledge Park,node/13119210230,amenity=cafe,25.103061,55.163064,340,False
-dubai-knowledge-park/knowledge-park,Dubai Knowledge Park,Dubai Knowledge Park,2,قرية المعرفة / Dubai Knowledge Park,node/13264966064,place=neighbourhood,25.103133,55.163622,354,False
-dubai-knowledge-park/academic-city,Dubai International Academic City,Dubai International Academic City,,,,,,,,False
-melbourne-pbsa/carlton-cbd-north,Carlton – CBD north,Carlton – CBD north,,,,,,,,False
-sydney-pbsa/camperdown,Camperdown – Redfern,Camperdown – Redfern,,,,,,,,False
-sydney-pbsa/kensington,Kensington,Kensington,1,Kensington Physiotherapy,node/9903749243,,-33.915811,151.228102,298,False
-sydney-pbsa/kensington,Kensington,Kensington,2,"Kensington, Day Avenue nr Anzac Parade",node/1958239590,,-33.917809,151.225941,475,False
-sydney-pbsa/kensington,Kensington,Kensington,3,Kensington,relation/3704494,place=suburb,-33.915697,151.225339,542,False
-leeds-headingley/headingley,Headingley,Headingley,1,Headingley Lane Bainbrigge Road,node/496716230,,53.819615,-1.576257,65,False
-leeds-headingley/headingley,Headingley,Headingley,2,Headingley Parish Hall,way/177826752,amenity=community_centre,53.819059,-1.577262,106,False
-leeds-headingley/headingley,Headingley,Headingley,3,Headingley Parish Hall,way/177826752,amenity=community_centre,53.819052,-1.577252,107,False
-oxford-cambridge/oxford,Oxford city centre,Oxford city centre,1,Oxford City Centre,way/1523461851,,51.759904,-1.252562,561,False
-oxford-cambridge/oxford,Oxford city centre,Oxford city centre,2,Oxford City Centre,way/1523461853,,51.756272,-1.245792,616,False
-oxford-cambridge/oxford,Oxford city centre,Oxford city centre,3,Oxford City Centre,way/1523461855,,51.75908,-1.247058,684,False
-oxford-cambridge/cambridge,Cambridge city centre,Cambridge city centre,1,Premier Inn - Cambridge City Centre,node/12542727631,tourism=hotel,52.204806,0.119982,139,False
-oxford-cambridge/cambridge,Cambridge city centre,Cambridge city centre,2,Hilton Cambridge City Centre,way/40939407,tourism=hotel,52.203472,0.121623,272,False
-oxford-cambridge/cambridge,Cambridge city centre,Cambridge city centre,3,Hilton Cambridge City Centre,way/40939407,tourism=hotel,52.203472,0.121623,272,False
 nairobi-university-area/uon-main,"University of Nairobi, main campus",University of Nairobi,1,University of Nairobi - Main Campus,way/1009835733,amenity=university,-1.279581,36.815839,74,False
 nairobi-university-area/uon-main,"University of Nairobi, main campus",University of Nairobi,2,University of Nairobi - Main Campus,way/1009835733,amenity=university,-1.279581,36.815839,74,False
 nairobi-university-area/uon-main,"University of Nairobi, main campus",University of Nairobi,3,University of Nairobi- Department of Architecture Design & Development,relation/19046123,amenity=university,-1.281587,36.812548,497,False
@@ -110,13 +93,30 @@ lagos-university-area/unilag-akoka,"University of Lagos, Akoka",University of La
 doha-education-city/education-city,Education City,Education City,1,المركز الطلابي - المدينة التعليمية / Education City Student Center,relation/9494589,amenity=community_centre,25.314842,51.441699,172,False
 doha-education-city/education-city,Education City,Education City,2,Education City,node/1747528246,place=locality,25.317535,51.436233,472,False
 doha-education-city/education-city,Education City,Education City,3,Education City Mosque,node/6409038451,,25.315835,51.446454,655,False
-philadelphia-university-city/university-city,University City,University City,1,Sheraton Philadelphia University City Hotel,way/264353350,tourism=hotel,39.954855,-75.193979,275,False
-philadelphia-university-city/university-city,University City,University City,2,Sheraton Philadelphia University City Hotel,way/264353350,tourism=hotel,39.954853,-75.194014,276,False
-philadelphia-university-city/university-city,University City,University City,3,University City,node/158610931,place=neighbourhood,39.94928,-75.189624,459,False
-berkeley/uc-berkeley,UC Berkeley – Southside,UC Berkeley – Southside,,,,,,,,False
-ann-arbor/umich-central,"University of Michigan, Central Campus",University of Michigan,1,University of Michigan Student Legal Services,node/13812244101,office=lawyer,42.278841,-83.739977,188,False
-ann-arbor/umich-central,"University of Michigan, Central Campus",University of Michigan,2,University of Michigan,relation/3990210,amenity=university,42.27972,-83.735957,255,False
-ann-arbor/umich-central,"University of Michigan, Central Campus",University of Michigan,3,University of Michigan Museum of Art,way/154202613,tourism=museum,42.275509,-83.73974,312,False
 johannesburg-braamfontein/braamfontein,Braamfontein,Braamfontein,1,Braamfontein,node/262695470,place=suburb,-26.192301,28.036135,322,False
 johannesburg-braamfontein/braamfontein,Braamfontein,Braamfontein,2,Braamfontein Post Office,node/757451410,amenity=post_office,-26.193224,28.037235,423,False
 johannesburg-braamfontein/braamfontein,Braamfontein,Braamfontein,3,Braamfontein Meat,node/2407378269,shop=butcher,-26.195729,28.037534,545,False
+dubai-knowledge-park/knowledge-park,Dubai Knowledge Park,Dubai Knowledge Park,1,COTTI COFFEE -Dubai Knowledge Park,node/13119210230,amenity=cafe,25.103061,55.163064,340,True
+dubai-knowledge-park/knowledge-park,Dubai Knowledge Park,Dubai Knowledge Park,2,قرية المعرفة / Dubai Knowledge Park,node/13264966064,place=neighbourhood,25.103133,55.163622,354,True
+dubai-knowledge-park/academic-city,Dubai International Academic City,Academic City,1,المدينة الأكاديمية / Academic City,node/8143204834,place=suburb,25.132542,55.435467,1582,False
+melbourne-pbsa/carlton-cbd-north,Carlton – CBD north,Carlton – CBD north,,,,,,,,False
+sydney-pbsa/camperdown,Camperdown – Redfern,Camperdown – Redfern,,,,,,,,False
+sydney-pbsa/kensington,Kensington,Kensington,1,Kensington Physiotherapy,node/9903749243,,-33.915811,151.228102,298,False
+sydney-pbsa/kensington,Kensington,Kensington,2,"Kensington, Day Avenue nr Anzac Parade",node/1958239590,,-33.917809,151.225941,475,False
+sydney-pbsa/kensington,Kensington,Kensington,3,Kensington,relation/3704494,place=suburb,-33.915697,151.225339,542,False
+leeds-headingley/headingley,Headingley,Headingley,1,Headingley Lane Bainbrigge Road,node/496716230,,53.819615,-1.576257,65,True
+leeds-headingley/headingley,Headingley,Headingley,2,Headingley Parish Hall,way/177826752,amenity=community_centre,53.819059,-1.577262,106,True
+leeds-headingley/headingley,Headingley,Headingley,3,Headingley Parish Hall,way/177826752,amenity=community_centre,53.819052,-1.577252,107,True
+oxford-cambridge/oxford,Oxford city centre,Carfax|Oxford Town Hall,1,Carfax Tower,way/311139684,tourism=attraction,51.75197,-1.258133,420,False
+oxford-cambridge/oxford,Oxford city centre,Carfax|Oxford Town Hall,2,Carfax Tower,way/311139684,tourism=attraction,51.751972,-1.25814,420,False
+oxford-cambridge/oxford,Oxford city centre,Carfax|Oxford Town Hall,3,Oxford Town Hall,relation/12885061,amenity=townhall,51.75155,-1.25701,421,False
+oxford-cambridge/cambridge,Cambridge city centre,Market Hill|Guildhall,,,,,,,,False
+philadelphia-university-city/university-city,University City,University City,1,Sheraton Philadelphia University City Hotel,way/264353350,tourism=hotel,39.954855,-75.193979,275,True
+philadelphia-university-city/university-city,University City,University City,2,Sheraton Philadelphia University City Hotel,way/264353350,tourism=hotel,39.954853,-75.194014,276,True
+philadelphia-university-city/university-city,University City,University City,3,University City,node/158610931,place=neighbourhood,39.94928,-75.189624,459,True
+berkeley/uc-berkeley,UC Berkeley – Southside,"University of California, Berkeley|UC Berkeley|Southside",1,Southside,node/2192288084,place=neighbourhood,37.866954,-122.258415,233,False
+berkeley/uc-berkeley,UC Berkeley – Southside,"University of California, Berkeley|UC Berkeley|Southside",2,UC Berkeley Pollinator Garden,way/1330782293,,37.871042,-122.262314,369,False
+berkeley/uc-berkeley,UC Berkeley – Southside,"University of California, Berkeley|UC Berkeley|Southside",3,UC Berkeley Pollinator Garden,way/1330782293,,37.871042,-122.262314,369,False
+ann-arbor/umich-central,"University of Michigan, Central Campus",University of Michigan,1,University of Michigan Student Legal Services,node/13812244101,office=lawyer,42.278841,-83.739977,188,True
+ann-arbor/umich-central,"University of Michigan, Central Campus",University of Michigan,2,University of Michigan,relation/3990210,amenity=university,42.27972,-83.735957,255,True
+ann-arbor/umich-central,"University of Michigan, Central Campus",University of Michigan,3,University of Michigan Museum of Art,way/154202613,tourism=museum,42.275509,-83.73974,312,True
