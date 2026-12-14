@@ -101,7 +101,7 @@ or a name pattern (`name~"coaching|classes"`).
 From the tablet: **Actions** tab → **Change over time** → **Run workflow**. Leave "only"
 empty for both measures, or type `ghsl` or `lights` for one. It also runs by itself every
 15 February, after the new night-light year is usually out. It saves
-`data/derived/change_over_time.csv` and `change_meta.json` and rebuilds the site.
+`data/derived/change_over_time.csv` and `change_meta.json` and rebuilds the site. A full run takes about two and a half hours, nearly all of it downloading the GHSL tiles.
 
 On a computer:
 

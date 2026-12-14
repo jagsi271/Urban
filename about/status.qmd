@@ -13,7 +13,7 @@ of each phase.
 | 2 | Data catalogue and India atlas | Done |
 | 3 | Literature sync, weekly radar, theory map | Done (Zotero waits for your key) |
 | 4 | Tier 1 case studies and comparison page | Done (pages are skeletons for you to fill) |
-| 5 | International atlas and change-over-time layers | In progress (scripts running) |
+| 5 | International atlas and change-over-time layers | Done |
 | 6 | Glossary and methods kit | Done (glossary needs your review) |
 
 ## Approximated or not yet checked
@@ -24,7 +24,13 @@ of each phase.
   about 450 m, each with its source in the file). Seven stay marked approximate on the map
   because no clear match turned up: Delhi University Arts Faculty, Mukherjee Nagar,
   Knowledge Park II, the Gurugram placeholder, Landmark City (Kota), Ashok Rajpath (Patna)
-  and Manipal (MAHE). The 20 points outside India are checked in Phase 5.
+  and Manipal (MAHE). Phase 5 did the same for the 20 points outside India: 11 are confirmed
+  within about 460 m of a matching OpenStreetMap feature (none moved, so the satellite figures
+  stay valid). Seven stay approximate because the name search found nothing clear: Dubai
+  International Academic City, Carlton (Melbourne), Camperdown and Kensington (Sydney), Oxford and
+  Cambridge city centres, and UC Berkeley Southside; better name patterns are in `sites.yaml` for
+  the next atlas run. The two China points (Xiaoguwei island, Songjiang University Town) are still
+  approximate; the China count run is described under "Not working yet" if it did not land.
 - **Areas still to define:** the Gurugram education belt and the Bengaluru focus area have
   placeholder points only.
 - **Founding dates:** no year is checked yet. Case pages and the comparison table show the
@@ -60,9 +66,9 @@ of each phase.
 - **Built-up area:** GHSL 2025 is a JRC projection, shaded on the charts. Shares count 90 m cells
   whose centres fall inside the ring, so the 500 m ring is approximate. Change figures cover Tier 1
   points only.
-- **International atlas:** the US and UK use regional OpenStreetMap extracts around the sites
-  (Pennsylvania, northern California, Michigan; West Yorkshire, Oxfordshire, Cambridgeshire), not
-  whole countries. The Tier 2 layer outside India is Wikidata universities and colleges within
+- **International atlas:** the US, UK, China and Australia use regional OpenStreetMap extracts
+  around the sites (Pennsylvania, northern California, Michigan; West Yorkshire, Oxfordshire,
+  Cambridgeshire; Guangdong, Shanghai; Victoria, New South Wales), not whole countries. The Tier 2 layer outside India is Wikidata universities and colleges within
   15 km of a Tier 1 site, not a full national list. Mapping detail varies a lot between countries.
 - **Glossary:** 35 terms written from the checked seed list, all marked needs your review. Three
   are working terms with no checked reference that uses them as defined here: PG accommodation,
@@ -93,6 +99,11 @@ of each phase.
 
 ## Changed from the plan
 
+- **Night lights: harmonized series instead of 500 m VIIRS.** NASA's and EOG's VIIRS downloads need
+  a free account, so the charts use the open harmonized DMSP and VIIRS series (about 1 km). The
+  README ("Rerunning change over time") says what adding 500 m VIIRS would take (an account, a token secret and a small reader in the script).
+- **Each country counts on its own machine.** The atlas Action now runs countries in parallel, and
+  a country whose download fails keeps its previous numbers instead of stopping the whole run.
 - **Overpass replaced by Geofabrik.** The public Overpass server refuses queries from GitHub's
   runners, so the atlas downloads the whole India extract from Geofabrik and counts locally.
   Results are the same tags; the run just takes longer.
