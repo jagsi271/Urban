@@ -185,7 +185,7 @@ title names this place, they do not study it.
 
 ## References
 
-::: {#refs}
+::: {{#refs}}
 :::
 """
 

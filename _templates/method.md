@@ -3,7 +3,7 @@
 title: "Instrument or how-to"
 kind: survey                 # survey | interview-guide | consent-form | observation-checklist | howto
 audience: ""                 # students | landlords-pg-owners | shopkeepers | long-term-residents | coaching-staff
-language: en                 # en | hi
+form_language: en                 # en | hi
 draft: false
 ---
 

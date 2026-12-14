@@ -11,8 +11,9 @@ include-in-header:
 
 Tap a point to draw rings at 500 m, 1 km and 2 km and see what OpenStreetMap shows inside
 each ring. Blue points are the Tier 1 case-study sites from `config/sites.yaml`. Tier 2 is the
-green layer (switch it on at the top right): Indian institutions that have an AISHE code and a
-precise location on Wikidata. A site added to `config/sites.yaml` with `tier: 2` shows in grey.
+green layer (switch it on at the top right): in India, institutions that have an AISHE code and a
+precise location on Wikidata; in the other countries, universities and colleges on Wikidata within
+15 km of a Tier 1 site. Tier 1 popups also show how built-up area and night light changed. A site added to `config/sites.yaml` with `tier: 2` shows in grey.
 
 ::: {.callout-note appearance="simple"}
 **What the counts mean.** Each number is how many mapped features fall inside the ring. A
@@ -53,12 +54,14 @@ and is unchecked; for sites it fills in as founding dates are added with sources
 
 - **Site points:** `config/sites.yaml`, built into `data/derived/sites.geojson` on every
   deploy. Points marked "approximate" have not been checked against a map yet.
-- **Feature counts:** OpenStreetMap data for India from the Geofabrik extract, counted by
+- **Feature counts:** OpenStreetMap data from Geofabrik extracts (all of India; for the other
+  countries the whole country, or for the US and UK the regions around the sites), counted by
   `scripts/osm_atlas.py` in the *Atlas data* GitHub Action (monthly, or run it by hand).
   Results are in `data/derived/atlas_counts.csv`. The tags and name patterns for each group
   are in `config/atlas.yaml`.
-- **Institutions:** Wikidata items with an AISHE code (property P6392), pulled by
-  `scripts/tier2_wikidata.py` into `data/derived/tier2_IN.csv`. Only points precise to about
+- **Institutions:** in India, Wikidata items with an AISHE code (property P6392); elsewhere,
+  Wikidata universities and colleges within 15 km of a Tier 1 site. Pulled by
+  `scripts/tier2_wikidata.py` into `data/derived/tier2_<country>.csv`. Only points precise to about
   110 m, and not shared by three or more institutions, get counts. Many AISHE institutions
   have no Wikidata entry, so this layer is incomplete.
 
@@ -71,10 +74,15 @@ and is unchecked; for sites it fills in as founding dates are added with sources
 - Land use is only the share of the ring covered by areas tagged residential or
   commercial/retail. Large parts of many Indian towns have no land-use tag, so the two
   shares often add up to far less than 100%.
-- Counts are for one snapshot. Change over time comes in Phase 5 from GHSL and VIIRS.
+- Counts are for one snapshot. Change over time is measured separately from satellite data:
+  built-up share from JRC GHSL (1975 to 2025, 2025 projected) and night light from a harmonized
+  DMSP and VIIRS series (1992 to 2024, about 1 km cells). Only Tier 1 points have these. Full
+  charts are on each case page.
+- Outside India, Tier 2 only covers the areas near Tier 1 sites, not whole countries.
 
 **Credits and licences:** base map and counts © OpenStreetMap contributors, ODbL 1.0
 (the counts file is a derived database under the same licence); institution list from
-Wikidata, CC0; extracts by Geofabrik GmbH. See the [data catalogue](../data-catalogue/index.qmd).
+Wikidata, CC0; extracts by Geofabrik GmbH; built-up area © European Union, JRC GHSL
+(reuse with acknowledgement); night lights from Li et al. (2020), Scientific Data. See the [data catalogue](../data-catalogue/index.qmd).
 
 <script src="../assets/atlas.js?v=5"></script>

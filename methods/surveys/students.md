@@ -2,7 +2,7 @@
 title: "Survey: students"
 kind: survey
 audience: students
-language: en
+form_language: en
 review_status: needs my review
 draft: false
 ---

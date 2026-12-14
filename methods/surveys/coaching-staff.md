@@ -2,7 +2,7 @@
 title: "Survey: coaching centre staff"
 kind: survey
 audience: coaching-staff
-language: en
+form_language: en
 review_status: needs my review
 draft: false
 ---

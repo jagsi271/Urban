@@ -2,7 +2,7 @@
 title: "How-to: buffer (ring) analysis"
 kind: howto
 audience: researcher
-language: en
+form_language: en
 draft: false
 ---
 

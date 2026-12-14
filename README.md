@@ -58,8 +58,11 @@ Quarto: <https://quarto.org/docs/get-started/> (or `pip install quarto-cli`).
 ### Rerunning the atlas (OpenStreetMap counts and Wikidata institutions)
 
 The easy way, from the tablet: **Actions** tab → **Atlas data** → **Run workflow**. Leave
-"country" empty to redo every country in `config/atlas.yaml`, or type one code such as `IN`.
-It also runs by itself on the 1st of each month. The India run took about an hour on 14 Dec 2026. It saves
+"country" empty to redo every country in `config/atlas.yaml`, or type one code such as `IN`,
+or several separated by commas (`GB,US`). It also runs by itself on the 1st of each month.
+The India run took about an hour on 14 Dec 2026; all eleven countries together take several
+hours, and GitHub stops a run after six, so for a full refresh run India on its own and the
+rest together. It saves
 the new numbers to `data/derived/` and rebuilds the site.
 
 On a computer (Linux or macOS):
@@ -68,7 +71,7 @@ On a computer (Linux or macOS):
 sudo apt install osmium-tool          # macOS: brew install osmium-tool
 pip install -r requirements.txt -r requirements-atlas.txt
 python scripts/build_sites.py         # refresh the site points
-python scripts/tier2_wikidata.py      # Indian institutions with an AISHE code, from Wikidata
+python scripts/tier2_wikidata.py      # institutions from Wikidata (India: AISHE list; elsewhere: near the Tier 1 sites)
 python scripts/osm_atlas.py --country IN   # downloads the India extract (about 1.5 GB) into data/raw/osm/
 python scripts/osm_atlas.py --country IN --no-download   # recount with the extract you already have
 ```
@@ -76,8 +79,8 @@ python scripts/osm_atlas.py --country IN --no-download   # recount with the extr
 Outputs:
 
 - `data/derived/atlas_counts.csv`: one row per point and ring, one column per feature group.
-- `data/derived/tier2_IN.csv`: the institution list, with a `usable` column and a note on
-  why a point was left out of the counts.
+- `data/derived/tier2_<CC>.csv`: one institution list per country, with a `usable` column and
+  a note on why a point was left out of the counts.
 - `data/derived/point_check.csv`: for each site anchor, the nearest OpenStreetMap features
   whose name matches it, with distances. Use it to correct points in `config/sites.yaml`.
 - `data/derived/atlas_meta.json`: pull dates and totals, shown on the atlas page.
@@ -86,16 +89,48 @@ To change what counts as a coaching centre, a PG and so on, edit `osm_categories
 `config/atlas.yaml`. Each line is either a tag (`amenity=library`, `shop=stationery|copyshop`)
 or a name pattern (`name~"coaching|classes"`).
 
-Phase 5 adds the change-over-time scripts (GHSL built-up area, VIIRS night lights) here.
+### Rerunning change over time (built-up area and night lights)
+
+From the tablet: **Actions** tab → **Change over time** → **Run workflow**. Leave "only"
+empty for both measures, or type `ghsl` or `lights` for one. It also runs by itself every
+15 February, after the new night-light year is usually out. It saves
+`data/derived/change_over_time.csv` and `change_meta.json` and rebuilds the site.
+
+On a computer:
+
+```bash
+pip install -r requirements.txt -r requirements-atlas.txt
+python scripts/build_sites.py
+python scripts/change_over_time.py              # both measures; downloads tiles into data/raw/
+python scripts/change_over_time.py --only ghsl  # built-up area only
+python scripts/change_over_time.py --keep       # keep the downloaded files for a rerun
+```
+
+What it does, and the settings it reads (`change_over_time` in `config/atlas.yaml`):
+
+- **Built-up area:** JRC GHSL GHS-BUILT-S, every five years from 1975 to 2025 (2025 is a
+  projection). Built-up share of the 500 m, 1 km and 2 km rings.
+- **Night lights:** the open harmonized DMSP and VIIRS series on figshare, every year from 1992.
+  Mean brightness and the share of lit cells in the 1 km and 2 km rings.
+- Points: Tier 1 site points. Set `points: tier1+tier2` to add the institution layers too
+  (much slower).
+- New night-light years: when the authors publish a new figshare version, change
+  `figshare_article` only if the article number changes; the script reads the newest version.
+
+The 500 m VIIRS series (EOG or NASA Black Marble) needs a free account, so it isn't used.
+To add it: make the account, save its download token as a repository secret, and add a
+reader for it to `scripts/change_over_time.py` next to `run_ntl`.
 
 ### Adding a country to the atlas
 
 1. Add the country to `countries` in `config/atlas.yaml` with its Geofabrik extract link
-   (find it on <https://download.geofabrik.de/>). For a big country, pick a region extract.
-2. Add its sites to `config/sites.yaml`.
-3. Run **Atlas data** with that country code.
-
-Only India has an institution layer from Wikidata so far (`tier2_wikidata: true`).
+   (find it on <https://download.geofabrik.de/>). For a big country, list region extracts
+   instead (`extract:` takes a list; the US and UK entries show how). The parts are merged.
+2. Set `tier2_wikidata: near_tier1` to pull institutions from Wikidata within
+   `tier2.near_tier1_radius_km` (15 km) of the country's Tier 1 sites, or `false` for none.
+   India uses `aishe`, the AISHE-coded list.
+3. Add its sites to `config/sites.yaml`, then check the points in `point_check.csv`.
+4. Run **Atlas data** with that country code, then **Change over time**.
 
 ### Connecting Zotero
 
@@ -207,5 +242,6 @@ Nothing on the site needs a server-side language or database.
 
 ## Licences
 
-Map data and atlas counts © OpenStreetMap contributors (ODbL; `data/derived/atlas_counts.csv` is a derived database under the same licence). Institution list from Wikidata (CC0). Other sources are listed on the site under
+Map data and atlas counts © OpenStreetMap contributors (ODbL; `data/derived/atlas_counts.csv` is a derived database under the same licence). Institution lists from Wikidata (CC0). Built-up area from the European Commission JRC GHSL
+(reuse with acknowledgement); night lights from Li et al. (2020) on figshare. Other sources are listed on the site under
 About → Sources and licences, and on each dataset's page.

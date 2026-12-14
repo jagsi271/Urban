@@ -9,8 +9,7 @@ licence: CC BY 4.0 for many VNL products (check the EOG licence for each file)
 access: registration
 access_method: Download from EOG (free account may be needed); also in Google Earth Engine
 url: https://eogdata.mines.edu/products/vnl/
-used_by_scripts:
-- scripts/ (phase 5)
+used_by_scripts: []
 last_checked: '2026-12-14'
 draft: false
 ---
@@ -26,8 +25,9 @@ Global, 15 arc-second cells. Yearly from 2012 ([EOG VNL page](https://eogdata.mi
 
 ## Licence and access
 
-EOG lists CC BY 4.0 for many VNL products. Downloading from EOG may need a free account. I
-haven't confirmed that, so this page is marked "registration" to be safe. Cite it as: Elvidge et
+EOG lists CC BY 4.0 for many VNL products. Downloading from EOG needs a free account: on
+14 December 2026 its download links sent a script to a sign-in page. NASA's Black Marble
+version (LAADS) also needs a free Earthdata account. Cite it as: Elvidge et
 al. (2021), "Annual time series of global VIIRS nighttime lights derived from monthly
 averages: 2012 to 2019", *Remote Sensing* 13(5), 922, doi:[10.3390/rs13050922](https://doi.org/10.3390/rs13050922).
 
@@ -40,4 +40,7 @@ averages: 2012 to 2019", *Remote Sensing* 13(5), 922, doi:[10.3390/rs13050922](h
 
 ## How this workspace uses it
 
-Phase 5 script: mean radiance per ring per year. Summary values only.
+Not used directly yet, because the download needs an account. The workspace uses the open
+[harmonized DMSP and VIIRS series](night-lights-harmonized.md) instead, which converts VIIRS to
+the older DMSP scale and reaches back to 1992. To add this 500 m series, create a free account,
+store its token as a repository secret, and extend `scripts/change_over_time.py` (see the README).

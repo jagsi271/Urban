@@ -2,7 +2,7 @@
 title: "Survey: landlords and PG owners"
 kind: survey
 audience: landlords-pg-owners
-language: en
+form_language: en
 review_status: needs my review
 draft: false
 ---

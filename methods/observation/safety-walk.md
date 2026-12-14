@@ -2,7 +2,7 @@
 title: "Observation: safety and gender walk"
 kind: observation-checklist
 audience: all
-language: en
+form_language: en
 review_status: needs my review
 draft: false
 ---

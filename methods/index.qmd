@@ -3,12 +3,12 @@ title: "Methods kit"
 listing:
   contents: ["**/*.md", "!index.qmd"]
   type: table
-  fields: [title, kind, audience, language]
+  fields: [title, kind, audience, form_language]
   field-display-names:
     title: "Instrument or how-to"
     kind: "Kind"
     audience: "For"
-    language: "Language"
+    form_language: "Language"
   sort: "title"
   filter-ui: true
 ---

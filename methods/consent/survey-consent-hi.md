@@ -2,7 +2,7 @@
 title: "सहमति पत्र: सर्वेक्षण (Consent form: survey, Hindi)"
 kind: consent-form
 audience: all
-language: hi
+form_language: hi
 review_status: needs my review
 draft: false
 ---

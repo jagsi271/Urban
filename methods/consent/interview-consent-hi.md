@@ -2,7 +2,7 @@
 title: "सहमति पत्र: साक्षात्कार (Consent form: interview, Hindi)"
 kind: consent-form
 audience: all
-language: hi
+form_language: hi
 review_status: needs my review
 draft: false
 ---

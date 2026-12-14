@@ -2,7 +2,7 @@
 title: "Consent: photographs of people and premises"
 kind: consent-form
 audience: all
-language: en
+form_language: en
 review_status: needs my review
 draft: false
 ---

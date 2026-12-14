@@ -2,7 +2,7 @@
 title: "Interview guide: coaching centre staff"
 kind: interview-guide
 audience: coaching-staff
-language: en
+form_language: en
 review_status: needs my review
 draft: false
 ---

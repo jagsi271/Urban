@@ -5,8 +5,10 @@ title: "Sources and licences"
 | Source | Used for | Licence or terms |
 |---|---|---|
 | [OpenStreetMap](https://www.openstreetmap.org/copyright) | Base map; atlas feature counts | © OpenStreetMap contributors, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/) |
-| [Geofabrik](https://download.geofabrik.de/) | India OpenStreetMap extract | ODbL 1.0 (same as OpenStreetMap) |
-| [Wikidata](https://www.wikidata.org/) | Indian institutions with AISHE codes (atlas layer) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Geofabrik](https://download.geofabrik.de/) | OpenStreetMap extracts for India and the ten other countries | ODbL 1.0 (same as OpenStreetMap) |
+| [Wikidata](https://www.wikidata.org/) | Institution layers: Indian AISHE-coded institutions, and universities near the international sites | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [JRC GHSL GHS-BUILT-S R2023A](https://doi.org/10.2905/9F06F36F-4B11-47EC-ABB0-4F8B7B1D72EA) | Built-up share around each Tier 1 point, 1975 to 2025 | © European Union; reuse allowed with acknowledgement ([data catalogue page](../data-catalogue/ghsl.md)) |
+| [Harmonized DMSP and VIIRS night lights](https://doi.org/10.6084/m9.figshare.9828827.v10) (Li et al. 2020) | Night light around each Tier 1 point, 1992 to 2024 | Licence of the data files still being confirmed; paper CC BY ([data catalogue page](../data-catalogue/night-lights-harmonized.md)) |
 | [OpenAlex](https://openalex.org) | Reference checks, seed list details, weekly radar | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | [Crossref](https://www.crossref.org) | Reference checks (fallback) | Metadata is free to reuse ([Crossref terms](https://www.crossref.org/documentation/retrieve-metadata/rest-api/)) |
 | [Zotero](https://www.zotero.org) | Your library, via its web API | Your own data |
