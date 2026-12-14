@@ -1,0 +1,124 @@
+#!/usr/bin/env python3
+"""Turn config/sites.yaml into small files the site can load.
+
+Writes
+  data/derived/sites.geojson   one point per anchor, with the site's fields
+  data/derived/sites.csv       one row per site (for the comparison table)
+
+Run from the repo root:  python scripts/build_sites.py
+It fails with a clear message if sites.yaml has a mistake (missing field, duplicate id,
+coordinates out of range, unknown world_region).
+"""
+from __future__ import annotations
+
+import csv
+import json
+import sys
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+SITES = ROOT / "config" / "sites.yaml"
+TAXONOMY = ROOT / "config" / "taxonomy.yaml"
+OUT = ROOT / "data" / "derived"
+
+REQUIRED = ["id", "name", "tier", "kind", "city", "country", "world_region", "anchors"]
+
+
+def load() -> tuple[list[dict], dict]:
+    cfg = yaml.safe_load(SITES.read_text(encoding="utf-8")) or {}
+    defaults = cfg.get("defaults", {}) or {}
+    tax = yaml.safe_load(TAXONOMY.read_text(encoding="utf-8")) or {}
+    sites = []
+    for s in cfg.get("sites", []) or []:
+        merged = {**defaults, **s}
+        sites.append(merged)
+    return sites, tax
+
+
+def validate(sites: list[dict], tax: dict) -> list[str]:
+    errors = []
+    seen = set()
+    regions = set(tax.get("regions", []))
+    for i, s in enumerate(sites):
+        label = s.get("id") or f"site #{i + 1}"
+        for f in REQUIRED:
+            if s.get(f) in (None, "", []):
+                errors.append(f"{label}: missing '{f}'")
+        if s.get("id") in seen:
+            errors.append(f"{label}: duplicate id")
+        seen.add(s.get("id"))
+        if s.get("world_region") and s["world_region"] not in regions:
+            errors.append(f"{label}: world_region '{s['world_region']}' is not in config/taxonomy.yaml")
+        aseen = set()
+        for a in s.get("anchors") or []:
+            aid = a.get("id")
+            if not aid or aid in aseen:
+                errors.append(f"{label}: anchor without id or duplicate anchor id '{aid}'")
+            aseen.add(aid)
+            try:
+                lat, lon = float(a["lat"]), float(a["lon"])
+            except (KeyError, TypeError, ValueError):
+                errors.append(f"{label}/{aid}: lat/lon missing or not a number")
+                continue
+            if not (-90 <= lat <= 90 and -180 <= lon <= 180):
+                errors.append(f"{label}/{aid}: lat/lon out of range")
+    return errors
+
+
+def main() -> int:
+    sites, tax = load()
+    errors = validate(sites, tax)
+    if errors:
+        print("config/sites.yaml has problems:", file=sys.stderr)
+        for e in errors:
+            print("  -", e, file=sys.stderr)
+        return 1
+
+    OUT.mkdir(parents=True, exist_ok=True)
+    features = []
+    rows = []
+    for s in sites:
+        inst = s.get("institutions") or []
+        inst_names = "; ".join(i.get("name", "") for i in inst)
+        inst_types = sorted({i.get("type", "") for i in inst if i.get("type")})
+        founded = [str(i.get("founded")) for i in inst if i.get("founded")]
+        case_page = ROOT / "cases" / f"{s['id']}.qmd"
+        base = {
+            "site_id": s["id"],
+            "site_name": s["name"],
+            "tier": s["tier"],
+            "kind": s["kind"],
+            "city": s["city"],
+            "region": s.get("region", ""),
+            "country": s["country"],
+            "world_region": s["world_region"],
+            "institutions": inst_names,
+            "institution_types": ", ".join(inst_types),
+            "earliest_founded": min(founded) if founded else "",
+            "coords_checked": bool(s.get("coords_checked")),
+            "case_page": f"cases/{s['id']}.html" if case_page.exists() else "",
+        }
+        rows.append({**base, "anchors": len(s["anchors"])})
+        for a in s["anchors"]:
+            features.append({
+                "type": "Feature",
+                "geometry": {"type": "Point", "coordinates": [round(float(a["lon"]), 5), round(float(a["lat"]), 5)]},
+                "properties": {**base, "anchor_id": a["id"], "anchor_name": a.get("name", a["id"])},
+            })
+
+    (OUT / "sites.geojson").write_text(
+        json.dumps({"type": "FeatureCollection", "features": features}, ensure_ascii=False, indent=1),
+        encoding="utf-8",
+    )
+    with (OUT / "sites.csv").open("w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
+        w.writeheader()
+        w.writerows(rows)
+    print(f"Wrote {len(rows)} sites and {len(features)} anchor points to data/derived/")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

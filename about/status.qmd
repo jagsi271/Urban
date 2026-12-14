@@ -1,0 +1,30 @@
+---
+title: "Build status and gaps"
+---
+
+What's built, what's approximated, and what couldn't be done or checked. Updated at the end
+of each phase.
+
+## Phases
+
+| Phase | What | Status |
+|---|---|---|
+| 1 | Skeleton site, templates, `sites.yaml`, deploy, basic checks | Done |
+| 2 | Data catalogue and India atlas | Not started |
+| 3 | Literature sync, weekly radar, theory map | Not started |
+| 4 | Tier 1 case studies and comparison page | Not started |
+| 5 | International atlas and change-over-time layers | Not started |
+| 6 | Glossary and methods kit | Not started |
+
+## Approximated or not yet checked
+
+- **Site locations:** every anchor point in `config/sites.yaml` is a hand-entered,
+  approximate neighbourhood centre (`coords_checked: false`). They are checked against
+  OpenStreetMap and Wikidata in phase 2, before any counts are trusted.
+- **Areas still to define:** the Gurugram education belt and the Bengaluru focus area have
+  placeholder points only.
+- **Founding dates:** left empty until each can be filled with a citation (phase 4).
+
+## Not working yet
+
+- Nothing in phase 1.

@@ -1,0 +1,9 @@
+---
+title: "Library"
+---
+
+Your Zotero library, synced by a scheduled GitHub Action. Every entry is checked against
+OpenAlex or Crossref, and anything that can't be matched is flagged <span class="badge-unverified">unverified</span>.
+Your reading notes live in `literature/notes/`, one file per paper, named by Zotero item key.
+
+<span class="badge-phase">Phase 3</span> Sync, verification, tag filters and the seed reading list arrive in phase 3.

@@ -1,0 +1,44 @@
+---
+title: "How to edit"
+---
+
+Everything on this site is a plain text file in the GitHub repo. You can add or change
+anything from a tablet with the GitHub app or github.com in the browser. About a minute after
+you save (commit), the site rebuilds itself.
+
+## Add something new from a tablet
+
+1. Open the repo on github.com and go to the `_templates` folder.
+2. Open the template you need and copy all of its text.
+3. Go to the target folder, tap **Add file → Create new file**, type the file name, paste,
+   and fill in the fields at the top (the part between the two `---` lines).
+4. Tap **Commit changes**.
+
+| You want to add | Template | Save it as |
+|---|---|---|
+| A study site | edit `config/sites.yaml` | (one entry in that file) |
+| A case-study page | `_templates/case-study.qmd` | `cases/<site-id>.qmd` |
+| A dataset | `_templates/dataset.md` | `data-catalogue/<dataset-id>.md` |
+| A reading note | `_templates/paper-note.md` | `literature/notes/<ZOTERO_KEY>.md` |
+| An idea | `_templates/idea.md` | `ideas/<short-name>.md` |
+| A field note | `_templates/field-note.md` | `fieldnotes/FN-YYYYMMDD-SITE-NN.md` |
+| A theory page | `_templates/theory.md` | `theory/<framework-id>.md` |
+| A glossary term | `_templates/glossary-term.md` | `glossary/<term>.md` |
+| A method or instrument | `_templates/method.md` | `methods/<slug>.md` |
+
+## Keep a page out of the site
+
+Put `draft: true` in its front-matter. It stays in the repo and is left out of the built site,
+its listings and search. Ideas and field notes start as drafts.
+
+## Citations
+
+Write `[@key]` after a fact, where `key` is the entry's citation key in
+`references/references.bib` (filled from Zotero from phase 3), or link the source directly.
+Case-study facts without a source show up as warnings in the quality check.
+
+## Rules the checks enforce
+
+- No names, phone numbers, emails or addresses of respondents anywhere; use IDs like `R-MN-014`.
+- No PDFs of papers; link the DOI or publisher page.
+- No file over 5 MB; large raw data stays in `data/raw/`, which is never committed.

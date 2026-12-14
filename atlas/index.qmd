@@ -1,0 +1,48 @@
+---
+title: "Atlas"
+subtitle: "Study sites, rings and comparison table"
+toc: false
+page-layout: full
+include-in-header:
+  - text: |
+      <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+      <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+---
+
+Tap a point to draw rings at 500 m, 1 km and 2 km. Blue points are Tier 1 case-study sites.
+Locations come from `config/sites.yaml`.
+
+::: {.callout-warning appearance="simple"}
+**Phase 1 skeleton.** Point locations are approximate neighbourhood centres entered by hand and
+not yet checked. OpenStreetMap counts inside each ring, the Tier 2 layer of Indian
+institutions, and built-up area and night-light change arrive in phases 2 and 5.
+:::
+
+<div id="atlas-map" data-src="../data/derived/sites.geojson"></div>
+
+### Comparison table
+
+<div class="atlas-filters">
+<input id="f-search" type="search" placeholder="Search" aria-label="Search sites">
+<select id="f-country" aria-label="Country"><option value="">All countries</option></select>
+<select id="f-city" aria-label="City"><option value="">All cities</option></select>
+<select id="f-kind" aria-label="Kind of area"><option value="">All kinds</option></select>
+<select id="f-type" aria-label="Institution type"><option value="">All institution types</option></select>
+<select id="f-tier" aria-label="Tier"><option value="">All tiers</option></select>
+</div>
+
+```{=html}
+<p><small id="atlas-count"></small></p>
+<div class="table-wrap" id="atlas-table-wrap"></div>
+```
+
+Tap a column heading to sort. "Earliest founded" fills in as founding dates are added with sources.
+
+### Data and coverage
+
+- **Site list:** `config/sites.yaml`, built into `data/derived/sites.geojson` on every deploy.
+- **Base map:** © OpenStreetMap contributors, ODbL.
+- **Coverage gaps:** OpenStreetMap is uneven across India; PGs, reading rooms and coaching
+  centres are often unmapped. Each count will show its pull date and a note on completeness.
+
+<script src="../assets/atlas.js"></script>

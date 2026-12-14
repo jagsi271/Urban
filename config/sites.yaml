@@ -1,0 +1,544 @@
+# sites.yaml — every study site in the workspace.
+#
+# Edit this file from the GitHub web editor or app to add, remove or change sites.
+# Each site is one study area. Each area has one or more "anchors": the points the
+# atlas draws 500 m / 1 km / 2 km rings around and counts OpenStreetMap features in.
+#
+# Fields
+#   id            short unique slug; also the file name of the case-study page (cases/<id>.qmd)
+#   name          display name
+#   tier          1 = deep case study with its own page; 2 = atlas only
+#   kind          what the area mainly is: university-district | coaching-hub |
+#                 education-city | knowledge-park | college-town | branch-campus-zone |
+#                 student-housing-market | exam-prep-district
+#   city, region, country (ISO 3166-1 alpha-2), world_region (see config/taxonomy.yaml)
+#   anchors       list of {id, name, lat, lon}
+#   coords_checked  false until the coordinates have been checked against OSM/Wikidata.
+#                 All coordinates below are approximate neighbourhood centres entered by hand
+#                 on 2026-12-14 and must be checked in phase 2 before any metric is trusted.
+#   institutions  list of {name, type, wikidata, founded, founded_source}
+#                 type: university | college | institute | coaching | branch-campus | school
+#                 founded and founded_source stay empty until filled with a citation.
+#   notes         short free text (no facts without a source)
+
+defaults:
+  coords_checked: false
+
+sites:
+
+  # ---------------------------------------------------------------- Delhi
+  - id: delhi-north-campus
+    name: North Campus – Kamla Nagar – Hudson Lane
+    tier: 1
+    kind: university-district
+    city: Delhi
+    region: Delhi
+    country: IN
+    world_region: Delhi
+    anchors:
+      - {id: arts-faculty, name: "University of Delhi, Arts Faculty", lat: 28.6880, lon: 77.2100}
+      - {id: kamla-nagar, name: "Kamla Nagar market", lat: 28.6815, lon: 77.2040}
+      - {id: hudson-lane, name: "Hudson Lane", lat: 28.6955, lon: 77.2040}
+    institutions:
+      - {name: University of Delhi (North Campus), type: university, wikidata: "", founded: "", founded_source: ""}
+
+  - id: delhi-munirka-ber-sarai
+    name: Munirka – Ber Sarai – Katwaria Sarai
+    tier: 1
+    kind: university-district
+    city: Delhi
+    region: Delhi
+    country: IN
+    world_region: Delhi
+    anchors:
+      - {id: ber-sarai, name: "Ber Sarai", lat: 28.5465, lon: 77.1800}
+      - {id: katwaria-sarai, name: "Katwaria Sarai", lat: 28.5385, lon: 77.1785}
+      - {id: munirka, name: "Munirka village", lat: 28.5560, lon: 77.1720}
+    institutions:
+      - {name: Jawaharlal Nehru University, type: university, wikidata: "", founded: "", founded_source: ""}
+      - {name: Indian Institute of Technology Delhi, type: institute, wikidata: "", founded: "", founded_source: ""}
+
+  - id: delhi-mukherjee-nagar
+    name: Mukherjee Nagar
+    tier: 1
+    kind: coaching-hub
+    city: Delhi
+    region: Delhi
+    country: IN
+    world_region: Delhi
+    anchors:
+      - {id: mukherjee-nagar, name: "Mukherjee Nagar", lat: 28.7060, lon: 77.2090}
+    institutions:
+      - {name: Civil-services coaching cluster, type: coaching, wikidata: "", founded: "", founded_source: ""}
+
+  - id: delhi-old-rajinder-nagar
+    name: Old Rajinder Nagar
+    tier: 1
+    kind: coaching-hub
+    city: Delhi
+    region: Delhi
+    country: IN
+    world_region: Delhi
+    anchors:
+      - {id: old-rajinder-nagar, name: "Old Rajinder Nagar", lat: 28.6415, lon: 77.1855}
+    institutions:
+      - {name: Civil-services coaching cluster, type: coaching, wikidata: "", founded: "", founded_source: ""}
+    notes: >-
+      Treat the 2024 basement deaths as a governance and regulation issue (building use,
+      basement rules, coaching regulation, enforcement). Facts go on the case page with citations.
+
+  - id: delhi-laxmi-nagar
+    name: Laxmi Nagar
+    tier: 1
+    kind: coaching-hub
+    city: Delhi
+    region: Delhi
+    country: IN
+    world_region: Delhi
+    anchors:
+      - {id: laxmi-nagar, name: "Laxmi Nagar", lat: 28.6305, lon: 77.2775}
+    institutions:
+      - {name: Commerce, CA and computer coaching cluster, type: coaching, wikidata: "", founded: "", founded_source: ""}
+
+  # ---------------------------------------------------------------- NCR
+  - id: greater-noida-knowledge-park
+    name: Noida and Greater Noida Knowledge Park
+    tier: 1
+    kind: knowledge-park
+    city: Greater Noida
+    region: Uttar Pradesh
+    country: IN
+    world_region: India
+    anchors:
+      - {id: knowledge-park-2, name: "Knowledge Park II, Greater Noida", lat: 28.4620, lon: 77.4900}
+      - {id: noida-sector-62, name: "Noida Sector 62 institutional area", lat: 28.6270, lon: 77.3720}
+    institutions: []
+
+  - id: sonipat-education-city
+    name: Sonipat Education City
+    tier: 1
+    kind: education-city
+    city: Sonipat
+    region: Haryana
+    country: IN
+    world_region: India
+    anchors:
+      - {id: rai-education-city, name: "Rajiv Gandhi Education City, Rai", lat: 28.9460, lon: 77.1020}
+    institutions:
+      - {name: Ashoka University, type: university, wikidata: "", founded: "", founded_source: ""}
+      - {name: O.P. Jindal Global University, type: university, wikidata: "", founded: "", founded_source: ""}
+
+  - id: gurugram-education-belt
+    name: Gurugram education belt
+    tier: 1
+    kind: education-city
+    city: Gurugram
+    region: Haryana
+    country: IN
+    world_region: India
+    anchors:
+      - {id: gurugram-placeholder, name: "Gurugram (area still to be defined)", lat: 28.4590, lon: 77.0260}
+    institutions: []
+    notes: Boundary and anchor institutions still to be chosen.
+
+  # ---------------------------------------------------------------- Rest of India
+  - id: ahmedabad-cept-iima
+    name: Ahmedabad – CEPT, IIM-A and Gujarat University area
+    tier: 1
+    kind: university-district
+    city: Ahmedabad
+    region: Gujarat
+    country: IN
+    world_region: India
+    anchors:
+      - {id: cept, name: "CEPT University", lat: 23.0395, lon: 72.5490}
+      - {id: iim-a, name: "IIM Ahmedabad (old campus)", lat: 23.0315, lon: 72.5355}
+      - {id: gujarat-university, name: "Gujarat University", lat: 23.0365, lon: 72.5450}
+    institutions:
+      - {name: CEPT University, type: university, wikidata: "", founded: "", founded_source: ""}
+      - {name: Indian Institute of Management Ahmedabad, type: institute, wikidata: "", founded: "", founded_source: ""}
+      - {name: Gujarat University, type: university, wikidata: "", founded: "", founded_source: ""}
+
+  - id: gandhinagar-education-cluster
+    name: Gandhinagar education cluster
+    tier: 1
+    kind: education-city
+    city: Gandhinagar
+    region: Gujarat
+    country: IN
+    world_region: India
+    anchors:
+      - {id: iit-gandhinagar, name: "IIT Gandhinagar, Palaj", lat: 23.2115, lon: 72.6840}
+      - {id: pdeu, name: "Pandit Deendayal Energy University", lat: 23.1570, lon: 72.6650}
+    institutions:
+      - {name: Indian Institute of Technology Gandhinagar, type: institute, wikidata: "", founded: "", founded_source: ""}
+      - {name: Pandit Deendayal Energy University, type: university, wikidata: "", founded: "", founded_source: ""}
+
+  - id: kota-coaching
+    name: Kota coaching hub
+    tier: 1
+    kind: coaching-hub
+    city: Kota
+    region: Rajasthan
+    country: IN
+    world_region: India
+    anchors:
+      - {id: talwandi, name: "Talwandi", lat: 25.1450, lon: 75.8400}
+      - {id: landmark-city, name: "Landmark City, Kunhari", lat: 25.2150, lon: 75.8550}
+    institutions:
+      - {name: Engineering and medical entrance coaching cluster, type: coaching, wikidata: "", founded: "", founded_source: ""}
+
+  - id: pune-kothrud-university
+    name: Pune – Kothrud and university area
+    tier: 1
+    kind: university-district
+    city: Pune
+    region: Maharashtra
+    country: IN
+    world_region: India
+    anchors:
+      - {id: kothrud, name: "Kothrud", lat: 18.5075, lon: 73.8075}
+      - {id: sppu, name: "Savitribai Phule Pune University", lat: 18.5525, lon: 73.8250}
+    institutions:
+      - {name: Savitribai Phule Pune University, type: university, wikidata: "", founded: "", founded_source: ""}
+
+  - id: bengaluru
+    name: Bengaluru (focus area to be chosen)
+    tier: 1
+    kind: university-district
+    city: Bengaluru
+    region: Karnataka
+    country: IN
+    world_region: India
+    anchors:
+      - {id: iisc, name: "Indian Institute of Science", lat: 13.0220, lon: 77.5670}
+      - {id: jnanabharathi, name: "Bangalore University, Jnanabharathi", lat: 12.9490, lon: 77.5020}
+    institutions:
+      - {name: Indian Institute of Science, type: institute, wikidata: "", founded: "", founded_source: ""}
+      - {name: Bangalore University, type: university, wikidata: "", founded: "", founded_source: ""}
+    notes: Which part of Bengaluru to study is still open.
+
+  - id: hyderabad-gachibowli
+    name: Hyderabad – Gachibowli university belt
+    tier: 1
+    kind: university-district
+    city: Hyderabad
+    region: Telangana
+    country: IN
+    world_region: India
+    anchors:
+      - {id: uoh, name: "University of Hyderabad", lat: 17.4565, lon: 78.3265}
+      - {id: iiit-h, name: "IIIT Hyderabad", lat: 17.4455, lon: 78.3490}
+    institutions:
+      - {name: University of Hyderabad, type: university, wikidata: "", founded: "", founded_source: ""}
+      - {name: International Institute of Information Technology Hyderabad, type: institute, wikidata: "", founded: "", founded_source: ""}
+
+  - id: prayagraj-coaching
+    name: Prayagraj coaching areas
+    tier: 1
+    kind: coaching-hub
+    city: Prayagraj
+    region: Uttar Pradesh
+    country: IN
+    world_region: India
+    anchors:
+      - {id: allahabad-university-katra, name: "University of Allahabad – Katra", lat: 25.4625, lon: 81.8590}
+    institutions:
+      - {name: University of Allahabad, type: university, wikidata: "", founded: "", founded_source: ""}
+
+  - id: patna-coaching
+    name: Patna coaching areas
+    tier: 1
+    kind: coaching-hub
+    city: Patna
+    region: Bihar
+    country: IN
+    world_region: India
+    anchors:
+      - {id: ashok-rajpath, name: "Patna University – Ashok Rajpath", lat: 25.6200, lon: 85.1600}
+    institutions:
+      - {name: Patna University, type: university, wikidata: "", founded: "", founded_source: ""}
+
+  - id: indore-coaching
+    name: Indore coaching hub
+    tier: 1
+    kind: coaching-hub
+    city: Indore
+    region: Madhya Pradesh
+    country: IN
+    world_region: India
+    anchors:
+      - {id: bhawarkua, name: "Bhawarkua", lat: 22.6930, lon: 75.8670}
+    institutions: []
+
+  - id: manipal
+    name: Manipal
+    tier: 1
+    kind: college-town
+    city: Manipal
+    region: Karnataka
+    country: IN
+    world_region: India
+    anchors:
+      - {id: mahe, name: "Manipal Academy of Higher Education", lat: 13.3525, lon: 74.7930}
+    institutions:
+      - {name: Manipal Academy of Higher Education, type: university, wikidata: "", founded: "", founded_source: ""}
+
+  - id: vellore
+    name: Vellore
+    tier: 1
+    kind: college-town
+    city: Vellore
+    region: Tamil Nadu
+    country: IN
+    world_region: India
+    anchors:
+      - {id: vit, name: "VIT, Katpadi", lat: 12.9690, lon: 79.1560}
+      - {id: cmc, name: "Christian Medical College", lat: 12.9250, lon: 79.1350}
+    institutions:
+      - {name: Vellore Institute of Technology, type: university, wikidata: "", founded: "", founded_source: ""}
+      - {name: Christian Medical College Vellore, type: college, wikidata: "", founded: "", founded_source: ""}
+
+  - id: kharagpur
+    name: Kharagpur
+    tier: 1
+    kind: college-town
+    city: Kharagpur
+    region: West Bengal
+    country: IN
+    world_region: India
+    anchors:
+      - {id: iit-kgp, name: "IIT Kharagpur", lat: 22.3150, lon: 87.3105}
+    institutions:
+      - {name: Indian Institute of Technology Kharagpur, type: institute, wikidata: "", founded: "", founded_source: ""}
+
+  - id: pilani
+    name: Pilani
+    tier: 1
+    kind: college-town
+    city: Pilani
+    region: Rajasthan
+    country: IN
+    world_region: India
+    anchors:
+      - {id: bits, name: "BITS Pilani", lat: 28.3640, lon: 75.5870}
+    institutions:
+      - {name: Birla Institute of Technology and Science Pilani, type: institute, wikidata: "", founded: "", founded_source: ""}
+
+  # ---------------------------------------------------------------- International
+  - id: leeds-headingley
+    name: Leeds – Headingley
+    tier: 1
+    kind: student-housing-market
+    city: Leeds
+    region: England
+    country: GB
+    world_region: Europe
+    anchors:
+      - {id: headingley, name: "Headingley", lat: 53.8200, lon: -1.5770}
+    institutions:
+      - {name: University of Leeds, type: university, wikidata: "", founded: "", founded_source: ""}
+      - {name: Leeds Beckett University, type: university, wikidata: "", founded: "", founded_source: ""}
+    notes: Add other UK studentification sites here as separate entries.
+
+  - id: philadelphia-university-city
+    name: Philadelphia – University City
+    tier: 1
+    kind: university-district
+    city: Philadelphia
+    region: Pennsylvania
+    country: US
+    world_region: North America
+    anchors:
+      - {id: university-city, name: "University City", lat: 39.9525, lon: -75.1930}
+    institutions:
+      - {name: University of Pennsylvania, type: university, wikidata: "", founded: "", founded_source: ""}
+      - {name: Drexel University, type: university, wikidata: "", founded: "", founded_source: ""}
+
+  - id: berkeley
+    name: Berkeley
+    tier: 1
+    kind: college-town
+    city: Berkeley
+    region: California
+    country: US
+    world_region: North America
+    anchors:
+      - {id: uc-berkeley, name: "UC Berkeley – Southside", lat: 37.8690, lon: -122.2590}
+    institutions:
+      - {name: University of California Berkeley, type: university, wikidata: "", founded: "", founded_source: ""}
+
+  - id: ann-arbor
+    name: Ann Arbor
+    tier: 1
+    kind: college-town
+    city: Ann Arbor
+    region: Michigan
+    country: US
+    world_region: North America
+    anchors:
+      - {id: umich-central, name: "University of Michigan, Central Campus", lat: 42.2780, lon: -83.7380}
+    institutions:
+      - {name: University of Michigan, type: university, wikidata: "", founded: "", founded_source: ""}
+
+  - id: oxford-cambridge
+    name: Oxford and Cambridge
+    tier: 1
+    kind: college-town
+    city: Oxford; Cambridge
+    region: England
+    country: GB
+    world_region: Europe
+    anchors:
+      - {id: oxford, name: "Oxford city centre", lat: 51.7550, lon: -1.2545}
+      - {id: cambridge, name: "Cambridge city centre", lat: 52.2045, lon: 0.1180}
+    institutions:
+      - {name: University of Oxford, type: university, wikidata: "", founded: "", founded_source: ""}
+      - {name: University of Cambridge, type: university, wikidata: "", founded: "", founded_source: ""}
+
+  - id: seoul-sinchon
+    name: Seoul – Sinchon
+    tier: 1
+    kind: university-district
+    city: Seoul
+    region: Seoul
+    country: KR
+    world_region: East Asia
+    anchors:
+      - {id: sinchon, name: "Sinchon", lat: 37.5560, lon: 126.9370}
+    institutions:
+      - {name: Yonsei University, type: university, wikidata: "", founded: "", founded_source: ""}
+      - {name: Sogang University, type: university, wikidata: "", founded: "", founded_source: ""}
+      - {name: Ewha Womans University, type: university, wikidata: "", founded: "", founded_source: ""}
+
+  - id: seoul-noryangjin
+    name: Seoul – Noryangjin exam-prep district
+    tier: 1
+    kind: exam-prep-district
+    city: Seoul
+    region: Seoul
+    country: KR
+    world_region: East Asia
+    anchors:
+      - {id: noryangjin, name: "Noryangjin", lat: 37.5135, lon: 126.9425}
+    institutions:
+      - {name: Civil-service exam cram schools (hagwon), type: coaching, wikidata: "", founded: "", founded_source: ""}
+
+  - id: guangzhou-hemc
+    name: Guangzhou Higher Education Mega Centre
+    tier: 1
+    kind: education-city
+    city: Guangzhou
+    region: Guangdong
+    country: CN
+    world_region: East Asia
+    anchors:
+      - {id: xiaoguwei, name: "Xiaoguwei island", lat: 23.0600, lon: 113.3900}
+    institutions: []
+
+  - id: shanghai-songjiang
+    name: Shanghai – Songjiang University Town
+    tier: 1
+    kind: education-city
+    city: Shanghai
+    region: Shanghai
+    country: CN
+    world_region: East Asia
+    anchors:
+      - {id: songjiang-university-town, name: "Songjiang University Town", lat: 31.0500, lon: 121.2100}
+    institutions: []
+
+  - id: doha-education-city
+    name: Doha – Education City
+    tier: 1
+    kind: branch-campus-zone
+    city: Doha
+    region: Al Rayyan
+    country: QA
+    world_region: Middle East
+    anchors:
+      - {id: education-city, name: "Education City", lat: 25.3150, lon: 51.4400}
+    institutions: []
+
+  - id: dubai-knowledge-park
+    name: Dubai – Knowledge Park and international branch campuses
+    tier: 1
+    kind: branch-campus-zone
+    city: Dubai
+    region: Dubai
+    country: AE
+    world_region: Middle East
+    anchors:
+      - {id: knowledge-park, name: "Dubai Knowledge Park", lat: 25.1000, lon: 55.1630}
+      - {id: academic-city, name: "Dubai International Academic City", lat: 25.1300, lon: 55.4200}
+    institutions: []
+
+  - id: melbourne-pbsa
+    name: Melbourne – purpose-built student accommodation
+    tier: 1
+    kind: student-housing-market
+    city: Melbourne
+    region: Victoria
+    country: AU
+    world_region: Oceania
+    anchors:
+      - {id: carlton-cbd-north, name: "Carlton – CBD north", lat: -37.8030, lon: 144.9630}
+    institutions:
+      - {name: University of Melbourne, type: university, wikidata: "", founded: "", founded_source: ""}
+      - {name: RMIT University, type: university, wikidata: "", founded: "", founded_source: ""}
+
+  - id: sydney-pbsa
+    name: Sydney – purpose-built student accommodation
+    tier: 1
+    kind: student-housing-market
+    city: Sydney
+    region: New South Wales
+    country: AU
+    world_region: Oceania
+    anchors:
+      - {id: camperdown, name: "Camperdown – Redfern", lat: -33.8890, lon: 151.1900}
+      - {id: kensington, name: "Kensington", lat: -33.9170, lon: 151.2310}
+    institutions:
+      - {name: University of Sydney, type: university, wikidata: "", founded: "", founded_source: ""}
+      - {name: UNSW Sydney, type: university, wikidata: "", founded: "", founded_source: ""}
+
+  - id: johannesburg-braamfontein
+    name: Johannesburg – Braamfontein
+    tier: 1
+    kind: university-district
+    city: Johannesburg
+    region: Gauteng
+    country: ZA
+    world_region: Africa
+    anchors:
+      - {id: braamfontein, name: "Braamfontein", lat: -26.1930, lon: 28.0330}
+    institutions:
+      - {name: University of the Witwatersrand, type: university, wikidata: "", founded: "", founded_source: ""}
+
+  - id: nairobi-university-area
+    name: Nairobi university areas
+    tier: 1
+    kind: university-district
+    city: Nairobi
+    region: Nairobi
+    country: KE
+    world_region: Africa
+    anchors:
+      - {id: uon-main, name: "University of Nairobi, main campus", lat: -1.2795, lon: 36.8165}
+      - {id: kenyatta-university, name: "Kenyatta University, Kahawa", lat: -1.1815, lon: 36.9310}
+    institutions:
+      - {name: University of Nairobi, type: university, wikidata: "", founded: "", founded_source: ""}
+      - {name: Kenyatta University, type: university, wikidata: "", founded: "", founded_source: ""}
+
+  - id: lagos-university-area
+    name: Lagos – Akoka and Yaba
+    tier: 1
+    kind: university-district
+    city: Lagos
+    region: Lagos
+    country: NG
+    world_region: Africa
+    anchors:
+      - {id: unilag-akoka, name: "University of Lagos, Akoka", lat: 6.5160, lon: 3.3900}
+    institutions:
+      - {name: University of Lagos, type: university, wikidata: "", founded: "", founded_source: ""}

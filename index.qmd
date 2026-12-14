@@ -1,0 +1,46 @@
+---
+title: "Campus & City"
+subtitle: "How universities, colleges and coaching centres reshape the places around them"
+toc: false
+---
+
+A working research tool for a PhD-scale project on studentification, PG and hostel economies,
+coaching corridors, education cities and knowledge parks, campus–community relations and
+land-use change around higher-education institutions, in India and abroad. Global South cases
+come first; Global North cases are here for theory and contrast.
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+### [Atlas](atlas/index.qmd)
+Every study site on one map, with 500 m, 1 km and 2 km rings and a comparison table.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### [Case studies](cases/index.qmd)
+Deep pages for the Tier 1 sites, plus a page that lines them up on the same indicators.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### [Data catalogue](data-catalogue/index.qmd)
+What each dataset measures, its coverage, licence, access route and known problems.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### [Literature](literature/index.qmd)
+The library synced from Zotero, checked against OpenAlex and Crossref, with reading notes.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### [Theory map](theory/index.qmd) and [glossary](glossary/index.qmd)
+Frameworks and core terms, each with checked references.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### [Ideas](ideas/index.qmd), [field notes](fieldnotes/index.qmd) and [methods](methods/index.qmd)
+Research questions by status, anonymised field notes and survey and interview instruments.
+:::
+
+:::
+
+[How to edit from a tablet](about/editing.qmd) · [Sources and licences](about/sources.qmd) · [Build status and gaps](about/status.qmd)

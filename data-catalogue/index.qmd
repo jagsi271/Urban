@@ -1,0 +1,20 @@
+---
+title: "Data catalogue"
+listing:
+  contents:
+    - "*.md"
+    - "*.qmd"
+    - "!index.qmd"
+  type: table
+  fields: [title, publisher, geography, years, access]
+  field-display-names:
+    access: "Access"
+  sort: "title"
+  filter-ui: true
+  sort-ui: true
+---
+
+One page per dataset: what it measures, geography and years, licence, access route, known
+problems and which script uses it. **Access** is `open`, `registration`, `paid` or `restricted`.
+
+<span class="badge-phase">Phase 2</span> Dataset pages are added in phase 2.

@@ -1,0 +1,19 @@
+---
+title: "Theory map"
+listing:
+  contents:
+    - "*.md"
+    - "!index.qmd"
+  type: table
+  fields: [title, key_authors, review_status]
+  field-display-names:
+    key_authors: "Key authors"
+    review_status: "Review"
+  sort: "title"
+---
+
+One page per framework: studentification, anchor institutions, knowledge-based urban development,
+triple helix, gentrification and displacement, right to the city, coaching and shadow education.
+Each shows <span class="badge-review">needs my review</span> until you approve it.
+
+<span class="badge-phase">Phase 3</span>

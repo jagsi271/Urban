@@ -1,0 +1,15 @@
+---
+title: "Sources and licences"
+---
+
+| Source | Used for | Licence or terms |
+|---|---|---|
+| [OpenStreetMap](https://www.openstreetmap.org/copyright) | Base map; feature counts (phase 2) | © OpenStreetMap contributors, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/) |
+| [Leaflet](https://leafletjs.com) | Interactive map | BSD-2-Clause |
+| [Quarto](https://quarto.org) | Site builder | MIT |
+
+This table grows as datasets are added; each dataset's own page in the
+[data catalogue](../data-catalogue/index.qmd) gives its full licence and access terms.
+
+Site content (text written for this workspace) is © the author unless a page says otherwise.
+Quoted material belongs to its authors and is cited where used.

@@ -1,0 +1,49 @@
+---
+# Copy this file to cases/<site-id>.qmd. <site-id> must match an id in config/sites.yaml.
+title: "Site name"
+site_id: site-id
+tier: 1
+city: ""
+country: ""
+themes: []            # from config/taxonomy.yaml
+regions: []
+last_updated: 2026-12-14
+draft: false
+---
+
+::: {.callout-note appearance="simple"}
+Every fact on this page needs a source: a citation like `[@smith2019]` (key from the
+bibliography), a footnote, or a link. The quality check warns about fact lines without one.
+Leave a line as `- TODO` until you have a source.
+:::
+
+## Location and atlas metrics
+
+<!-- The atlas table for this site is filled in automatically from phase 2. -->
+
+## Institutions and founding dates
+
+| Institution | Type | Founded | Source |
+|---|---|---|---|
+| TODO | | | |
+
+## Timeline of urban change
+
+- TODO
+
+## Governance and regulation
+
+Zoning, PG and hostel rules, coaching regulations, enforcement.
+
+- TODO
+
+## Key literature
+
+- TODO
+
+## Open questions
+
+- 
+
+## My notes
+

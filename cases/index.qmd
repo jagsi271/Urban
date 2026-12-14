@@ -1,0 +1,22 @@
+---
+title: "Case studies"
+subtitle: "Tier 1 sites"
+listing:
+  contents:
+    - "*.qmd"
+    - "!index.qmd"
+  type: table
+  fields: [title, city, country, last_updated]
+  field-display-names:
+    last_updated: "Updated"
+  sort: "title"
+  filter-ui: true
+  sort-ui: true
+---
+
+Each Tier 1 site gets a page from the case-study template: location and atlas metrics,
+institution history, a timeline of urban change, governance and regulation, key literature,
+open questions and your notes. Facts appear only with a citation.
+
+<span class="badge-phase">Phase 4</span> The pages and the comparison page are built in phase 4.
+The full site list is in `config/sites.yaml`.

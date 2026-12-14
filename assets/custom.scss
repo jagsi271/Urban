@@ -1,0 +1,17 @@
+/*-- scss:defaults --*/
+$font-size-root: 17px;
+
+/*-- scss:rules --*/
+// Comfortable tap targets on a tablet
+.navbar .nav-link, .dropdown-item { padding-top: .55rem; padding-bottom: .55rem; }
+table { font-size: .92rem; }
+.badge-review { background: #b45309; color: #fff; border-radius: .3rem; padding: .1rem .45rem; font-size: .8rem; }
+.badge-unverified { background: #b91c1c; color: #fff; border-radius: .3rem; padding: .1rem .45rem; font-size: .8rem; }
+.badge-phase { background: #475569; color: #fff; border-radius: .3rem; padding: .1rem .45rem; font-size: .8rem; }
+#atlas-map { height: 62vh; min-height: 380px; border-radius: .5rem; }
+.atlas-filters { display: flex; flex-wrap: wrap; gap: .5rem; margin: .75rem 0; }
+.atlas-filters select, .atlas-filters input { padding: .35rem .5rem; border-radius: .35rem; border: 1px solid #94a3b8; min-width: 9rem; }
+table.sortable th { cursor: pointer; user-select: none; white-space: nowrap; }
+table.sortable th[aria-sort="ascending"]::after { content: " ▲"; }
+table.sortable th[aria-sort="descending"]::after { content: " ▼"; }
+.table-wrap { overflow-x: auto; }

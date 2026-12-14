@@ -1,0 +1,15 @@
+---
+title: "Methods kit"
+listing:
+  contents: ["**/*.md", "!index.qmd"]
+  type: table
+  fields: [title, kind, audience, language]
+  sort: "title"
+  filter-ui: true
+---
+
+Survey instruments for students, landlords and PG owners, shopkeepers, long-term residents and
+coaching staff; interview guides; consent forms in English and Hindi; observation checklists;
+and how-tos for buffer analysis, Overpass queries and GHSL/VIIRS change detection.
+
+<span class="badge-phase">Phase 6</span>

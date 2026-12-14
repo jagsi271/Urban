@@ -1,0 +1,15 @@
+---
+title: "Weekly radar"
+listing:
+  contents:
+    - "*.md"
+    - "!index.qmd"
+  type: default
+  sort: "date desc"
+  fields: [date, title, description]
+---
+
+Every Monday a GitHub Action searches OpenAlex for new work on the keywords in
+`config/radar.yaml` and writes a dated digest here, leaving out what's already in your Zotero library.
+
+<span class="badge-phase">Phase 3</span>

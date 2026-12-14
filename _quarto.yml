@@ -1,0 +1,81 @@
+project:
+  type: website
+  output-dir: _site
+  # Copy small derived data and config into the built site so maps and tables can load them.
+  resources:
+    - data/derived/**
+    - assets/*.js
+  # Folders starting with "_" (like _templates) are never rendered.
+  render:
+    - "**/*.qmd"
+    - "**/*.md"
+    - "!README.md"
+    - "!data/"
+
+website:
+  title: "Campus & City"
+  description: "A research workspace on universities, colleges, coaching centres and the urban areas around them."
+  # Pages with `draft: true` stay in the repo but are left out of the built site entirely.
+  draft-mode: gone
+  search:
+    location: navbar
+    type: overlay
+  page-navigation: true
+  back-to-top-navigation: true
+  reader-mode: false
+  navbar:
+    collapse-below: lg
+    left:
+      - text: Atlas
+        href: atlas/index.qmd
+      - text: Cases
+        href: cases/index.qmd
+      - text: Data
+        href: data-catalogue/index.qmd
+      - text: Literature
+        menu:
+          - text: Library
+            href: literature/index.qmd
+          - text: Weekly radar
+            href: radar/index.qmd
+          - text: Theory map
+            href: theory/index.qmd
+          - text: Glossary
+            href: glossary/index.qmd
+      - text: Work
+        menu:
+          - text: Idea log
+            href: ideas/index.qmd
+          - text: Field notes
+            href: fieldnotes/index.qmd
+          - text: Methods kit
+            href: methods/index.qmd
+    right:
+      - text: About
+        menu:
+          - text: How to edit
+            href: about/editing.qmd
+          - text: Sources and licences
+            href: about/sources.qmd
+          - text: Build status and gaps
+            href: about/status.qmd
+  page-footer:
+    left: "Research workspace. Data: © OpenStreetMap contributors (ODbL) and other sources listed under Sources and licences."
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, assets/custom.scss]
+      dark: [darkly, assets/custom.scss]
+    toc: true
+    toc-depth: 3
+    smooth-scroll: true
+    link-external-newwindow: true
+    anchor-sections: true
+    code-copy: true
+    grid:
+      body-width: 900px
+
+bibliography: references/references.bib
+link-citations: true

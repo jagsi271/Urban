@@ -1,0 +1,29 @@
+# Tags used across literature, cases, ideas and the theory map.
+# Add a value here before using it in a page's front-matter, so the quality check knows it.
+
+themes:
+  - studentification
+  - coaching-economy
+  - education-gentrification
+  - anchor-institutions
+  - town-gown
+  - education-cities-knowledge-parks
+  - student-housing
+  - international-branch-campuses
+  - land-use-change
+  - mobility-safety-gender
+  - methods
+
+regions:
+  - Delhi
+  - India
+  - South Asia
+  - East Asia
+  - Middle East
+  - Africa
+  - Europe
+  - North America
+  - Oceania
+
+idea_statuses: [open, exploring, parked, dropped]
+review_statuses: [needs my review, approved]

@@ -1,0 +1,47 @@
+---
+title: "Idea log"
+listing:
+  - id: ideas-open
+    contents: ["*.md", "!index.qmd"]
+    include: {status: open}
+    type: table
+    fields: [title, created, themes]
+    sort: "created desc"
+  - id: ideas-exploring
+    contents: ["*.md", "!index.qmd"]
+    include: {status: exploring}
+    type: table
+    fields: [title, created, themes]
+    sort: "created desc"
+  - id: ideas-parked
+    contents: ["*.md", "!index.qmd"]
+    include: {status: parked}
+    type: table
+    fields: [title, created, themes]
+    sort: "created desc"
+  - id: ideas-dropped
+    contents: ["*.md", "!index.qmd"]
+    include: {status: dropped}
+    type: table
+    fields: [title, created, themes]
+    sort: "created desc"
+---
+
+One file per research question or hunch. New ideas start as `draft: true`, so they stay in the
+repo and out of the site until you set `draft: false`.
+
+## Open
+::: {#ideas-open}
+:::
+
+## Exploring
+::: {#ideas-exploring}
+:::
+
+## Parked
+::: {#ideas-parked}
+:::
+
+## Dropped
+::: {#ideas-dropped}
+:::

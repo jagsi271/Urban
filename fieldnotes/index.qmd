@@ -1,0 +1,13 @@
+---
+title: "Field notes"
+listing:
+  contents: ["*.md", "!index.qmd"]
+  type: table
+  fields: [title, site_id, date, kind]
+  sort: "date desc"
+  filter-ui: true
+---
+
+Anonymised notes only: respondent IDs like `R-MN-014`, never names, phone numbers, emails or
+addresses. The quality check fails the build if it spots a phone number or email in this folder.
+Notes start as `draft: true`, so they stay out of the public site unless you change that.

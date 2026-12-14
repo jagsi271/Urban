@@ -1,0 +1,14 @@
+# Quarto build output
+/_site/
+/.quarto/
+*_files/
+# Large raw data: fetched by scripts, never committed
+/data/raw/*
+!/data/raw/README.md
+# Python / OS clutter
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+
+**/*.quarto_ipynb

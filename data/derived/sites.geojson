@@ -1,0 +1,1463 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.21,
+     28.688
+    ]
+   },
+   "properties": {
+    "site_id": "delhi-north-campus",
+    "site_name": "North Campus – Kamla Nagar – Hudson Lane",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Delhi",
+    "region": "Delhi",
+    "country": "IN",
+    "world_region": "Delhi",
+    "institutions": "University of Delhi (North Campus)",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "arts-faculty",
+    "anchor_name": "University of Delhi, Arts Faculty"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.204,
+     28.6815
+    ]
+   },
+   "properties": {
+    "site_id": "delhi-north-campus",
+    "site_name": "North Campus – Kamla Nagar – Hudson Lane",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Delhi",
+    "region": "Delhi",
+    "country": "IN",
+    "world_region": "Delhi",
+    "institutions": "University of Delhi (North Campus)",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "kamla-nagar",
+    "anchor_name": "Kamla Nagar market"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.204,
+     28.6955
+    ]
+   },
+   "properties": {
+    "site_id": "delhi-north-campus",
+    "site_name": "North Campus – Kamla Nagar – Hudson Lane",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Delhi",
+    "region": "Delhi",
+    "country": "IN",
+    "world_region": "Delhi",
+    "institutions": "University of Delhi (North Campus)",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "hudson-lane",
+    "anchor_name": "Hudson Lane"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.18,
+     28.5465
+    ]
+   },
+   "properties": {
+    "site_id": "delhi-munirka-ber-sarai",
+    "site_name": "Munirka – Ber Sarai – Katwaria Sarai",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Delhi",
+    "region": "Delhi",
+    "country": "IN",
+    "world_region": "Delhi",
+    "institutions": "Jawaharlal Nehru University; Indian Institute of Technology Delhi",
+    "institution_types": "institute, university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "ber-sarai",
+    "anchor_name": "Ber Sarai"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.1785,
+     28.5385
+    ]
+   },
+   "properties": {
+    "site_id": "delhi-munirka-ber-sarai",
+    "site_name": "Munirka – Ber Sarai – Katwaria Sarai",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Delhi",
+    "region": "Delhi",
+    "country": "IN",
+    "world_region": "Delhi",
+    "institutions": "Jawaharlal Nehru University; Indian Institute of Technology Delhi",
+    "institution_types": "institute, university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "katwaria-sarai",
+    "anchor_name": "Katwaria Sarai"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.172,
+     28.556
+    ]
+   },
+   "properties": {
+    "site_id": "delhi-munirka-ber-sarai",
+    "site_name": "Munirka – Ber Sarai – Katwaria Sarai",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Delhi",
+    "region": "Delhi",
+    "country": "IN",
+    "world_region": "Delhi",
+    "institutions": "Jawaharlal Nehru University; Indian Institute of Technology Delhi",
+    "institution_types": "institute, university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "munirka",
+    "anchor_name": "Munirka village"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.209,
+     28.706
+    ]
+   },
+   "properties": {
+    "site_id": "delhi-mukherjee-nagar",
+    "site_name": "Mukherjee Nagar",
+    "tier": 1,
+    "kind": "coaching-hub",
+    "city": "Delhi",
+    "region": "Delhi",
+    "country": "IN",
+    "world_region": "Delhi",
+    "institutions": "Civil-services coaching cluster",
+    "institution_types": "coaching",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "mukherjee-nagar",
+    "anchor_name": "Mukherjee Nagar"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.1855,
+     28.6415
+    ]
+   },
+   "properties": {
+    "site_id": "delhi-old-rajinder-nagar",
+    "site_name": "Old Rajinder Nagar",
+    "tier": 1,
+    "kind": "coaching-hub",
+    "city": "Delhi",
+    "region": "Delhi",
+    "country": "IN",
+    "world_region": "Delhi",
+    "institutions": "Civil-services coaching cluster",
+    "institution_types": "coaching",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "old-rajinder-nagar",
+    "anchor_name": "Old Rajinder Nagar"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.2775,
+     28.6305
+    ]
+   },
+   "properties": {
+    "site_id": "delhi-laxmi-nagar",
+    "site_name": "Laxmi Nagar",
+    "tier": 1,
+    "kind": "coaching-hub",
+    "city": "Delhi",
+    "region": "Delhi",
+    "country": "IN",
+    "world_region": "Delhi",
+    "institutions": "Commerce",
+    "institution_types": "coaching",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "laxmi-nagar",
+    "anchor_name": "Laxmi Nagar"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.49,
+     28.462
+    ]
+   },
+   "properties": {
+    "site_id": "greater-noida-knowledge-park",
+    "site_name": "Noida and Greater Noida Knowledge Park",
+    "tier": 1,
+    "kind": "knowledge-park",
+    "city": "Greater Noida",
+    "region": "Uttar Pradesh",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "",
+    "institution_types": "",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "knowledge-park-2",
+    "anchor_name": "Knowledge Park II, Greater Noida"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.372,
+     28.627
+    ]
+   },
+   "properties": {
+    "site_id": "greater-noida-knowledge-park",
+    "site_name": "Noida and Greater Noida Knowledge Park",
+    "tier": 1,
+    "kind": "knowledge-park",
+    "city": "Greater Noida",
+    "region": "Uttar Pradesh",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "",
+    "institution_types": "",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "noida-sector-62",
+    "anchor_name": "Noida Sector 62 institutional area"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.102,
+     28.946
+    ]
+   },
+   "properties": {
+    "site_id": "sonipat-education-city",
+    "site_name": "Sonipat Education City",
+    "tier": 1,
+    "kind": "education-city",
+    "city": "Sonipat",
+    "region": "Haryana",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "Ashoka University; O.P. Jindal Global University",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "rai-education-city",
+    "anchor_name": "Rajiv Gandhi Education City, Rai"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.026,
+     28.459
+    ]
+   },
+   "properties": {
+    "site_id": "gurugram-education-belt",
+    "site_name": "Gurugram education belt",
+    "tier": 1,
+    "kind": "education-city",
+    "city": "Gurugram",
+    "region": "Haryana",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "",
+    "institution_types": "",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "gurugram-placeholder",
+    "anchor_name": "Gurugram (area still to be defined)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.549,
+     23.0395
+    ]
+   },
+   "properties": {
+    "site_id": "ahmedabad-cept-iima",
+    "site_name": "Ahmedabad – CEPT, IIM-A and Gujarat University area",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Ahmedabad",
+    "region": "Gujarat",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "CEPT University; Indian Institute of Management Ahmedabad; Gujarat University",
+    "institution_types": "institute, university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "cept",
+    "anchor_name": "CEPT University"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.5355,
+     23.0315
+    ]
+   },
+   "properties": {
+    "site_id": "ahmedabad-cept-iima",
+    "site_name": "Ahmedabad – CEPT, IIM-A and Gujarat University area",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Ahmedabad",
+    "region": "Gujarat",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "CEPT University; Indian Institute of Management Ahmedabad; Gujarat University",
+    "institution_types": "institute, university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "iim-a",
+    "anchor_name": "IIM Ahmedabad (old campus)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.545,
+     23.0365
+    ]
+   },
+   "properties": {
+    "site_id": "ahmedabad-cept-iima",
+    "site_name": "Ahmedabad – CEPT, IIM-A and Gujarat University area",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Ahmedabad",
+    "region": "Gujarat",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "CEPT University; Indian Institute of Management Ahmedabad; Gujarat University",
+    "institution_types": "institute, university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "gujarat-university",
+    "anchor_name": "Gujarat University"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.684,
+     23.2115
+    ]
+   },
+   "properties": {
+    "site_id": "gandhinagar-education-cluster",
+    "site_name": "Gandhinagar education cluster",
+    "tier": 1,
+    "kind": "education-city",
+    "city": "Gandhinagar",
+    "region": "Gujarat",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "Indian Institute of Technology Gandhinagar; Pandit Deendayal Energy University",
+    "institution_types": "institute, university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "iit-gandhinagar",
+    "anchor_name": "IIT Gandhinagar, Palaj"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.665,
+     23.157
+    ]
+   },
+   "properties": {
+    "site_id": "gandhinagar-education-cluster",
+    "site_name": "Gandhinagar education cluster",
+    "tier": 1,
+    "kind": "education-city",
+    "city": "Gandhinagar",
+    "region": "Gujarat",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "Indian Institute of Technology Gandhinagar; Pandit Deendayal Energy University",
+    "institution_types": "institute, university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "pdeu",
+    "anchor_name": "Pandit Deendayal Energy University"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.84,
+     25.145
+    ]
+   },
+   "properties": {
+    "site_id": "kota-coaching",
+    "site_name": "Kota coaching hub",
+    "tier": 1,
+    "kind": "coaching-hub",
+    "city": "Kota",
+    "region": "Rajasthan",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "Engineering and medical entrance coaching cluster",
+    "institution_types": "coaching",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "talwandi",
+    "anchor_name": "Talwandi"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.855,
+     25.215
+    ]
+   },
+   "properties": {
+    "site_id": "kota-coaching",
+    "site_name": "Kota coaching hub",
+    "tier": 1,
+    "kind": "coaching-hub",
+    "city": "Kota",
+    "region": "Rajasthan",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "Engineering and medical entrance coaching cluster",
+    "institution_types": "coaching",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "landmark-city",
+    "anchor_name": "Landmark City, Kunhari"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8075,
+     18.5075
+    ]
+   },
+   "properties": {
+    "site_id": "pune-kothrud-university",
+    "site_name": "Pune – Kothrud and university area",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Pune",
+    "region": "Maharashtra",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "Savitribai Phule Pune University",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "kothrud",
+    "anchor_name": "Kothrud"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.825,
+     18.5525
+    ]
+   },
+   "properties": {
+    "site_id": "pune-kothrud-university",
+    "site_name": "Pune – Kothrud and university area",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Pune",
+    "region": "Maharashtra",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "Savitribai Phule Pune University",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "sppu",
+    "anchor_name": "Savitribai Phule Pune University"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.567,
+     13.022
+    ]
+   },
+   "properties": {
+    "site_id": "bengaluru",
+    "site_name": "Bengaluru (focus area to be chosen)",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Bengaluru",
+    "region": "Karnataka",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "Indian Institute of Science; Bangalore University",
+    "institution_types": "institute, university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "iisc",
+    "anchor_name": "Indian Institute of Science"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.502,
+     12.949
+    ]
+   },
+   "properties": {
+    "site_id": "bengaluru",
+    "site_name": "Bengaluru (focus area to be chosen)",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Bengaluru",
+    "region": "Karnataka",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "Indian Institute of Science; Bangalore University",
+    "institution_types": "institute, university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "jnanabharathi",
+    "anchor_name": "Bangalore University, Jnanabharathi"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.3265,
+     17.4565
+    ]
+   },
+   "properties": {
+    "site_id": "hyderabad-gachibowli",
+    "site_name": "Hyderabad – Gachibowli university belt",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Hyderabad",
+    "region": "Telangana",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "University of Hyderabad; International Institute of Information Technology Hyderabad",
+    "institution_types": "institute, university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "uoh",
+    "anchor_name": "University of Hyderabad"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.349,
+     17.4455
+    ]
+   },
+   "properties": {
+    "site_id": "hyderabad-gachibowli",
+    "site_name": "Hyderabad – Gachibowli university belt",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Hyderabad",
+    "region": "Telangana",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "University of Hyderabad; International Institute of Information Technology Hyderabad",
+    "institution_types": "institute, university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "iiit-h",
+    "anchor_name": "IIIT Hyderabad"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.859,
+     25.4625
+    ]
+   },
+   "properties": {
+    "site_id": "prayagraj-coaching",
+    "site_name": "Prayagraj coaching areas",
+    "tier": 1,
+    "kind": "coaching-hub",
+    "city": "Prayagraj",
+    "region": "Uttar Pradesh",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "University of Allahabad",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "allahabad-university-katra",
+    "anchor_name": "University of Allahabad – Katra"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.16,
+     25.62
+    ]
+   },
+   "properties": {
+    "site_id": "patna-coaching",
+    "site_name": "Patna coaching areas",
+    "tier": 1,
+    "kind": "coaching-hub",
+    "city": "Patna",
+    "region": "Bihar",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "Patna University",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "ashok-rajpath",
+    "anchor_name": "Patna University – Ashok Rajpath"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.867,
+     22.693
+    ]
+   },
+   "properties": {
+    "site_id": "indore-coaching",
+    "site_name": "Indore coaching hub",
+    "tier": 1,
+    "kind": "coaching-hub",
+    "city": "Indore",
+    "region": "Madhya Pradesh",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "",
+    "institution_types": "",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "bhawarkua",
+    "anchor_name": "Bhawarkua"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.793,
+     13.3525
+    ]
+   },
+   "properties": {
+    "site_id": "manipal",
+    "site_name": "Manipal",
+    "tier": 1,
+    "kind": "college-town",
+    "city": "Manipal",
+    "region": "Karnataka",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "Manipal Academy of Higher Education",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "mahe",
+    "anchor_name": "Manipal Academy of Higher Education"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.156,
+     12.969
+    ]
+   },
+   "properties": {
+    "site_id": "vellore",
+    "site_name": "Vellore",
+    "tier": 1,
+    "kind": "college-town",
+    "city": "Vellore",
+    "region": "Tamil Nadu",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "Vellore Institute of Technology; Christian Medical College Vellore",
+    "institution_types": "college, university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "vit",
+    "anchor_name": "VIT, Katpadi"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.135,
+     12.925
+    ]
+   },
+   "properties": {
+    "site_id": "vellore",
+    "site_name": "Vellore",
+    "tier": 1,
+    "kind": "college-town",
+    "city": "Vellore",
+    "region": "Tamil Nadu",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "Vellore Institute of Technology; Christian Medical College Vellore",
+    "institution_types": "college, university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "cmc",
+    "anchor_name": "Christian Medical College"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.3105,
+     22.315
+    ]
+   },
+   "properties": {
+    "site_id": "kharagpur",
+    "site_name": "Kharagpur",
+    "tier": 1,
+    "kind": "college-town",
+    "city": "Kharagpur",
+    "region": "West Bengal",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "Indian Institute of Technology Kharagpur",
+    "institution_types": "institute",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "iit-kgp",
+    "anchor_name": "IIT Kharagpur"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.587,
+     28.364
+    ]
+   },
+   "properties": {
+    "site_id": "pilani",
+    "site_name": "Pilani",
+    "tier": 1,
+    "kind": "college-town",
+    "city": "Pilani",
+    "region": "Rajasthan",
+    "country": "IN",
+    "world_region": "India",
+    "institutions": "Birla Institute of Technology and Science Pilani",
+    "institution_types": "institute",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "bits",
+    "anchor_name": "BITS Pilani"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.577,
+     53.82
+    ]
+   },
+   "properties": {
+    "site_id": "leeds-headingley",
+    "site_name": "Leeds – Headingley",
+    "tier": 1,
+    "kind": "student-housing-market",
+    "city": "Leeds",
+    "region": "England",
+    "country": "GB",
+    "world_region": "Europe",
+    "institutions": "University of Leeds; Leeds Beckett University",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "headingley",
+    "anchor_name": "Headingley"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.193,
+     39.9525
+    ]
+   },
+   "properties": {
+    "site_id": "philadelphia-university-city",
+    "site_name": "Philadelphia – University City",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Philadelphia",
+    "region": "Pennsylvania",
+    "country": "US",
+    "world_region": "North America",
+    "institutions": "University of Pennsylvania; Drexel University",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "university-city",
+    "anchor_name": "University City"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.259,
+     37.869
+    ]
+   },
+   "properties": {
+    "site_id": "berkeley",
+    "site_name": "Berkeley",
+    "tier": 1,
+    "kind": "college-town",
+    "city": "Berkeley",
+    "region": "California",
+    "country": "US",
+    "world_region": "North America",
+    "institutions": "University of California Berkeley",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "uc-berkeley",
+    "anchor_name": "UC Berkeley – Southside"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.738,
+     42.278
+    ]
+   },
+   "properties": {
+    "site_id": "ann-arbor",
+    "site_name": "Ann Arbor",
+    "tier": 1,
+    "kind": "college-town",
+    "city": "Ann Arbor",
+    "region": "Michigan",
+    "country": "US",
+    "world_region": "North America",
+    "institutions": "University of Michigan",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "umich-central",
+    "anchor_name": "University of Michigan, Central Campus"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.2545,
+     51.755
+    ]
+   },
+   "properties": {
+    "site_id": "oxford-cambridge",
+    "site_name": "Oxford and Cambridge",
+    "tier": 1,
+    "kind": "college-town",
+    "city": "Oxford; Cambridge",
+    "region": "England",
+    "country": "GB",
+    "world_region": "Europe",
+    "institutions": "University of Oxford; University of Cambridge",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "oxford",
+    "anchor_name": "Oxford city centre"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.118,
+     52.2045
+    ]
+   },
+   "properties": {
+    "site_id": "oxford-cambridge",
+    "site_name": "Oxford and Cambridge",
+    "tier": 1,
+    "kind": "college-town",
+    "city": "Oxford; Cambridge",
+    "region": "England",
+    "country": "GB",
+    "world_region": "Europe",
+    "institutions": "University of Oxford; University of Cambridge",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "cambridge",
+    "anchor_name": "Cambridge city centre"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.937,
+     37.556
+    ]
+   },
+   "properties": {
+    "site_id": "seoul-sinchon",
+    "site_name": "Seoul – Sinchon",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Seoul",
+    "region": "Seoul",
+    "country": "KR",
+    "world_region": "East Asia",
+    "institutions": "Yonsei University; Sogang University; Ewha Womans University",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "sinchon",
+    "anchor_name": "Sinchon"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.9425,
+     37.5135
+    ]
+   },
+   "properties": {
+    "site_id": "seoul-noryangjin",
+    "site_name": "Seoul – Noryangjin exam-prep district",
+    "tier": 1,
+    "kind": "exam-prep-district",
+    "city": "Seoul",
+    "region": "Seoul",
+    "country": "KR",
+    "world_region": "East Asia",
+    "institutions": "Civil-service exam cram schools (hagwon)",
+    "institution_types": "coaching",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "noryangjin",
+    "anchor_name": "Noryangjin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.39,
+     23.06
+    ]
+   },
+   "properties": {
+    "site_id": "guangzhou-hemc",
+    "site_name": "Guangzhou Higher Education Mega Centre",
+    "tier": 1,
+    "kind": "education-city",
+    "city": "Guangzhou",
+    "region": "Guangdong",
+    "country": "CN",
+    "world_region": "East Asia",
+    "institutions": "",
+    "institution_types": "",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "xiaoguwei",
+    "anchor_name": "Xiaoguwei island"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.21,
+     31.05
+    ]
+   },
+   "properties": {
+    "site_id": "shanghai-songjiang",
+    "site_name": "Shanghai – Songjiang University Town",
+    "tier": 1,
+    "kind": "education-city",
+    "city": "Shanghai",
+    "region": "Shanghai",
+    "country": "CN",
+    "world_region": "East Asia",
+    "institutions": "",
+    "institution_types": "",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "songjiang-university-town",
+    "anchor_name": "Songjiang University Town"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.44,
+     25.315
+    ]
+   },
+   "properties": {
+    "site_id": "doha-education-city",
+    "site_name": "Doha – Education City",
+    "tier": 1,
+    "kind": "branch-campus-zone",
+    "city": "Doha",
+    "region": "Al Rayyan",
+    "country": "QA",
+    "world_region": "Middle East",
+    "institutions": "",
+    "institution_types": "",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "education-city",
+    "anchor_name": "Education City"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.163,
+     25.1
+    ]
+   },
+   "properties": {
+    "site_id": "dubai-knowledge-park",
+    "site_name": "Dubai – Knowledge Park and international branch campuses",
+    "tier": 1,
+    "kind": "branch-campus-zone",
+    "city": "Dubai",
+    "region": "Dubai",
+    "country": "AE",
+    "world_region": "Middle East",
+    "institutions": "",
+    "institution_types": "",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "knowledge-park",
+    "anchor_name": "Dubai Knowledge Park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.42,
+     25.13
+    ]
+   },
+   "properties": {
+    "site_id": "dubai-knowledge-park",
+    "site_name": "Dubai – Knowledge Park and international branch campuses",
+    "tier": 1,
+    "kind": "branch-campus-zone",
+    "city": "Dubai",
+    "region": "Dubai",
+    "country": "AE",
+    "world_region": "Middle East",
+    "institutions": "",
+    "institution_types": "",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "academic-city",
+    "anchor_name": "Dubai International Academic City"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.963,
+     -37.803
+    ]
+   },
+   "properties": {
+    "site_id": "melbourne-pbsa",
+    "site_name": "Melbourne – purpose-built student accommodation",
+    "tier": 1,
+    "kind": "student-housing-market",
+    "city": "Melbourne",
+    "region": "Victoria",
+    "country": "AU",
+    "world_region": "Oceania",
+    "institutions": "University of Melbourne; RMIT University",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "carlton-cbd-north",
+    "anchor_name": "Carlton – CBD north"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.19,
+     -33.889
+    ]
+   },
+   "properties": {
+    "site_id": "sydney-pbsa",
+    "site_name": "Sydney – purpose-built student accommodation",
+    "tier": 1,
+    "kind": "student-housing-market",
+    "city": "Sydney",
+    "region": "New South Wales",
+    "country": "AU",
+    "world_region": "Oceania",
+    "institutions": "University of Sydney; UNSW Sydney",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "camperdown",
+    "anchor_name": "Camperdown – Redfern"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.231,
+     -33.917
+    ]
+   },
+   "properties": {
+    "site_id": "sydney-pbsa",
+    "site_name": "Sydney – purpose-built student accommodation",
+    "tier": 1,
+    "kind": "student-housing-market",
+    "city": "Sydney",
+    "region": "New South Wales",
+    "country": "AU",
+    "world_region": "Oceania",
+    "institutions": "University of Sydney; UNSW Sydney",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "kensington",
+    "anchor_name": "Kensington"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.033,
+     -26.193
+    ]
+   },
+   "properties": {
+    "site_id": "johannesburg-braamfontein",
+    "site_name": "Johannesburg – Braamfontein",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Johannesburg",
+    "region": "Gauteng",
+    "country": "ZA",
+    "world_region": "Africa",
+    "institutions": "University of the Witwatersrand",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "braamfontein",
+    "anchor_name": "Braamfontein"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.8165,
+     -1.2795
+    ]
+   },
+   "properties": {
+    "site_id": "nairobi-university-area",
+    "site_name": "Nairobi university areas",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Nairobi",
+    "region": "Nairobi",
+    "country": "KE",
+    "world_region": "Africa",
+    "institutions": "University of Nairobi; Kenyatta University",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "uon-main",
+    "anchor_name": "University of Nairobi, main campus"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.931,
+     -1.1815
+    ]
+   },
+   "properties": {
+    "site_id": "nairobi-university-area",
+    "site_name": "Nairobi university areas",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Nairobi",
+    "region": "Nairobi",
+    "country": "KE",
+    "world_region": "Africa",
+    "institutions": "University of Nairobi; Kenyatta University",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "kenyatta-university",
+    "anchor_name": "Kenyatta University, Kahawa"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.39,
+     6.516
+    ]
+   },
+   "properties": {
+    "site_id": "lagos-university-area",
+    "site_name": "Lagos – Akoka and Yaba",
+    "tier": 1,
+    "kind": "university-district",
+    "city": "Lagos",
+    "region": "Lagos",
+    "country": "NG",
+    "world_region": "Africa",
+    "institutions": "University of Lagos",
+    "institution_types": "university",
+    "earliest_founded": "",
+    "coords_checked": false,
+    "case_page": "",
+    "anchor_id": "unilag-akoka",
+    "anchor_name": "University of Lagos, Akoka"
+   }
+  }
+ ]
+}

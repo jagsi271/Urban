@@ -1,0 +1,15 @@
+# Weekly radar (phase 3): OpenAlex search terms run every Monday.
+# Edit freely; one line per search. Quotes make a phrase search.
+keywords:
+  - studentification
+  - '"student housing"'
+  - '"purpose-built student accommodation"'
+  - '"coaching centre" OR "coaching center"'
+  - '"shadow education"'
+  - '"town and gown" OR "town-gown"'
+  - '"anchor institution"'
+  - '"education city" OR "knowledge park" OR "university town"'
+  - '"international branch campus"'
+  - '"university" AND "gentrification"'
+since_days: 7
+max_per_keyword: 25

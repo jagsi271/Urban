@@ -1,0 +1,39 @@
+# Atlas settings. Used by the scripts in scripts/ from phase 2 on.
+
+# Ring sizes in metres around every anchor point in config/sites.yaml
+buffers_m: [500, 1000, 2000]
+
+# Tier 2 coverage. Adding a country is a config change: add its ISO code here.
+tier2:
+  aishe_india: true            # all geocodable Indian HEIs from the AISHE list
+  wikidata_countries: [IN]     # universities with coordinates on Wikidata
+  include_tier1_cities: true   # plus every city that has a Tier 1 site
+
+# OpenStreetMap feature groups counted inside each ring (Overpass tag filters).
+osm_categories:
+  student_housing:
+    label: PGs, hostels and student housing
+    filters:
+      - 'tourism=hostel'
+      - 'building=dormitory'
+      - 'amenity=dormitory'
+      - 'residential=student_accommodation'
+      - 'name~"(?i)\\bPG\\b|paying guest|girls hostel|boys hostel"'
+  eateries:
+    label: Eateries and cafés
+    filters: ['amenity=restaurant', 'amenity=cafe', 'amenity=fast_food', 'amenity=food_court']
+  stationery_photocopy:
+    label: Stationery and photocopy shops
+    filters: ['shop=stationery', 'shop=copyshop', 'craft=printer']
+  libraries_reading_rooms:
+    label: Libraries and reading rooms
+    filters: ['amenity=library', 'name~"(?i)reading room|self study|library"']
+  coaching:
+    label: Coaching centres
+    filters: ['amenity=prep_school', 'amenity=training', 'name~"(?i)coaching|academy|classes|institute|IAS|NEET|JEE"']
+  transit_stops:
+    label: Transit stops
+    filters: ['highway=bus_stop', 'railway=station', 'station=subway', 'public_transport=platform']
+  landuse:
+    label: Residential vs commercial land use (area share)
+    filters: ['landuse=residential', 'landuse=commercial', 'landuse=retail']
