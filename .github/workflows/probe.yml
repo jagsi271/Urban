@@ -6,8 +6,11 @@ jobs:
     timeout-minutes: 10
     steps:
       - run: |
-          for u in asia/china/guangdong asia/china/shanghai australia-oceania/australia/victoria australia-oceania/australia/new-south-wales asia/gcc-states africa/kenya; do
-            curl -sI "https://download.geofabrik.de/$u-latest.osm.pbf" | grep -iE "^HTTP|content-length" | tr '\n' ' '; echo " $u"; done
-          curl -sL https://download.geofabrik.de/index-v1-nogeom.json -o idx.json
-          python3 -c "import json;d=json.load(open('idx.json'));print([f['properties']['id'] for f in d['features'] if f['properties'].get('parent') in ('china','australia')])"
-          time curl -s -o /dev/null -r 0-52428799 https://download.geofabrik.de/asia/gcc-states-latest.osm.pbf -w "50MB %{time_total}s %{speed_download}\n"
+          for u in asia/china/guangdong asia/china/shanghai asia/gcc-states asia/south-korea; do
+            curl -sI "https://download.geofabrik.de/$u-latest.osm.pbf" | grep -iE "^HTTP|^location|content-length" | tr '\r\n' '  '; echo " $u"; done
+          python3 -c "
+          import urllib.request
+          try:
+              r=urllib.request.urlopen('https://download.geofabrik.de/asia/china/shanghai-latest.osm.pbf',timeout=60); print('py ok',r.geturl(),r.headers.get('Content-Length'))
+          except Exception as e: print('py err',e)
+          "
