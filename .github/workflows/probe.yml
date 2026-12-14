@@ -3,12 +3,11 @@ on: push
 jobs:
   p:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
     steps:
       - run: |
-          U=https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2000_GLOBE_R2023A_4326_3ss/V1-0/tiles/GHS_BUILT_S_E2000_GLOBE_R2023A_4326_3ss_V1_0_R7_C26.zip
-          curl -sS -o t.zip -w "ghsl %{http_code} %{size_download} bytes %{time_total}s\n" "$U" || true
-          curl -sSL -o n.json "https://api.figshare.com/v2/articles/9828827" -w "fig %{http_code} %{time_total}\n"
-          python3 -c "import json;d=json.load(open('n.json'));print('licence',d.get('license'));f=[x for x in d['files'] if '2020' in x['name']][0];print(f['name'],f['size'],f['download_url'])" > f.txt; cat f.txt
-          URL=$(tail -1 f.txt | awk '{print $3}')
-          curl -sSL -o n.tif -w "ntl %{http_code} %{size_download} %{time_total}s\n" "$URL"
+          for u in asia/china/guangdong asia/china/shanghai australia-oceania/australia/victoria australia-oceania/australia/new-south-wales asia/gcc-states africa/kenya; do
+            curl -sI "https://download.geofabrik.de/$u-latest.osm.pbf" | grep -iE "^HTTP|content-length" | tr '\n' ' '; echo " $u"; done
+          curl -sL https://download.geofabrik.de/index-v1-nogeom.json -o idx.json
+          python3 -c "import json;d=json.load(open('idx.json'));print([f['properties']['id'] for f in d['features'] if f['properties'].get('parent') in ('china','australia')])"
+          time curl -s -o /dev/null -r 0-52428799 https://download.geofabrik.de/asia/gcc-states-latest.osm.pbf -w "50MB %{time_total}s %{speed_download}\n"
