@@ -109,4 +109,11 @@ of each phase.
 
 ## Not working yet
 
-- Nothing known.
+- **Wikidata is slow for Tier 2 reruns.** Its query service was limiting every client to about one
+  query a minute on 14 December 2026, so the Tier 2 step can run up to its two-hour limit. When it
+  times out, the old lists stay and the OpenStreetMap counts still save.
+- **Geofabrik sometimes refuses a download.** On the night of 14 December 2026 the Australia
+  rerun was refused (the earlier Australia counts from the same night are kept). Rerun the Atlas
+  data Action with `AU` later; that also runs the new name searches for Carlton and Camperdown.
+- **Two probe branches** (`probe/phase2`, `probe/phase5`) were used to test network access from
+  GitHub's machines. They can be deleted from the Branches page; nothing uses them.
