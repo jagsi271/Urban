@@ -22,7 +22,7 @@ Each shows <span class="badge-review">needs my review</span> until you approve i
 that the framework pages discuss, to help decide which lens fits which site.
 
 ```{mermaid}
-flowchart LR
+flowchart TD
   KBUD["Knowledge-based urban development"] -->|plans campuses and hubs| AI["Anchor institutions"]
   TH["Triple helix"] -->|university-industry-state links| KBUD
   AI -->|land and investment| G["Gentrification and displacement"]

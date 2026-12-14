@@ -71,7 +71,7 @@
     render();
     const ss = $("seed-status");
     ss.innerHTML = seed && seed.verified
-      ? `<strong>${seed.verified} works</strong> passed the check out of ${seed.candidates} candidates (checked ${esc(when(seed.checked))}).`
+      ? `<strong>${seed.verified} works</strong> passed the check out of ${seed.candidates} candidates (checked ${esc(seed.checked)}).`
       : "The seed list has not been built yet.";
   });
 })();

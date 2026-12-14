@@ -51,7 +51,8 @@ of each phase.
   left out and listed in `data/derived/seed_check.csv`, mostly books and reports with no DOI
   record (for example Lees, Slater and Wyly's *Gentrification*, Castells and Hall's *Technopoles*,
   Etzkowitz's *The Triple Helix*). A match is automatic: the matched title is shown next to the
-  candidate title in that file, worth a glance before you rely on an entry.
+  candidate title in that file, worth a glance before you rely on an entry. Author names come from
+  those records as they are, so a few look odd (for example a UNESCO policy forum listed as an author).
 - **Weekly radar:** uses OpenAlex's free allowance without a key. It keeps only works whose title
   or abstract holds the search terms, and shows them unread and unchecked, so some entries are off
   topic. A search that fails on the day is noted in that week's digest.

@@ -51,9 +51,9 @@ and its details come from there, not from a hand-typed list.
 - [seed-list.bib](seed/seed-list.bib): BibTeX, for LaTeX or Zotero
 
 **To import it into Zotero:** download `seed-list.ris`, then in Zotero choose **File → Import…**,
-pick the file and tick "Place imported collections and items into new collection". On the tablet, open
-zotero.org, sign in, and use **Import** under the library menu if your Zotero version offers it, or
-import on a computer. The candidates and their check results are in `config/seed_candidates.yaml` and
+pick the file and tick "Place imported collections and items into new collection". Importing a file
+needs the Zotero desktop app, so do this step on a computer; the items then sync to Zotero on the tablet.
+The candidates and their check results are in `config/seed_candidates.yaml` and
 `data/derived/seed_check.csv`.
 
 ## Reading notes

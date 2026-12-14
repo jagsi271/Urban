@@ -124,8 +124,8 @@ The site is public, so the Library page shows whatever the sync copies. To limit
 the Literature workflow checks each one against OpenAlex and Crossref and writes
 `literature/seed/seed-list.ris` and `.bib` from the matched records, plus
 `data/derived/seed_check.csv` showing what matched and what didn't. To re-check everything, run
-**Literature** with "Re-check the whole seed list" ticked. Import the `.ris` file into Zotero with
-**File → Import**.
+**Literature** with "Re-check the whole seed list" ticked. Import the `.ris` file with the Zotero desktop app,
+**File → Import**; the items then sync to your other devices.
 
 ### Reading notes
 
