@@ -118,8 +118,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.1785,
-     28.5385
+     77.18628,
+     28.54189
     ]
    },
    "properties": {
@@ -134,11 +134,11 @@
     "institutions": "Jawaharlal Nehru University; Indian Institute of Technology Delhi",
     "institution_types": "institute, university",
     "earliest_founded": "",
-    "coords_checked": false,
+    "coords_checked": true,
     "case_page": "",
     "anchor_id": "katwaria-sarai",
     "anchor_name": "Katwaria Sarai",
-    "coords_source": ""
+    "coords_source": "OpenStreetMap node/325491415 (Katwaria Sarai, place=neighbourhood), moved 848 m, 2026-12-14"
    }
   },
   {
@@ -202,8 +202,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.1855,
-     28.6415
+     77.18341,
+     28.63973
     ]
    },
    "properties": {
@@ -218,11 +218,11 @@
     "institutions": "Civil-services coaching cluster",
     "institution_types": "coaching",
     "earliest_founded": "",
-    "coords_checked": false,
+    "coords_checked": true,
     "case_page": "",
     "anchor_id": "old-rajinder-nagar",
     "anchor_name": "Old Rajinder Nagar",
-    "coords_source": ""
+    "coords_source": "OpenStreetMap node/2715305647 (Rajendra Nagar, place=suburb), moved 283 m, 2026-12-14"
    }
   },
   {
@@ -302,11 +302,11 @@
     "institutions": "",
     "institution_types": "",
     "earliest_founded": "",
-    "coords_checked": false,
+    "coords_checked": true,
     "case_page": "",
     "anchor_id": "noida-sector-62",
     "anchor_name": "Noida Sector 62 institutional area",
-    "coords_source": ""
+    "coords_source": "Hand point within about 270 m of an OpenStreetMap feature named Sector 62 (node/5769516273), 2026-12-14"
    }
   },
   {
@@ -414,11 +414,11 @@
     "institutions": "CEPT University; Indian Institute of Management Ahmedabad; Gujarat University",
     "institution_types": "institute, university",
     "earliest_founded": "",
-    "coords_checked": false,
+    "coords_checked": true,
     "case_page": "",
     "anchor_id": "iim-a",
     "anchor_name": "IIM Ahmedabad (old campus)",
-    "coords_source": ""
+    "coords_source": "Hand point within about 400 m of the centre of the IIM Ahmedabad grounds in OpenStreetMap (relation/16135047), 2026-12-14"
    }
   },
   {
@@ -526,11 +526,11 @@
     "institutions": "Engineering and medical entrance coaching cluster",
     "institution_types": "coaching",
     "earliest_founded": "",
-    "coords_checked": false,
+    "coords_checked": true,
     "case_page": "",
     "anchor_id": "talwandi",
     "anchor_name": "Talwandi",
-    "coords_source": ""
+    "coords_source": "Hand point within about 440 m of a mapped feature named after Talwandi (node/7271430302), 2026-12-14"
    }
   },
   {
@@ -722,11 +722,11 @@
     "institutions": "University of Hyderabad; International Institute of Information Technology Hyderabad",
     "institution_types": "institute, university",
     "earliest_founded": "",
-    "coords_checked": false,
+    "coords_checked": true,
     "case_page": "",
     "anchor_id": "iiit-h",
     "anchor_name": "IIIT Hyderabad",
-    "coords_source": ""
+    "coords_source": "Hand point within about 70 m of the IIIT Hyderabad grounds in OpenStreetMap (way/31355320), 2026-12-14"
    }
   },
   {
@@ -750,11 +750,11 @@
     "institutions": "University of Allahabad",
     "institution_types": "university",
     "earliest_founded": "",
-    "coords_checked": false,
+    "coords_checked": true,
     "case_page": "",
     "anchor_id": "allahabad-university-katra",
     "anchor_name": "University of Allahabad – Katra",
-    "coords_source": ""
+    "coords_source": "Hand point within about 300 m of the University of Allahabad in OpenStreetMap (node/11694516272), 2026-12-14"
    }
   },
   {
@@ -806,11 +806,11 @@
     "institutions": "",
     "institution_types": "",
     "earliest_founded": "",
-    "coords_checked": false,
+    "coords_checked": true,
     "case_page": "",
     "anchor_id": "bhawarkua",
     "anchor_name": "Bhawarkua",
-    "coords_source": ""
+    "coords_source": "Hand point within about 80 m of Bhanwarkuan Square in OpenStreetMap (node/6051053901), 2026-12-14"
    }
   },
   {
@@ -946,11 +946,11 @@
     "institutions": "Birla Institute of Technology and Science Pilani",
     "institution_types": "institute",
     "earliest_founded": "",
-    "coords_checked": false,
+    "coords_checked": true,
     "case_page": "",
     "anchor_id": "bits",
     "anchor_name": "BITS Pilani",
-    "coords_source": ""
+    "coords_source": "Hand point within about 270 m of the BITS Pilani library in OpenStreetMap (way/360851311), 2026-12-14"
    }
   },
   {

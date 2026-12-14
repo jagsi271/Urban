@@ -56,7 +56,7 @@ sites:
     world_region: Delhi
     anchors:
       - {id: ber-sarai, name: "Ber Sarai", lat: 28.5465, lon: 77.1800, coords_checked: true, coords_source: "Hand point within about 220 m of the Ber Sarai residential area in OpenStreetMap (relation/3892888), 2026-12-14"}
-      - {id: katwaria-sarai, name: "Katwaria Sarai", lat: 28.5385, lon: 77.1785, osm_name: "Katwaria Sarai"}
+      - {id: katwaria-sarai, name: "Katwaria Sarai", lat: 28.54189, lon: 77.18628, coords_checked: true, coords_source: "OpenStreetMap node/325491415 (Katwaria Sarai, place=neighbourhood), moved 848 m, 2026-12-14"}
       - {id: munirka, name: "Munirka village", lat: 28.55489, lon: 77.17108, coords_checked: true, coords_source: "OpenStreetMap node/2707129357 (Munirka), moved 153 m, 2026-12-14"}
     institutions:
       - {name: Jawaharlal Nehru University, type: university, wikidata: "", founded: "", founded_source: ""}
@@ -84,7 +84,7 @@ sites:
     country: IN
     world_region: Delhi
     anchors:
-      - {id: old-rajinder-nagar, name: "Old Rajinder Nagar", lat: 28.6415, lon: 77.1855, osm_name: "Rajinder Nagar|Rajendra Nagar"}
+      - {id: old-rajinder-nagar, name: "Old Rajinder Nagar", lat: 28.63973, lon: 77.18341, coords_checked: true, coords_source: "OpenStreetMap node/2715305647 (Rajendra Nagar, place=suburb), moved 283 m, 2026-12-14"}
     institutions:
       - {name: Civil-services coaching cluster, type: coaching, wikidata: "", founded: "", founded_source: ""}
     notes: >-
@@ -115,7 +115,7 @@ sites:
     world_region: India
     anchors:
       - {id: knowledge-park-2, name: "Knowledge Park II, Greater Noida", lat: 28.4620, lon: 77.4900, osm_name: "Knowledge Park"}
-      - {id: noida-sector-62, name: "Noida Sector 62 institutional area", lat: 28.6270, lon: 77.3720, osm_name: "Sector[- ]?62"}
+      - {id: noida-sector-62, name: "Noida Sector 62 institutional area", lat: 28.6270, lon: 77.3720, coords_checked: true, coords_source: "Hand point within about 270 m of an OpenStreetMap feature named Sector 62 (node/5769516273), 2026-12-14"}
     institutions: []
 
   - id: sonipat-education-city
@@ -156,7 +156,7 @@ sites:
     world_region: India
     anchors:
       - {id: cept, name: "CEPT University", lat: 23.03737, lon: 72.55004, coords_checked: true, coords_source: "OpenStreetMap way/190709072 (CEPT University), moved 260 m, 2026-12-14"}
-      - {id: iim-a, name: "IIM Ahmedabad (old campus)", lat: 23.0315, lon: 72.5355, osm_name: "Indian Institute of Management|IIM"}
+      - {id: iim-a, name: "IIM Ahmedabad (old campus)", lat: 23.0315, lon: 72.5355, coords_checked: true, coords_source: "Hand point within about 400 m of the centre of the IIM Ahmedabad grounds in OpenStreetMap (relation/16135047), 2026-12-14"}
       - {id: gujarat-university, name: "Gujarat University", lat: 23.03723, lon: 72.54390, coords_checked: true, coords_source: "OpenStreetMap way/328552718 (Gujarat University), moved 138 m, 2026-12-14"}
     institutions:
       - {name: CEPT University, type: university, wikidata: "", founded: "", founded_source: ""}
@@ -187,7 +187,7 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: talwandi, name: "Talwandi", lat: 25.1450, lon: 75.8400, osm_name: "Talwandi"}
+      - {id: talwandi, name: "Talwandi", lat: 25.1450, lon: 75.8400, coords_checked: true, coords_source: "Hand point within about 440 m of a mapped feature named after Talwandi (node/7271430302), 2026-12-14"}
       - {id: landmark-city, name: "Landmark City, Kunhari", lat: 25.2150, lon: 75.8550, osm_name: "Landmark City|Kunhar|Kunhadi"}
     institutions:
       - {name: Engineering and medical entrance coaching cluster, type: coaching, wikidata: "", founded: "", founded_source: ""}
@@ -232,7 +232,7 @@ sites:
     world_region: India
     anchors:
       - {id: uoh, name: "University of Hyderabad", lat: 17.45172, lon: 78.32812, coords_checked: true, coords_source: "OpenStreetMap way/277804473 (University of Hyderabad), moved 558 m, 2026-12-14"}
-      - {id: iiit-h, name: "IIIT Hyderabad", lat: 17.4455, lon: 78.3490, osm_name: "International Institute of Information Technology|IIIT"}
+      - {id: iiit-h, name: "IIIT Hyderabad", lat: 17.4455, lon: 78.3490, coords_checked: true, coords_source: "Hand point within about 70 m of the IIIT Hyderabad grounds in OpenStreetMap (way/31355320), 2026-12-14"}
     institutions:
       - {name: University of Hyderabad, type: university, wikidata: "", founded: "", founded_source: ""}
       - {name: International Institute of Information Technology Hyderabad, type: institute, wikidata: "", founded: "", founded_source: ""}
@@ -246,7 +246,7 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: allahabad-university-katra, name: "University of Allahabad – Katra", lat: 25.4625, lon: 81.8590, osm_name: "University of Allahabad|Allahabad University|Katra"}
+      - {id: allahabad-university-katra, name: "University of Allahabad – Katra", lat: 25.4625, lon: 81.8590, coords_checked: true, coords_source: "Hand point within about 300 m of the University of Allahabad in OpenStreetMap (node/11694516272), 2026-12-14"}
     institutions:
       - {name: University of Allahabad, type: university, wikidata: "", founded: "", founded_source: ""}
 
@@ -272,7 +272,7 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: bhawarkua, name: "Bhawarkua", lat: 22.6930, lon: 75.8670, osm_name: "Bh[ae]n?wa?r ?ku[a]?n?"}
+      - {id: bhawarkua, name: "Bhawarkua", lat: 22.6930, lon: 75.8670, coords_checked: true, coords_source: "Hand point within about 80 m of Bhanwarkuan Square in OpenStreetMap (node/6051053901), 2026-12-14"}
     institutions: []
 
   - id: manipal
@@ -325,7 +325,7 @@ sites:
     country: IN
     world_region: India
     anchors:
-      - {id: bits, name: "BITS Pilani", lat: 28.3640, lon: 75.5870, osm_name: "Birla Institute|BITS"}
+      - {id: bits, name: "BITS Pilani", lat: 28.3640, lon: 75.5870, coords_checked: true, coords_source: "Hand point within about 270 m of the BITS Pilani library in OpenStreetMap (way/360851311), 2026-12-14"}
     institutions:
       - {name: Birla Institute of Technology and Science Pilani, type: institute, wikidata: "", founded: "", founded_source: ""}
 

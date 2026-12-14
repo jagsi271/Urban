@@ -1,25 +1,25 @@
 site_id,site_name,tier,kind,city,region,country,world_region,institutions,institution_types,earliest_founded,coords_checked,case_page,anchors
 delhi-north-campus,North Campus – Kamla Nagar – Hudson Lane,1,university-district,Delhi,Delhi,IN,Delhi,University of Delhi (North Campus),university,,False,,3
-delhi-munirka-ber-sarai,Munirka – Ber Sarai – Katwaria Sarai,1,university-district,Delhi,Delhi,IN,Delhi,Jawaharlal Nehru University; Indian Institute of Technology Delhi,"institute, university",,False,,3
+delhi-munirka-ber-sarai,Munirka – Ber Sarai – Katwaria Sarai,1,university-district,Delhi,Delhi,IN,Delhi,Jawaharlal Nehru University; Indian Institute of Technology Delhi,"institute, university",,True,,3
 delhi-mukherjee-nagar,Mukherjee Nagar,1,coaching-hub,Delhi,Delhi,IN,Delhi,Civil-services coaching cluster,coaching,,False,,1
-delhi-old-rajinder-nagar,Old Rajinder Nagar,1,coaching-hub,Delhi,Delhi,IN,Delhi,Civil-services coaching cluster,coaching,,False,,1
+delhi-old-rajinder-nagar,Old Rajinder Nagar,1,coaching-hub,Delhi,Delhi,IN,Delhi,Civil-services coaching cluster,coaching,,True,,1
 delhi-laxmi-nagar,Laxmi Nagar,1,coaching-hub,Delhi,Delhi,IN,Delhi,Commerce,coaching,,True,,1
 greater-noida-knowledge-park,Noida and Greater Noida Knowledge Park,1,knowledge-park,Greater Noida,Uttar Pradesh,IN,India,,,,False,,2
 sonipat-education-city,Sonipat Education City,1,education-city,Sonipat,Haryana,IN,India,Ashoka University; O.P. Jindal Global University,university,,True,,1
 gurugram-education-belt,Gurugram education belt,1,education-city,Gurugram,Haryana,IN,India,,,,False,,1
-ahmedabad-cept-iima,"Ahmedabad – CEPT, IIM-A and Gujarat University area",1,university-district,Ahmedabad,Gujarat,IN,India,CEPT University; Indian Institute of Management Ahmedabad; Gujarat University,"institute, university",,False,,3
+ahmedabad-cept-iima,"Ahmedabad – CEPT, IIM-A and Gujarat University area",1,university-district,Ahmedabad,Gujarat,IN,India,CEPT University; Indian Institute of Management Ahmedabad; Gujarat University,"institute, university",,True,,3
 gandhinagar-education-cluster,Gandhinagar education cluster,1,education-city,Gandhinagar,Gujarat,IN,India,Indian Institute of Technology Gandhinagar; Pandit Deendayal Energy University,"institute, university",,True,,2
 kota-coaching,Kota coaching hub,1,coaching-hub,Kota,Rajasthan,IN,India,Engineering and medical entrance coaching cluster,coaching,,False,,2
 pune-kothrud-university,Pune – Kothrud and university area,1,university-district,Pune,Maharashtra,IN,India,Savitribai Phule Pune University,university,,True,,2
 bengaluru,Bengaluru (focus area to be chosen),1,university-district,Bengaluru,Karnataka,IN,India,Indian Institute of Science; Bangalore University,"institute, university",,True,,2
-hyderabad-gachibowli,Hyderabad – Gachibowli university belt,1,university-district,Hyderabad,Telangana,IN,India,University of Hyderabad; International Institute of Information Technology Hyderabad,"institute, university",,False,,2
-prayagraj-coaching,Prayagraj coaching areas,1,coaching-hub,Prayagraj,Uttar Pradesh,IN,India,University of Allahabad,university,,False,,1
+hyderabad-gachibowli,Hyderabad – Gachibowli university belt,1,university-district,Hyderabad,Telangana,IN,India,University of Hyderabad; International Institute of Information Technology Hyderabad,"institute, university",,True,,2
+prayagraj-coaching,Prayagraj coaching areas,1,coaching-hub,Prayagraj,Uttar Pradesh,IN,India,University of Allahabad,university,,True,,1
 patna-coaching,Patna coaching areas,1,coaching-hub,Patna,Bihar,IN,India,Patna University,university,,False,,1
-indore-coaching,Indore coaching hub,1,coaching-hub,Indore,Madhya Pradesh,IN,India,,,,False,,1
+indore-coaching,Indore coaching hub,1,coaching-hub,Indore,Madhya Pradesh,IN,India,,,,True,,1
 manipal,Manipal,1,college-town,Manipal,Karnataka,IN,India,Manipal Academy of Higher Education,university,,False,,1
 vellore,Vellore,1,college-town,Vellore,Tamil Nadu,IN,India,Vellore Institute of Technology; Christian Medical College Vellore,"college, university",,True,,2
 kharagpur,Kharagpur,1,college-town,Kharagpur,West Bengal,IN,India,Indian Institute of Technology Kharagpur,institute,,True,,1
-pilani,Pilani,1,college-town,Pilani,Rajasthan,IN,India,Birla Institute of Technology and Science Pilani,institute,,False,,1
+pilani,Pilani,1,college-town,Pilani,Rajasthan,IN,India,Birla Institute of Technology and Science Pilani,institute,,True,,1
 leeds-headingley,Leeds – Headingley,1,student-housing-market,Leeds,England,GB,Europe,University of Leeds; Leeds Beckett University,university,,False,,1
 philadelphia-university-city,Philadelphia – University City,1,university-district,Philadelphia,Pennsylvania,US,North America,University of Pennsylvania; Drexel University,university,,False,,1
 berkeley,Berkeley,1,college-town,Berkeley,California,US,North America,University of California Berkeley,university,,False,,1

@@ -19,8 +19,12 @@ of each phase.
 ## Approximated or not yet checked
 
 - **Site locations:** anchor points in `config/sites.yaml` were entered by hand. Phase 2
-  compared each with the nearest matching OpenStreetMap feature (`data/derived/point_check.csv`)
-  and corrected the ones that were off; the rest stay marked approximate on the map.
+  compared the 34 India points with matching OpenStreetMap features
+  (`data/derived/point_check.csv`): 27 are now checked (13 moved, 14 confirmed within
+  about 450 m, each with its source in the file). Seven stay marked approximate on the map
+  because no clear match turned up: Delhi University Arts Faculty, Mukherjee Nagar,
+  Knowledge Park II, the Gurugram placeholder, Landmark City (Kota), Ashok Rajpath (Patna)
+  and Manipal (MAHE). The 20 points outside India are checked in Phase 5.
 - **Areas still to define:** the Gurugram education belt and the Bengaluru focus area have
   placeholder points only.
 - **Founding dates:** left empty until each can be filled with a citation (phase 4).
