@@ -1,9 +1,10 @@
 name: Atlas data
 
-# Rebuilds the atlas numbers: Tier 2 institutions from Wikidata, then OpenStreetMap counts
-# in 500 m / 1 km / 2 km rings around every point. Large downloads stay on the runner;
-# only the small files in data/derived/ are committed. Runs on the 1st of each month,
-# or by hand: Actions tab -> Atlas data -> Run workflow.
+# Rebuilds the atlas numbers: Tier 2 institutions from Wikidata, and OpenStreetMap counts
+# in 500 m / 1 km / 2 km rings around every point. Each country is counted on its own runner
+# at the same time, then the results are merged. A country that fails keeps last time's
+# numbers. Large downloads stay on the runners; only the small files in data/derived/ are
+# committed. Runs on the 1st of each month, or by hand: Actions tab -> Atlas data -> Run workflow.
 
 on:
   workflow_dispatch:
@@ -24,9 +25,32 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  atlas:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 330
+    outputs:
+      countries: ${{ steps.list.outputs.countries }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: list
+        env:
+          COUNTRY: ${{ inputs.country }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, yaml
+          cfg = yaml.safe_load(open("config/atlas.yaml"))
+          allc = list((cfg.get("countries") or {}).keys())
+          want = [c.strip().upper() for c in os.environ.get("COUNTRY", "").split(",") if c.strip()]
+          print("countries=" + json.dumps([c for c in allc if not want or c in want]))
+          PY
+
+  count:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        country: ${{ fromJSON(needs.plan.outputs.countries) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -39,6 +63,28 @@ jobs:
           pip install -r requirements.txt -r requirements-atlas.txt
       - name: Site points from sites.yaml
         run: python scripts/build_sites.py
+      - name: OpenStreetMap ring counts for ${{ matrix.country }}
+        continue-on-error: true
+        run: python scripts/osm_atlas.py --country "${{ matrix.country }}"
+      - name: Keep this country's rows
+        if: always()
+        run: python scripts/atlas_parts.py export "${{ matrix.country }}" "parts/${{ matrix.country }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: part-${{ matrix.country }}
+          path: parts/${{ matrix.country }}
+          retention-days: 3
+
+  tier2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
       - name: Tier 2 institutions from Wikidata
         # If Wikidata is down, keep last month's list and carry on.
         continue-on-error: true
@@ -50,15 +96,33 @@ jobs:
           else
             python scripts/tier2_wikidata.py
           fi
-      - name: OpenStreetMap ring counts
-        env:
-          COUNTRY: ${{ inputs.country }}
+      - run: python scripts/atlas_parts.py export-tier2 parts/tier2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part-tier2
+          path: parts/tier2
+          retention-days: 3
+
+  merge:
+    needs: [count, tier2]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: part-*
+          path: parts
+      - name: Merge the countries
         run: |
-          if [ -n "$COUNTRY" ]; then
-            python scripts/osm_atlas.py --country "$COUNTRY"
-          else
-            python scripts/osm_atlas.py
-          fi
+          for d in parts/part-*; do mv "$d" "parts/${d#parts/part-}"; done
+          ls parts
+          python scripts/atlas_parts.py merge parts
+          python scripts/build_sites.py
       - name: Check file sizes
         run: python scripts/check_repo.py
       - name: Commit the new numbers
@@ -71,8 +135,7 @@ jobs:
             echo "CHANGED=0" >> "$GITHUB_ENV"
           else
             git commit -m "Atlas data: rebuild ($(date -u +%Y-%m-%d))"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
             echo "CHANGED=1" >> "$GITHUB_ENV"
           fi
       - name: Rebuild the site

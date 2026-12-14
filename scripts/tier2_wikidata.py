@@ -23,6 +23,7 @@ import datetime as dt
 import json
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
@@ -88,18 +89,34 @@ SELECT ?item ?itemLabel ?aishe ?lat ?lon ?prec ?inception ?typeLabel ?adminLabel
 AISHE_PREFIX = {"U": "university", "C": "college", "S": "standalone institution"}
 
 
+_LAST_CALL = [0.0]
+# The Wikidata Query Service sometimes limits clients to one request a minute (for example
+# after an outage). Space queries out and honour Retry-After so a run never gets cut off.
+MIN_GAP_S = float(__import__("os").environ.get("WDQS_MIN_GAP_S", "61"))
+
+
 def sparql(query: str) -> list[dict]:
     url = ENDPOINT + "?" + urllib.parse.urlencode({"query": query, "format": "json"})
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/sparql-results+json"})
-    for attempt in range(4):
+    for attempt in range(7):
+        wait = _LAST_CALL[0] + MIN_GAP_S - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        _LAST_CALL[0] = time.time()
         try:
             with urllib.request.urlopen(req, timeout=300) as r:
                 return json.load(r)["results"]["bindings"]
         except Exception as e:  # noqa: BLE001 - retry any network error
-            if attempt == 3:
+            if attempt == 6:
                 raise
-            print(f"  Wikidata query failed ({e}); retrying", file=sys.stderr)
-            time.sleep(20 * (attempt + 1))
+            delay = 20 * (attempt + 1)
+            if isinstance(e, urllib.error.HTTPError) and e.code == 429:
+                try:
+                    delay = max(delay, int(e.headers.get("Retry-After", "70")))
+                except ValueError:
+                    delay = max(delay, 70)
+            print(f"  Wikidata query failed ({e}); retrying in {delay} s", file=sys.stderr)
+            time.sleep(delay)
     return []
 
 
@@ -140,10 +157,17 @@ def main() -> int:
             rows = []
             centres = [(float(a["lat"]), float(a["lon"])) for s_ in sites
                        if s_.get("country") == cc and s_.get("tier") == 1 for a in (s_.get("anchors") or [])]
+            failed = False
             for lat0, lon0 in centres:
                 print(f"{cc}: querying Wikidata within {near_km:g} km of {lat0:.3f}, {lon0:.3f} ...")
-                rows += sparql(QUERY_NEAR % {"lat": lat0, "lon": lon0, "km": f"{near_km:g}"})
-                time.sleep(2)
+                try:
+                    rows += sparql(QUERY_NEAR % {"lat": lat0, "lon": lon0, "km": f"{near_km:g}"})
+                except Exception as e:  # noqa: BLE001 - keep going with the other countries
+                    print(f"{cc}: Wikidata query failed ({e}); skipping this country, the old file stays")
+                    failed = True
+                    break
+            if failed:
+                continue
             selection = f"higher-education institutions (Q38723 and subclasses) with a coordinate, within {near_km:g} km of a Tier 1 point"
         items: dict[str, dict] = {}
         for b in rows:

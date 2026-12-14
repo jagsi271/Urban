@@ -39,7 +39,9 @@ countries:
     tier2_wikidata: near_tier1
   CN:
     name: China
-    geofabrik: https://download.geofabrik.de/asia/china-latest.osm.pbf
+    geofabrik:   # only the provinces with sites; all of China is 1.7 GB
+      - https://download.geofabrik.de/asia/china/guangdong-latest.osm.pbf
+      - https://download.geofabrik.de/asia/china/shanghai-latest.osm.pbf
     tier2_wikidata: near_tier1
   QA:
     name: Qatar
@@ -51,7 +53,9 @@ countries:
     tier2_wikidata: near_tier1
   AU:
     name: Australia
-    geofabrik: https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf
+    geofabrik:   # only the states with sites
+      - https://download.geofabrik.de/australia-oceania/australia/victoria-latest.osm.pbf
+      - https://download.geofabrik.de/australia-oceania/australia/new-south-wales-latest.osm.pbf
     tier2_wikidata: near_tier1
   ZA:
     name: South Africa

@@ -143,8 +143,16 @@ def download(url: str, dest: Path) -> None:
     tmp = dest.with_suffix(".part")
     print(f"  downloading {url}", flush=True)
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=600) as r, tmp.open("wb") as fh:
-        shutil.copyfileobj(r, fh, length=1 << 20)
+    for attempt in range(3):
+        with urllib.request.urlopen(req, timeout=600) as r, tmp.open("wb") as fh:
+            expected = int(r.headers.get("Content-Length") or 0)
+            shutil.copyfileobj(r, fh, length=1 << 20)
+        got = tmp.stat().st_size
+        if not expected or got == expected:
+            break
+        print(f"  download incomplete ({got:,} of {expected:,} bytes); trying again", flush=True)
+    else:
+        raise RuntimeError(f"could not download {url} completely")
     tmp.replace(dest)
 
 
@@ -414,12 +422,28 @@ def main() -> int:
     meta = json.loads(meta_path.read_text()) if meta_path.exists() else {}
     meta["categories"] = {k: v["label"] for k, v in cats.items()}
 
+    # Rows from the last run, by country, to put back if a country fails this time.
+    prev_counts, prev_checks = {}, {}
+    site_cc = {s["id"]: s.get("country") for s in sites.get("sites", [])}
+    if counts_path.exists():
+        for r in csv.DictReader(counts_path.open(encoding="utf-8")):
+            prev_counts.setdefault(r["country"], []).append(r)
+    if check_path.exists():
+        for r in csv.DictReader(check_path.open(encoding="utf-8")):
+            prev_checks.setdefault(site_cc.get(r["point_id"].split("/")[0]), []).append(r)
+
     all_rows, all_checks = list(old_counts), list(old_checks)
+    failed = []
     for cc in todo:
         if cc not in countries:
             print(f"{cc} is not in config/atlas.yaml", file=sys.stderr)
             return 1
-        rows, checks, m = process_country(cc, countries[cc], atlas, cats, sites, args.no_download)
+        try:
+            rows, checks, m = process_country(cc, countries[cc], atlas, cats, sites, args.no_download)
+        except Exception as e:  # noqa: BLE001 - keep the other countries going
+            print(f"{cc}: FAILED ({e}); keeping the previous numbers for {cc}", file=sys.stderr)
+            failed.append(cc)
+            rows, checks, m = prev_counts.get(cc, []), prev_checks.get(cc, []), None
         if not args.keep:
             cleanup(cc, countries[cc]["geofabrik"])
         all_rows += rows
@@ -434,6 +458,9 @@ def main() -> int:
     write_csv(check_path, all_checks)
     meta_path.write_text(json.dumps(meta, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"Wrote {len(all_rows):,} count rows and {len(all_checks)} anchor-check rows")
+    if failed:
+        print(f"These countries failed and kept their previous numbers: {', '.join(failed)}", file=sys.stderr)
+        return 2
     return 0
 
 
