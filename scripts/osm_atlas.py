@@ -44,10 +44,10 @@ from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
+import shapely
 import yaml
 from shapely import STRtree, union_all
 from shapely.geometry import Point, box, shape
-from shapely.ops import transform
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw" / "osm"
@@ -198,11 +198,6 @@ def rep_point(geom: dict) -> tuple[float, float] | None:
     return float(arr[:, 0].mean()), float(arr[:, 1].mean())
 
 
-def local_projector(lat0: float, lon0: float):
-    kx = M_PER_DEG_LAT * math.cos(math.radians(lat0))
-    return lambda x, y, z=None: ((np.asarray(x) - lon0) * kx, (np.asarray(y) - lat0) * M_PER_DEG_LAT)
-
-
 def haversine_m(lat0, lon0, lats, lons):
     p = math.pi / 180
     a = np.sin((lats - lat0) * p / 2) ** 2 + math.cos(lat0 * p) * np.cos(lats * p) * np.sin((lons - lon0) * p / 2) ** 2
@@ -274,7 +269,9 @@ def process_country(cc: str, ccfg: dict, atlas: dict, cats: dict, sites: dict, n
         arrays[cid] = (a[order, 1], a[order, 0])  # lats sorted, lons
     dlat = rmax / M_PER_DEG_LAT * 1.05
 
-    tree = STRtree([g for _, g in landuse]) if landuse else None
+    lu_geoms = np.array([g for _, g in landuse], dtype=object)
+    lu_class = np.array([c for c, _ in landuse])
+    tree = STRtree(lu_geoms) if landuse else None
     rows = []
     for p in pts:
         lat0, lon0 = p["lat"], p["lon"]
@@ -289,24 +286,24 @@ def process_country(cc: str, ccfg: dict, atlas: dict, cats: dict, sites: dict, n
         if tree is not None:
             dlon = dlat / max(math.cos(math.radians(lat0)), 0.1)
             idx = tree.query(box(lon0 - dlon, lat0 - dlat, lon0 + dlon, lat0 + dlat))
-            proj = local_projector(lat0, lon0)
-            pieces = defaultdict(list)
-            for i in idx:
-                cls, g = landuse[i]
-                try:
-                    g2 = transform(proj, g)
-                    pieces[cls].append(g2 if g2.is_valid else g2.buffer(0))
-                except Exception:  # noqa: BLE001 - skip broken geometry
-                    continue
-            for r in buffers:
-                circle = Point(0, 0).buffer(r, quad_segs=32)
-                area = circle.area
-                for cls in ("residential", "commercial"):
-                    if pieces[cls]:
-                        clipped = [g.intersection(circle) for g in pieces[cls]]
-                        lu[(cls, r)] = round(100 * union_all(clipped).area / area, 1)
-                    else:
+            kx = M_PER_DEG_LAT * math.cos(math.radians(lat0))
+            scale = np.array([kx, M_PER_DEG_LAT])
+            shift = np.array([lon0, lat0])
+            for cls in ("residential", "commercial"):
+                sel = idx[lu_class[idx] == cls] if len(idx) else idx
+                if len(sel):
+                    # Vectorised: project to metres around the point, then clip by each ring.
+                    local = shapely.transform(lu_geoms[sel], lambda c: (c - shift) * scale)
+                    bad = ~shapely.is_valid(local)
+                    if bad.any():
+                        local[bad] = shapely.make_valid(local[bad])
+                for r in buffers:
+                    if not len(sel):
                         lu[(cls, r)] = 0.0
+                        continue
+                    circle = Point(0, 0).buffer(r, quad_segs=32)
+                    clipped = shapely.intersection(local, circle)
+                    lu[(cls, r)] = round(100 * union_all(clipped).area / circle.area, 1)
         for r in buffers:
             row = {
                 "country": cc, "point_type": p["point_type"], "point_id": p["point_id"],
