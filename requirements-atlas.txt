@@ -1,0 +1,4 @@
+# Extra Python packages for the atlas scripts (scripts/osm_atlas.py).
+# Also needs the osmium command-line tool: sudo apt install osmium-tool
+numpy>=1.26
+shapely>=2.0

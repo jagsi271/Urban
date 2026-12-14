@@ -1,0 +1,75 @@
+name: Atlas data
+
+# Rebuilds the atlas numbers: Tier 2 institutions from Wikidata, then OpenStreetMap counts
+# in 500 m / 1 km / 2 km rings around every point. Large downloads stay on the runner;
+# only the small files in data/derived/ are committed. Runs on the 1st of each month,
+# or by hand: Actions tab -> Atlas data -> Run workflow.
+
+on:
+  workflow_dispatch:
+    inputs:
+      country:
+        description: "Only this country (ISO code, e.g. IN). Leave empty for all."
+        required: false
+        default: ""
+  schedule:
+    - cron: "30 2 1 * *"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: atlas-data
+  cancel-in-progress: false
+
+jobs:
+  atlas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q osmium-tool
+          pip install -r requirements.txt -r requirements-atlas.txt
+      - name: Site points from sites.yaml
+        run: python scripts/build_sites.py
+      - name: Tier 2 institutions from Wikidata
+        # If Wikidata is down, keep last month's list and carry on.
+        continue-on-error: true
+        run: python scripts/tier2_wikidata.py
+      - name: OpenStreetMap ring counts
+        env:
+          COUNTRY: ${{ inputs.country }}
+        run: |
+          if [ -n "$COUNTRY" ]; then
+            python scripts/osm_atlas.py --country "$COUNTRY"
+          else
+            python scripts/osm_atlas.py
+          fi
+      - name: Check file sizes
+        run: python scripts/check_repo.py
+      - name: Commit the new numbers
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/derived/
+          if git diff --cached --quiet; then
+            echo "No changes."
+            echo "CHANGED=0" >> "$GITHUB_ENV"
+          else
+            git commit -m "Atlas data: rebuild ($(date -u +%Y-%m-%d))"
+            git pull --rebase origin main
+            git push origin HEAD:main
+            echo "CHANGED=1" >> "$GITHUB_ENV"
+          fi
+      - name: Rebuild the site
+        if: env.CHANGED == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish.yml --ref main

@@ -1,39 +1,75 @@
-# Atlas settings. Used by the scripts in scripts/ from phase 2 on.
+# Atlas settings, used by scripts/osm_atlas.py and scripts/tier2_wikidata.py.
+# Edit from the GitHub web editor. After a change, run the "Atlas data" Action
+# (Actions tab -> Atlas data -> Run workflow) to rebuild the counts.
 
-# Ring sizes in metres around every anchor point in config/sites.yaml
+# Ring sizes in metres around every point.
 buffers_m: [500, 1000, 2000]
 
-# Tier 2 coverage. Adding a country is a config change: add its ISO code here.
-tier2:
-  aishe_india: true            # all geocodable Indian HEIs from the AISHE list
-  wikidata_countries: [IN]     # universities with coordinates on Wikidata
-  include_tier1_cities: true   # plus every city that has a Tier 1 site
+# Countries the atlas covers. Adding a country is a config change: add a block here with
+# its ISO code and a Geofabrik extract (https://download.geofabrik.de/ lists them).
+# Phase 2 covers India; phase 5 adds the countries of the international Tier 1 sites.
+countries:
+  IN:
+    name: India
+    geofabrik: https://download.geofabrik.de/asia/india-latest.osm.pbf
+    tier2_wikidata: true       # add Indian higher-education institutions from Wikidata
 
-# OpenStreetMap feature groups counted inside each ring (Overpass tag filters).
+# Tier 2 (atlas-only) points from Wikidata.
+tier2:
+  # Only institutions that carry an AISHE code on Wikidata (property P6392), so every
+  # Tier 2 point links back to the government's AISHE list.
+  require_aishe_code: true
+  # Wikidata coordinates are only used if they are at least this precise (degrees).
+  # 0.001 degrees is about 110 m. Coarser points are listed but get no ring counts.
+  max_coordinate_precision_deg: 0.001
+  # Points shared by this many institutions or more are treated as a town centre, not a
+  # campus, and get no ring counts.
+  max_institutions_per_point: 3
+
+# OpenStreetMap feature groups counted inside each ring.
+# Each filter is one of:
+#   key=value        tag equals value (value may be a|b|c)
+#   key=*            tag present with any value
+#   key~"regex"      tag value matches the regular expression (case-insensitive)
+# Name filters (name~...) only look at features that also have one of the
+# name_filter_scope keys, because scanning every named object in a country is too slow.
+name_filter_scope: [amenity, shop, office, tourism, craft, healthcare, leisure]
+
 osm_categories:
   student_housing:
     label: PGs, hostels and student housing
     filters:
-      - 'tourism=hostel'
       - 'building=dormitory'
       - 'amenity=dormitory'
       - 'residential=student_accommodation'
-      - 'name~"(?i)\\bPG\\b|paying guest|girls hostel|boys hostel"'
+      - 'tourism=hostel'
+      - 'name~"\bP\.?G\b|paying guest|girls? hostel|boys? hostel|\bhostel\b|student (living|housing|accommodation)"'
   eateries:
     label: Eateries and cafés
-    filters: ['amenity=restaurant', 'amenity=cafe', 'amenity=fast_food', 'amenity=food_court']
+    filters: ['amenity=restaurant|cafe|fast_food|food_court']
   stationery_photocopy:
     label: Stationery and photocopy shops
-    filters: ['shop=stationery', 'shop=copyshop', 'craft=printer']
+    filters:
+      - 'shop=stationery|copyshop'
+      - 'craft=printer'
+      - 'name~"photo ?cop(y|ies)|xerox|photostat|stationer"'
   libraries_reading_rooms:
     label: Libraries and reading rooms
-    filters: ['amenity=library', 'name~"(?i)reading room|self study|library"']
+    filters:
+      - 'amenity=library'
+      - 'name~"reading room|self[- ]study|study (centre|center|point|zone)|\blibrary\b"'
   coaching:
     label: Coaching centres
-    filters: ['amenity=prep_school', 'amenity=training', 'name~"(?i)coaching|academy|classes|institute|IAS|NEET|JEE"']
+    filters:
+      - 'amenity=prep_school|training'
+      - 'name~"coaching|\bclasses\b|tutorials?\b|tuition|\b(IAS|UPSC|PCS|SSC|JEE|NEET|CAT|GATE)\b"'
   transit_stops:
     label: Transit stops
-    filters: ['highway=bus_stop', 'railway=station', 'station=subway', 'public_transport=platform']
+    filters:
+      - 'highway=bus_stop'
+      - 'railway=station|halt|tram_stop'
+      - 'public_transport=station'
   landuse:
-    label: Residential vs commercial land use (area share)
-    filters: ['landuse=residential', 'landuse=commercial', 'landuse=retail']
+    label: Residential vs commercial land use (share of ring area)
+    area: true
+    filters: ['landuse=residential|commercial|retail']
