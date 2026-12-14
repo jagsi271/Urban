@@ -148,11 +148,17 @@ def _from_crossref(m: dict) -> dict:
     }
 
 
+REVIEW_VENUES = {"choice reviews online", "contemporary sociology", "the journal of asian studies"}
+
+
 def _ok(rec: dict, title: str, surname: str, year) -> tuple[bool, float]:
     sim = similar(title, rec["title"])
     year_ok = (not year) or (not rec["year"]) or abs(int(rec["year"]) - int(year)) <= 2
-    auth_ok = (not rec["authors"]) or surname_in(surname, rec["authors"])
-    return sim >= 0.88 and year_ok and auth_ok, sim
+    # A record with no authors can't confirm who wrote it, and book-review venues copy a book's
+    # title exactly, so neither counts as a match.
+    auth_ok = surname_in(surname, rec["authors"]) if rec["authors"] else not surname
+    review = norm(rec.get("container", "")) in REVIEW_VENUES
+    return sim >= 0.88 and year_ok and auth_ok and not review, sim
 
 
 def verify(title: str, surname: str = "", year=None, doi: str = "") -> dict:
