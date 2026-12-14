@@ -1,0 +1,176 @@
+id,name,aishe_code,aishe_kind,wikidata_types,admin_area,inception,lat,lon,precision_deg,usable,note,country
+Q4667848,Abingdon and Witney College,,,college; further education college,Abingdon-on-Thames; Oxfordshire,2001,51.680769,-1.286935,1e-05,yes,,GB
+Q81092,All Souls College,,,charitable organization; college of the University of Oxford; university building,Oxford,1438,51.753333,-1.252778,0.00027777777777778,yes,,GB
+Q540751,Anglia Ruskin University,,,educational organization; higher education institution; public university,Essex,1992,52.203083,0.133694,0.00027777777777778,yes,,GB
+Q65124325,Balfour Biological Laboratory,,,laboratory; research and education unit,Cambridge,1879,52.20257,0.1235,1e-05,yes,,GB
+Q805285,Balliol College,,,charitable organization; college of the University of Oxford; university building,Oxford,1263,51.7547,-1.2578,0.0001,yes,,GB
+Q22336760,Batley Girls High School,,,academy school; girls' school; high school; secondary school,Kirklees,2011,53.732307,-1.64532,1e-06,yes,,GB
+Q883147,Blavatnik School of Government,,,higher education institution,Oxford,2010,51.759303,-1.264644,0.0001,yes,,GB
+Q4954635,Bradford College,,,college; further education college,Bradford,1832,53.791669,-1.760772,1e-05,yes,,GB
+Q4954682,Bradford Girls' Grammar School,,,free school; girls' school; primary school; secondary school,Bradford,1875,53.8038,-1.7965,2.77777777778e-06,yes,,GB
+Q899030,Brasenose College,,,building complex; charitable organization; college of the University of Oxford,Oxford,1509,51.753194,-1.254722,1e-06,yes,,GB
+Q4996546,Bull College,,,residential college,,,52.2036,0.117222,0.0001,yes,,GB
+Q5025499,Cambridge Institute for Sustainability Leadership,,,university,Cambridge,1989,52.198947,0.121841,1e-06,yes,,GB
+Q2934696,Cambridge Judge Business School,,,business school,Cambridge,1990,52.200224,0.121461,2.77777777778e-06,yes,,GB
+Q16830779,Cambridge Muslim College,,,charitable organization; college; educational institution,Cambridge,2009,52.197863,0.130164,1e-06,yes,,GB
+Q5025507,Cambridge Regional College,,,college; further education college,Cambridge; Cambridgeshire,1988,52.235833,0.133889,0.00027777777777778,yes,,GB
+Q5033638,Canterbury College,,,college of the University of Oxford,,1362,51.7535,-1.25,0.0001,yes,,GB
+Q33113400,Cardinal College,,,college of the University of Oxford,Oxford,1525,51.750278,-1.256111,0.00027777777777778,yes,,GB
+Q42852153,Cavendish College,,,college of the University of Cambridge,,1873,52.1862,0.1365,0.00045226094161939,yes,,GB
+Q745967,Christ Church,,,charitable organization; college of the University of Oxford,Oxford,1546,51.7502,-1.25585,1e-06,yes,,GB
+Q714717,Christ's College,,,college of the University of Cambridge,Cambridge,1505,52.205398,0.122223,0.00027777777777778,yes,,GB
+Q714740,Churchill College,,,charitable organization; college of the University of Cambridge; university building,Cambridge,1960,52.21259,0.1036,0.00027777777777778,yes,,GB
+Q16890393,City of Leeds Training College,,,school of pedagogy,,1907,53.827,-1.593,0.015219870056148,no,coordinate precision 0.015219870056148 deg,GB
+Q760967,Clare College,,,charitable organization; college of the University of Cambridge; university building,Cambridge,1326,52.205083,0.115194,0.00027777777777778,yes,,GB
+Q762068,Clare Hall,,,college of the University of Cambridge; university building,Cambridge,1966,52.204039,0.104198,1e-08,yes,,GB
+Q26547505,College Building Approximately 25 Metres South West Of Mount St Joseph's College,,,college,Leeds,,53.819172,-1.571119,1e-06,yes,,GB
+Q1135137,Corpus Christi College,,,charitable organization; college of the University of Oxford; university building,Oxford,1517,51.750833,-1.253611,0.00027777777777778,yes,,GB
+Q536282,Corpus Christi College,,,college of the University of Cambridge; university building,Cambridge,1352,52.20287,0.11821,0.00027777777777778,yes,,GB
+Q675110,Darwin College,,,college of the University of Cambridge; university building,Cambridge,1964,52.200556,0.113611,0.00027777777777778,yes,,GB
+Q5257909,Denman College,,,college,Marcham,1948,51.668889,-1.346944,0.00027777777777778,yes,,GB
+Q45133634,"Department of Economics, University of Oxford",,,academic institution; university,,,51.756909,-1.246117,1e-06,yes,,GB
+Q50842564,"Department of Psychology, University of Cambridge",,,academic department; faculty of psychology,,,52.2029,0.121546,1e-06,yes,,GB
+Q181461,Downing College,,,college of the University of Cambridge; university building,Cambridge,1800,52.200623,0.123842,0.00027777777777778,yes,,GB
+Q5316483,Durham College,,,college of the University of Oxford; monastery,,1291,51.7553,-1.25718,0.0001,yes,,GB
+Q65970736,Eden Springs,,,girls' school; independent school,Bradford,2019,53.779495,-1.763982,1e-05,yes,,GB
+Q797892,Emmanuel College,,,college of the University of Cambridge; university building,Cambridge,1584,52.203635,0.123663,1e-06,yes,,GB
+Q5419282,Examination Schools,,,academic institution; building; college of the University of Oxford,Oxford,1882,51.7521,-1.25,0.0001,yes,,GB
+Q81173,Exeter College,,,charitable organization; college of the University of Oxford; university building,Oxford,1314,51.754167,-1.256111,0.00027777777777778,yes,,GB
+Q47109207,"Faculty of Asian and Middle Eastern Studies, Cambridge",,,faculty,,,52.200835,0.110824,1e-06,no,point shared by 3 institutions,GB
+Q26213337,Faculty of Biological Sciences,,,faculty,,,53.807974,-1.553334,1e-06,yes,,GB
+Q24886558,"Faculty of Classics, University of Cambridge",,,faculty,Cambridge,,52.200835,0.110824,1e-06,no,point shared by 3 institutions,GB
+Q5428925,"Faculty of Classics, University of Oxford",,,academic department; faculty,,2001,51.756864,-1.260258,1e-06,yes,,GB
+Q5428941,"Faculty of Education, University of Cambridge",,,faculty; normal school,Cambridge,2001,52.1867,0.136808,0.0001,yes,,GB
+Q26209981,"Faculty of Engineering, University of Leeds",,,Faculty of Engineering,,,53.810472,-1.556385,1e-06,yes,,GB
+Q26213382,Faculty of Environment,,,faculty,,,53.805131,-1.556238,1e-06,yes,,GB
+Q42851432,"Faculty of History, University of Cambridge",,,academic institution; faculty of history,Cambridge,,52.20199,0.10861,1e-06,yes,,GB
+Q5428981,"Faculty of History, University of Oxford",,,academic department; faculty; faculty of history,,,51.753699,-1.263164,1e-06,yes,,GB
+Q5428982,"Faculty of Human, Social, and Political Science",,,faculty,,,52.2036,0.1187,2.77777777778e-06,yes,,GB
+Q5429000,"Faculty of Law, Cambridge",,,faculty of law,Cambridge,,52.2017,0.1096,0.0001,yes,,GB
+Q16992005,"Faculty of Law, University of Oxford",,,faculty,,,51.757263,-1.248139,1e-06,yes,,GB
+Q26213404,Faculty of Mathematics and Physical Sciences,,,faculty,Leeds,,53.808305,-1.55332,1e-06,yes,,GB
+Q5429016,"Faculty of Mathematics, University of Cambridge",,,faculty,,,52.210004,0.101422,1e-06,yes,,GB
+Q5429036,"Faculty of Medieval and Modern Languages, University of Oxford",,,faculty,,,51.757284,-1.262714,1e-06,yes,,GB
+Q5429039,"Faculty of Music, Cambridge",,,faculty of music,,1947,52.202474,0.108662,1e-06,yes,,GB
+Q7102338,Faculty of Oriental Studies,,,faculty; research institute,,,51.7558,-1.26083,0.0001,yes,,GB
+Q26215521,"Faculty of Performance, Visual Arts and Communications",,,faculty,,,53.807261,-1.556029,1e-06,yes,,GB
+Q5429044,"Faculty of Philosophy, Cambridge",,,philosophy faculty,,,52.2011,0.1096,2.77777777778e-06,yes,,GB
+Q5429049,"Faculty of Philosophy, University of Oxford",,,philosophy faculty,,,51.7517,-1.25099,0.0001,yes,,GB
+Q26213362,Faculty of Social Sciences,,,faculty of social sciences,Leeds,,53.807177,-1.555691,1e-06,yes,,GB
+Q5429084,Faculty of Theology and Religion,,,faculty,,,51.7576,-1.2604,2.77777777778e-06,yes,,GB
+Q22032290,Feversham College,,,academy school; girls' school; school; secondary school,Bolton and Undercliffe; Bradford,1994,53.805543,-1.746114,1e-05,yes,several coordinates on Wikidata,GB
+Q797897,Fitzwilliam College,,,college of the University of Cambridge; nonprofit organization; university building,Cambridge,1869,52.21447,0.10489,0.00027777777777778,yes,,GB
+Q5508786,Functional Food Centre at Oxford Brookes University,,,university,,,51.754386,-1.223182,1e-06,no,point shared by 4 institutions,GB
+Q797846,Girton College,,,charitable organization; college of the University of Cambridge; university building,Cambridge; South Cambridgeshire,1869,52.2286,0.083939,0.00027777777777778,yes,,GB
+Q5572030,Gloucester College,,,college of the University of Oxford,,1283,51.755,-1.2637,0.001,yes,,GB
+Q863940,Gonville and Caius College,,,college of the University of Cambridge; university building,Cambridge,1348,52.205944,0.117593,2.77777777778e-06,yes,,GB
+Q5601756,Greek College,,,college of the University of Oxford,,1699,51.7547,-1.26393,0.0001,yes,,GB
+Q1544655,Green Templeton College,,,charitable organization; college of the University of Oxford; university building,Oxford,2008,51.761111,-1.262778,0.00027777777777778,yes,,GB
+Q2706726,Harris Manchester College,,,charitable organization; college of the University of Oxford; university building,Oxford,,51.755982,-1.252018,1e-06,yes,,GB
+Q5689654,Headington Rye Oxford,,,boarding school; girls' school; independent school; school,Oxford; Oxfordshire,1915,51.7575,-1.2215,2.777777777778e-05,yes,,GB
+Q81090,Hertford College,,,building complex; charitable organization; college of the University of Oxford,Oxford,1874,51.754205,-1.253467,1e-06,yes,,GB
+Q741880,Homerton College,,,charitable organization; college of the University of Cambridge; university building,Cambridge,1768,52.186111,0.136389,0.00027777777777778,yes,,GB
+Q863934,Hughes Hall,,,college of the University of Cambridge,Cambridge,1885,52.20082,0.13287,0.00027777777777778,yes,,GB
+Q81174,Jesus College,,,charitable organization; college of the University of Oxford; university building,Oxford,1571,51.753389,-1.256917,2.7777777777778e-05,yes,,GB
+Q1146700,Jesus College,,,charitable organization; college of the University of Cambridge; university building,Cambridge,1496,52.209111,0.123389,2.777777777778e-05,yes,,GB
+Q26547537,John Taylor Teachers Centre,,,house; school of pedagogy,Leeds,,53.817602,-1.574522,1e-06,yes,,GB
+Q1276338,Keble College,,,charitable organization; college of the University of Oxford; university building,Oxford,1870,51.7589,-1.25771,1e-06,yes,,GB
+Q1738296,Kellogg College,,,college of the University of Oxford; university building,,1990,51.763889,-1.26,1e-06,yes,,GB
+Q924289,King's College,,,college of the University of Cambridge; university building,Cambridge,1441,52.204167,0.116667,0.00027777777777778,yes,,GB
+Q1281038,King's Hall,,,college of the University of Cambridge,Cambridge,1317,52.207411,0.116833,1e-08,yes,,GB
+Q951946,Lady Margaret Hall,,,charitable organization; college of the University of Oxford; university building,Oxford,1878,51.765,-1.253889,0.00027777777777778,yes,,GB
+Q3228965,Leeds Arts University,,,art academy; educational organization,Leeds,1846,53.8084,-1.5517,0.0001,yes,,GB
+Q2392351,Leeds Beckett University,,,educational organization; university,,1992,53.804167,-1.549444,0.00027777777777778,yes,,GB
+Q6515850,Leeds Business School,,,business school,Leeds,,53.8029,-1.548,2.77777777778e-06,yes,,GB
+Q286216,Leeds College of Music,,,charitable organization; conservatory; educational organization,Leeds,1965,53.7972,-1.53278,0.0001,yes,,GB
+Q6515972,Leeds Girls' High School,,,former educational institution; girls' school; independent school; primary school; secondary school,Leeds,1876,53.815825,-1.566126,2.77777777778e-06,yes,,GB
+Q1849271,Leeds Trinity University,,,charitable organization; educational organization; university,Leeds,1966,53.848795,-1.647354,1e-06,yes,,GB
+Q6516149,Leeds University Business School,,,business school; faculty,Leeds,1997,53.808,-1.553,0.001,yes,,GB
+Q653483,Linacre College,,,charitable organization; college of the University of Oxford; university building,Oxford,1962,51.759444,-1.249722,1e-06,yes,,GB
+Q81153,Lincoln College,,,charitable organization; college of the University of Oxford; university building,Oxford,1427,51.75326,-1.25591,1e-06,yes,,GB
+Q1146631,Lucy Cavendish College,,,college of the University of Cambridge; university building,Cambridge,1965,52.211111,0.110278,0.00027777777777778,yes,,GB
+Q81162,Magdalen College,,,charitable organization; college of the University of Oxford,Oxford,1458,51.751939,-1.246389,2.7777777777778e-06,yes,,GB
+Q776807,Magdalene College,,,college of the University of Cambridge,Cambridge,1428,52.210278,0.116111,0.00027777777777778,yes,,GB
+Q16997188,Magna Carta College,,,university,Oxford,,51.7308,-1.20566,0.00044769002367606,yes,,GB
+Q2487309,Mansfield College,,,charitable organization; college of the University of Oxford; university building,Oxford,1886,51.75743,-1.25288,1e-06,yes,,GB
+Q82513,Merton College,,,charitable organization; college of the University of Oxford; university building,Oxford,1264,51.750833,-1.251944,0.00027777777777778,yes,,GB
+Q6835638,"Michaelhouse, Cambridge",,,college; college of the University of Cambridge,,1323,52.207,0.117,0.001,yes,,GB
+Q1195404,Murray Edwards College,,,college of the University of Cambridge; university building,Cambridge,1954,52.214188,0.10856,2.77777777778e-06,yes,,GB
+Q1376987,New College,,,charitable organization; college of the University of Oxford; university building,Oxford,1379,51.754167,-1.251111,0.00027777777777778,yes,,GB
+Q1247589,Newnham College,,,college of the University of Cambridge,Cambridge,1871,52.2,0.1075,0.00027777777777778,yes,,GB
+Q28913043,Newton Gateway to Mathematics,,,university,Cambridge,2013,52.20989,0.10287,0.00045250206224081,yes,,GB
+Q7058346,Northern Film School,,,film school,Leeds,1990,53.801,-1.548,0.001,yes,,GB
+Q1758457,Nuffield College,,,charitable organization; college of the University of Oxford,Oxford,1937,51.752778,-1.262778,1e-06,yes,,GB
+Q65970731,Olive Secondary Girls,,,girls' school; independent school,Bradford,2017,53.799041,-1.73181,1e-05,yes,,GB
+Q81170,Oriel College,,,building complex; charitable organization; college of the University of Oxford,Oxford,1324,51.751567,-1.253703,1e-06,yes,,GB
+Q520089,Oxford Aviation Academy,,,academy; flight school,Oxford,1961,51.8336,-1.3144,0.0001,yes,,GB
+Q132478,Oxford Brookes University,,,educational organization; higher education institution; open-access publisher; public university; university,Oxford; Oxfordshire,1865,51.754267,-1.2227,0.00027777777777778,yes,,GB
+Q86005037,Oxford Brookes University Faculty of Business,,,faculty,,,51.754386,-1.223182,1e-06,no,point shared by 4 institutions,GB
+Q86005031,Oxford Brookes University Faculty of Humanities and Social Sciences,,,faculty,,,51.754386,-1.223182,1e-06,no,point shared by 4 institutions,GB
+Q86005034,Oxford Brookes University Faculty of Technology Design and Environment,,,faculty,,,51.754386,-1.223182,1e-06,no,point shared by 4 institutions,GB
+Q7115353,Oxford High School,,,girls' school; high school; independent school,Oxford; Oxfordshire,1875,51.7733,-1.25944,0.0001,yes,,GB
+Q7115373,Oxford Institute of Legal Practice,,,law school,Oxford,,51.7526,-1.2659,0.0001,yes,,GB
+Q82606,Pembroke College,,,building complex; charitable organization; college of the University of Oxford,Oxford,1624,51.75,-1.257778,1e-06,yes,,GB
+Q956501,Pembroke College,,,college of the University of Cambridge; university building,Cambridge,1347,52.2017,0.1192,0.00027777777777778,yes,,GB
+Q650068,Peterhouse,,,college of the University of Cambridge; university building,Cambridge,1284,52.2009,0.1184,0.00027777777777778,yes,,GB
+Q7189777,"Physwick Hostel, Cambridge",,,residential college,,1393,52.206594,0.116828,1e-08,yes,,GB
+Q26547598,"Potternewton Park Mansion, Annex To Park Lane College",,,college; country house,Leeds,,53.821086,-1.523523,1e-06,yes,,GB
+Q765642,Queens' College,,,college of the University of Cambridge; university building,Cambridge,1448,52.202222,0.114722,0.00027777777777778,yes,,GB
+Q63198474,Reuben College,,,college of the University of Oxford,,2019,51.7584,-1.2554,1e-06,yes,,GB
+Q2147035,Rewley Abbey,,,abbey; college of the University of Oxford; university building,Oxford,1201,51.7543,-1.26815,1e-06,yes,,GB
+Q1247564,Robinson College,,,college of the University of Cambridge; university building,Cambridge,1977,52.204722,0.105278,0.00027777777777778,yes,,GB
+Q1627864,Ruskin College,,,college; further education college; higher education institution,Oxford; Oxfordshire,1899,51.766243,-1.21486,1e-05,yes,,GB
+Q7761877,Ruskin School of Drawing and Fine Art,,,art academy,,1871,51.7525,-1.25056,0.0001,yes,,GB
+Q4119233,Saïd Business School,,,business school,Oxford,1996,51.7536,-1.2684,0.0001,yes,,GB
+Q7432378,"School of Architecture, Oxford Brookes University",,,architecture school,Oxford,1927,51.7546,-1.2228,0.0001,yes,,GB
+Q7432402,"School of Clinical Medicine, University of Cambridge",,,faculty,Cambridge,1842,52.176,0.142,1e-06,yes,,GB
+Q2747894,Scott Polar Research Institute,,,higher education institution,Cambridge,1920,52.1984,0.126236,0.0001,yes,,GB
+Q767650,Selwyn College,,,charitable organization; college of the University of Cambridge; university building,Cambridge,1882,52.200833,0.105556,0.00027777777777778,yes,,GB
+Q327116,Sidney Sussex College,,,college of the University of Cambridge; school building; university building,Cambridge,1596,52.207222,0.120278,0.00027777777777778,yes,,GB
+Q774489,Somerville College,,,charitable organization; college of the University of Oxford; university building,Oxford,1879,51.759167,-1.2625,0.00027777777777778,yes,,GB
+Q1819342,St Anne's College,,,charitable organization; college of the University of Oxford,Oxford,1879,51.762222,-1.261944,1e-06,yes,,GB
+Q2035359,St Antony's College,,,charitable organization; college of the University of Oxford; university building,Oxford,1950,51.76315,-1.262903,1e-06,yes,,GB
+Q111915757,"St Bernard's College, Oxford",,,college of the University of Oxford,Oxford,,51.75612,-1.258605,1e-05,yes,,GB
+Q256754,St Catharine's College,,,college of the University of Cambridge; school building; university building,Cambridge,1473,52.203,0.1169,0.00027777777777778,yes,,GB
+Q2706734,St Catherine's College,,,charitable organization; college of the University of Oxford; university building,Oxford,1962,51.7559,-1.2442,0.0001,yes,,GB
+Q1247550,St Cross College,,,college of the University of Oxford; university building,Oxford,1965,51.756389,-1.260278,1e-06,yes,,GB
+Q973884,St Edmund Hall,,,academic hall of the University of Oxford; charitable organization; college of the University of Oxford; university building,Oxford,1278,51.753056,-1.25,1e-06,yes,,GB
+Q779334,St Edmund's College,,,college of the University of Cambridge; university building,Cambridge,1896,52.212943,0.108675,0.00027777777777778,yes,,GB
+Q67149110,St Helen and St Katharine,,,girls' school; independent school,Oxfordshire,1980,51.676331,-1.296637,1e-05,yes,,GB
+Q1465651,St Hilda's College,,,charitable organization; college of the University of Oxford,Oxford,1893,51.748889,-1.245278,1e-06,yes,,GB
+Q128497,St Hugh's College,,,charitable organization; college of the University of Oxford; university building,Oxford,1886,51.766389,-1.263611,0.00027777777777778,yes,,GB
+Q609646,St John's College,,,charitable organization; college of the University of Oxford,Oxford,1555,51.75612,-1.258605,1e-06,yes,,GB
+Q691283,St John's College,,,charitable organization; college of the University of Cambridge; university building,Cambridge,1511,52.208056,0.116667,0.00027777777777778,yes,,GB
+Q7594477,St Mary's College,,,college of the University of Oxford,,1435,51.7528,-1.2596,0.0001,yes,,GB
+Q7594526,St Mary's School,,,boarding school; girls' school; independent school,Cambridge; Cambridgeshire,1898,52.1952,0.126891,0.0001,yes,,GB
+Q2487322,St Peter's College,,,charitable organization; college of the University of Oxford,Oxford,1929,51.752762,-1.260721,1e-06,yes,,GB
+Q16900963,Swallow Hill Community College,,,community college,Leeds,2009,53.7946,-1.6064,0.0015208110474695,no,coordinate precision 0.0015208110474695 deg,GB
+Q958470,Templeton College,,,college of the University of Oxford,Kennington,1965,51.725025,-1.253369,1e-06,yes,,GB
+Q73094,The Queen's College,,,charitable organization; college of the University of Oxford; university building,Oxford,1341,51.753333,-1.251111,0.00027777777777778,yes,,GB
+Q73079,Trinity College,,,charitable organization; college of the University of Oxford; university building,Oxford,1555,51.755278,-1.256944,0.00027777777777778,yes,,GB
+Q332342,Trinity College,,,academic department; charitable organization; college of the University of Cambridge; educational institution; school building; university; university building,Cambridge,1546,52.206944,0.116944,0.00027777777777778,yes,,GB
+Q1244704,Trinity Hall,,,charitable organization; college; college of the University of Cambridge; university building,Cambridge,1350,52.205833,0.116111,0.00027777777777778,yes,,GB
+Q81087,"University College, Oxford",,,building complex; charitable organization; college of the University of Oxford,Oxford,1249,51.752453,-1.251996,1e-06,yes,,GB
+Q954035,University of Bradford,,,educational institution; educational organization; organization; public university; university,Bradford,1832,53.79155,-1.767211,2.7777777777778e-06,yes,,GB
+Q35794,University of Cambridge,,,collegiate university; educational organization; public research university,Cambridgeshire,1209,52.205356,0.113157,1e-08,yes,,GB
+Q86005293,University of Cambridge Faculty of Architecture and History of Art,,,faculty,,,52.198413,0.121552,1e-06,yes,,GB
+Q86005297,University of Cambridge Faculty of Biology,,,faculty,,,52.201525,0.116476,1e-06,yes,,GB
+Q86005301,University of Cambridge Faculty of Earth Sciences and Geography,,,faculty,,,52.2029,0.121546,1e-06,yes,,GB
+Q86015345,University of Cambridge Faculty of Economics,,,faculty,,,52.201012,0.108491,1e-06,yes,,GB
+Q86005302,University of Cambridge Faculty of English,,,faculty,,,52.202474,0.108662,1e-06,yes,,GB
+Q86005308,University of Cambridge Faculty of Modern and Medieval Languages,,,faculty,,,52.200835,0.110824,1e-06,no,point shared by 3 institutions,GB
+Q86005313,University of Cambridge Faculty of Physics and Chemistry,,,faculty; faculty of physics,,,52.214572,0.095329,1e-06,yes,,GB
+Q86005316,University of Cambridge Faculty of Veterinary Medicine,,,faculty of veterinary medicine,,,52.210719,0.088458,1e-06,yes,,GB
+Q503424,University of Leeds,,,educational organization; public research university,,1904,53.807222,-1.551667,0.00027777777777778,yes,,GB
+Q34433,University of Oxford,,,collegiate university; educational organization; exempt charity; higher education institution; public university,Oxford,1096,51.755,-1.255,0.00027777777777778,yes,,GB
+Q86005279,University of Oxford Faculty of English Language and Literature,,,faculty,,,51.757263,-1.248139,1e-06,yes,,GB
+Q86005290,University of Oxford Faculty of Music,,,faculty,,,51.748617,-1.2557,2.7777777777778e-06,yes,,GB
+Q2537765,Wadham College,,,charitable organization; college of the University of Oxford; university building,Oxford,1610,51.755871,-1.254593,1e-06,yes,,GB
+Q15990352,Westfield House,,,college,,,52.2152,0.10898,0.014661646463296,no,coordinate precision 0.014661646463296 deg,GB
+Q5407122,Westminster College,,,college,,1851,51.7403,-1.29194,0.014507045728339,no,coordinate precision 0.014507045728339 deg,GB
+Q7989147,Westminster College,,,charitable organization; college,,,52.2104,0.111933,0.0001,yes,,GB
+Q2007225,Wolfson College,,,charitable organization; college of the University of Oxford; university building,Oxford,1965,51.770977,-1.255263,0.00027777777777778,yes,,GB
+Q1244726,Wolfson College,,,college of the University of Cambridge; university building,Cambridge,1965,52.198349,0.100914,0.00027777777777778,yes,,GB
+Q780745,Worcester College,,,building complex; charitable organization; college of the University of Oxford,Oxford,1714,51.754971,-1.263701,1e-06,yes,,GB
+Q96415626,Wychwood School,,,boarding school; girls' school; independent school; school,Oxfordshire,1932,51.766923,-1.261058,1e-05,yes,several coordinates on Wikidata,GB
+Q19945990,Yusuf Hamied Department of Chemistry,,,faculty,Cambridge,,52.1981,0.1256,0.0001,yes,,GB

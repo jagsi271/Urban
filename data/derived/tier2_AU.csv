@@ -1,0 +1,111 @@
+id,name,aishe_code,aishe_kind,wikidata_types,admin_area,inception,lat,lon,precision_deg,usable,note,country
+Q4653337,APM College of Business and Communication,,,business school,New South Wales,1986,-33.8356,151.2077,2.77777777778e-06,yes,,AU
+Q4652015,Academy of Information Technology,,,higher education institution,New South Wales,,-33.881942,151.195257,0.00033399660630035,yes,,AU
+Q135525022,Academy of Music and Performing Arts,,,nonprofit organization; private university,New South Wales,2000,-33.887242,151.204345,1e-07,yes,,AU
+Q105200722,Actors Centre Australia,,,drama school; university,New South Wales,,-33.887162,151.1577,1e-05,yes,,AU
+Q4823780,Australian Academy of Design,,,art academy; higher education institution,Victoria,1998,-37.8287,144.941,0.0001,yes,,AU
+Q4824008,Australian College of Optometry,,,college,Victoria,1939,-37.7956,144.966,0.0001,yes,,AU
+Q4824010,Australian College of Physical Education,,,college,City of Parramatta,1917,-33.84529,151.07482,1e-05,yes,,AU
+Q781404,Australian Film Television and Radio School,,,Australian Government body; film school; nonprofit organization; production company,New South Wales,1973,-33.8946,151.2285,0.0001,yes,,AU
+Q4824219,Australian Graduate School of Management,,,business school,New South Wales,1977,-33.918611,151.235556,0.00027777777777778,yes,,AU
+Q4879120,Bedford College,,,college,New South Wales,1944,-33.8853,151.183,0.0001,yes,,AU
+Q4912221,Billy Blue College of Design,,,art academy,New South Wales,2013,-33.883936,151.209399,2.7777777777778e-08,yes,,AU
+Q4951533,Box Hill Institute,,,TAFE institute,Victoria,1924,-37.8165,145.119,0.0001,yes,,AU
+Q4999957,Burnley College,,,college,Victoria,,-37.828,145.021,0.001,yes,,AU
+Q5033651,Canterbury Girls Secondary College,,,girls' high school,City of Boroondara; Victoria,1928,-37.82,145.0694,0.0001,yes,,AU
+Q24089872,Catholic Institute of Sydney,,,nonprofit organization; residential college,New South Wales,1954,-33.873327,151.083138,0.00033396289016617,yes,,AU
+Q108731611,Catholic Theological College,,,academic institution; college,Melbourne,1972,-37.80911,144.98055,2.7777777777778e-07,yes,,AU
+Q5172641,"Corpus Christi College, Melbourne",,,Catholic seminary,Victoria,1923,-37.8025,144.969,0.0001,yes,,AU
+Q5245816,Deakin Business School,,,business school,Victoria,,-37.8456,145.11,0.0001,yes,,AU
+Q7983936,Excelsia University College,,,church college; institute,New South Wales,1989,-33.8579,151.147,0.0001,yes,,AU
+Q7895733,"Faculty of Fine Arts and Music, University of Melbourne",,,faculty,Victoria,1972,-37.8244,144.968,0.0001,yes,,AU
+Q24090142,"Glenn College, La Trobe University",,,residential college,Victoria,,-37.720449,145.052076,0.00027777777777778,yes,,AU
+Q5592015,Graduate House,,,residential college,Victoria,,-37.8007,144.961,0.0001,yes,,AU
+Q17004535,Hillsong International Leadership College,,,college; seminary,New South Wales,1983,-33.897895,151.208872,0.00033405907875534,yes,,AU
+Q17051753,Indigenous Law Centre,,,law school,New South Wales,,-33.916944,151.227778,0.00027777777777778,yes,,AU
+Q6050981,International House,,,residential college,Victoria,1957,-37.7883,144.958,0.0001,yes,,AU
+Q22271892,"International House, The University of Sydney",,,residential college,New South Wales,1967,-33.8883,151.1928,0.01082143083778,no,coordinate precision 0.01082143083778 deg,AU
+Q55612493,JMC Academy,,,academic institution; college,New South Wales; Queensland; Victoria,1982,-33.8791,151.196872,1e-07,yes,several coordinates on Wikidata,AU
+Q6153258,Janet Clarke Hall,,,nonprofit organization; residential college,Victoria,1961,-37.7948,144.959,0.0001,yes,,AU
+Q28922053,Julian Ashton Art School,,,art academy,City of Sydney,,-33.85996,151.208404,1e-08,yes,,AU
+Q6413291,"Kingsley College, Melbourne",,,college; spiritual education institution,Victoria,,-37.716111,144.947778,0.00027777777777778,yes,,AU
+Q1478723,La Trobe University,,,open-access publisher; public university,Victoria,1967,-37.72179,145.047909,0.00027777777777778,yes,,AU
+Q6721694,MacRobertson Girls High School,,,girls' high school,City of Melbourne; Victoria,1905,-37.8364,144.971,0.0001,yes,,AU
+Q741082,Macquarie University,,,public university,Sydney,1964,-33.775259,151.112915,0.00027777777777778,yes,,AU
+Q6725020,Macquarie University Faculty of Business and Economics,,,business school; faculty,New South Wales,1964,-33.7718,151.116,0.0001,yes,,AU
+Q23013736,Mary Andrews College,,,Bible college; academic institution,New South Wales,1891,-33.874,151.2054,0.00033396552353872,yes,,AU
+Q6811735,Melbourne Business School,,,business school,Victoria,1956,-37.8014,144.961,0.0001,yes,,AU
+Q6811806,Melbourne Institute of Technology,,,technical school,Victoria,1996,-37.81,144.961,0.0113703882855,no,coordinate precision 0.0113703882855 deg,AU
+Q6811823,Melbourne Law School,,,faculty; graduate school; law school; school,Victoria,1857,-37.8022,144.96,0.0001,yes,,AU
+Q17012431,Melbourne School of Engineering,,,engineering school; faculty,Victoria,,-37.79954,144.96177,1e-05,yes,,AU
+Q6811896,Melbourne Teachers' College,,,school of pedagogy; set,Victoria,,-37.7998,144.9632,0.0001,yes,,AU
+Q29025946,"Menzies College, La Trobe",,,residential college,Victoria,,-37.721739,145.051924,0.00035054738404226,yes,,AU
+Q6898247,Monash University Faculty of Art & Design,,,art academy; faculty,Victoria,,-37.8768,145.04401,2.77777777778e-06,yes,,AU
+Q6908243,Moore Theological College,,,college; seminary,New South Wales,1856,-33.891514,151.187789,0.00027777777777778,yes,,AU
+Q6912576,Morling College,,,college; seminary,New South Wales,1916,-33.779,151.114,0.001,yes,,AU
+Q4824320,Navitas College of Public Safety,,,college,Victoria,,-37.8095,144.958,0.0001,yes,,AU
+Q7018440,Newman College,,,historical cultural heritage site; residential college,City of Melbourne; Victoria,1918,-37.795,144.964,0.001,yes,,AU
+Q7103440,Ormond College,,,residential college,Victoria,,-37.7935,144.964,0.0001,yes,,AU
+Q14979622,Our Lady of the Sacred Heart College,,,girls' high school; secondary school,City of Randwick,1897,-33.91185,151.219895,0.00033411376738791,yes,,AU
+Q7187800,Photography Studies College,,,photography school,Victoria,1973,-37.8221,144.966,0.0001,yes,,AU
+Q7240787,Presbyterian Ladies' College,,,nonprofit organization; school; women's college,Victoria,1874,-37.847778,145.106389,0.00027777777777778,yes,,AU
+Q7240806,Presbyterian Theological College,,,college,Victoria,1866,-37.7974,145.119,0.0001,yes,,AU
+Q7269954,Queen's College,,,residential college,Victoria,,-37.7935,144.964,0.0001,yes,,AU
+Q7277004,RMIT Graduate School of Business and Law,,,business school,Victoria,,-37.8078,144.963,0.0001,no,point shared by 6 institutions,AU
+Q7277014,RMIT School of Art,,,art academy; faculty,City of Melbourne; Victoria,1917,-37.8078,144.963,0.0001,no,point shared by 6 institutions,AU
+Q7277017,RMIT School of Business IT and Logistics,,,business school,Victoria,,-37.8078,144.963,0.0001,no,point shared by 6 institutions,AU
+Q7277020,RMIT School of Creative Media,,,faculty; school,Victoria,,-37.8078,144.963,0.0001,no,point shared by 6 institutions,AU
+Q14935278,RMIT School of Media and Communication,,,faculty; journalism school,Victoria,,-37.8078,144.963,0.011370049526777,no,coordinate precision 0.011370049526777 deg; point shared by 6 institutions,AU
+Q7277016,RMIT School of Vocational Business Education,,,business school,Victoria,,-37.8078,144.963,0.0001,no,point shared by 6 institutions,AU
+Q1057890,RMIT University,,,production company; public university,Victoria,1887,-37.807778,144.963333,0.00027777777777778,yes,,AU
+Q7282570,Raffles College of Design and Commerce,,,college,New South Wales,1978,-33.8389,151.209,0.0001,yes,,AU
+Q7333016,Ridley Melbourne,,,college,Victoria,1910,-37.7839,144.958,0.0001,yes,,AU
+Q7347631,Robert Menzies College,,,nonprofit organization; residential college,New South Wales,1999,-33.773333,151.120278,0.010807427805173,no,coordinate precision 0.010807427805173 deg,AU
+Q7389111,SCEGGS Darlinghurst,,,Church of England school; girls' school,New South Wales,1895,-33.875833,151.218333,0.00027777777777778,yes,,AU
+Q7415659,"Sancta Sophia College, University of Sydney",,,residential college,New South Wales,,-33.8873,151.181,0.0001,yes,,AU
+Q7592384,"St Andrew's College, University of Sydney",,,residential college,New South Wales,,-33.891234,151.183516,0.010821803069452,no,coordinate precision 0.010821803069452 deg,AU
+Q7592389,St Andrew's Greek Orthodox Theological College,,,college; educational institution; seminary,Redfern,1986,-33.889,151.202,0.001,yes,,AU
+Q7593380,St Hilda's College,,,residential college,City of Melbourne,,-37.7925,144.962,0.0001,yes,,AU
+Q7593580,St John's College,,,residential college,New South Wales,1858,-33.8887,151.182,0.0001,yes,,AU
+Q7594484,St Mary's College,,,nonprofit organization; residential college,Victoria,1920,-37.7961,144.964,0.0001,yes,,AU
+Q7595092,St Patrick's Seminary,,,Catholic seminary,New South Wales,1889,-33.804,151.294,1e-06,yes,,AU
+Q7658391,Swinburne Residential College,,,residential college,Hawthorn; Victoria,,-37.8203,145.038,0.0001,yes,,AU
+Q787234,Swinburne University of Technology,,,nonprofit organization; public university,Victoria,1908,-37.821111,145.038333,0.00027777777777778,yes,,AU
+Q3506810,Sydney College of the Arts,,,art academy,New South Wales,1974,-33.8653,151.163,0.0001,yes,,AU
+Q136488329,Sydney Community College,,,university,New South Wales,,-33.8665,151.1733,0.0001,yes,,AU
+Q2510091,Sydney Conservatorium of Music,,,conservatory,New South Wales,1916,-33.863455,151.214353,0.00027777777777778,yes,,AU
+Q7659927,Sydney Film School,,,film school,New South Wales,,-33.901055,151.207885,0.00033407145926237,yes,,AU
+Q7660015,Sydney Law School,,,faculty; law school,New South Wales,,-33.869,151.211,0.001,yes,,AU
+Q7660042,Sydney Missionary and Bible College,,,Bible college; college,New South Wales,1916,-33.890382,151.107207,1e-08,yes,,AU
+Q7660065,Sydney Nursing School,,,nursing school,New South Wales,1991,-33.888599,151.177602,0.00033402266933461,yes,,AU
+Q98140286,TAFE NSW Eora,,,TAFE institute,New South Wales,1987,-33.89183,151.192897,1e-06,yes,,AU
+Q48769587,The College of Law,,,law school,New South Wales,1974,-33.821853,151.194853,0.00033376173763202,yes,,AU
+Q58204986,"The Women's College building, Newtown",,,residential college,New South Wales,,-33.8907,151.1866,2.7777777777778e-06,yes,,AU
+Q7775585,"The Women's College, University of Sydney",,,residential college,New South Wales,1892,-33.890799,151.18648,0.010821747878321,no,coordinate precision 0.010821747878321 deg,AU
+Q7827033,Torrens University Australia,,,private university,New South Wales,2012,-33.883936,151.209399,1e-08,yes,,AU
+Q7842696,Trinity College,,,nonprofit organization; residential college,Victoria,1872,-37.7948,144.959,0.0011368048524753,no,coordinate precision 0.0011368048524753 deg,AU
+Q7895923,UNSW Art & Design,,,art academy; faculty,New South Wales,,-33.8839,151.22,0.0001,yes,,AU
+Q4824644,UNSW Business School,,,business school; faculty,New South Wales,2006,-33.916867,151.229897,0.00033413343786753,yes,,AU
+Q7865386,UNSW Faculty of Built Environment,,,faculty,New South Wales,,-33.917939,151.230123,1e-05,yes,,AU
+Q7865388,UNSW Faculty of Law,,,faculty; faculty of law,New South Wales,,-33.917093,151.22789,1e-05,yes,,AU
+Q17028259,"UNSW Hall, University of New South Wales",,,residential college,New South Wales,,-33.916098,151.230343,1e-06,yes,,AU
+Q17028269,"UNSW Residential Communities, University of New South Wales",,,residential college,Kensington,2001,-33.917778,151.231111,0.010825173088942,no,coordinate precision 0.010825173088942 deg,AU
+Q7865400,UNSW School of Photovoltaic and Renewable Energy Engineering,,,faculty,New South Wales,2006,-33.917518,151.226828,0.00033413599064331,yes,,AU
+Q7887741,United Faculty of Theology,,,faculty,Victoria,1969,-37.793444,144.962444,2.7777777777778e-05,yes,,AU
+Q7894609,University College,,,nonprofit organization; residential college,Victoria,1938,-37.7917,144.959,0.0001,yes,,AU
+Q1467920,University of Divinity,,,collegiate university,Melbourne,1910,-37.805631,145.036722,2.77777777778e-06,yes,,AU
+Q319078,University of Melbourne,,,open-access publisher; public university,Melbourne,1853,-37.7963,144.9614,2.77777777778e-06,yes,,AU
+Q734764,University of New South Wales,,,production company; public research university; research institute,Kensington,1949,-33.916921,151.232514,0.00027777777777778,yes,,AU
+Q487556,University of Sydney,,,nonprofit organization; public research university,New South Wales,1850,-33.8875,151.19,0.00027777777777778,yes,,AU
+Q7896376,"University of Sydney Faculty of Architecture, Design and Planning",,,architecture school; faculty,Camperdown,1920,-33.8888,151.1921,0.0001,yes,,AU
+Q7896380,University of Sydney Faculty of Dentistry,,,faculty,Surry Hills,1901,-33.884556,151.207755,0.00033400683943297,yes,,AU
+Q55074905,University of Sydney Faculty of Medicine and Health,,,faculty,New South Wales,2018,-33.888599,151.177602,0.00033402266933461,yes,,AU
+Q7896389,University of Sydney School of Biological Sciences,,,faculty,Camperdown,,-33.888255,151.190873,0.00033402132231902,yes,,AU
+Q7896392,University of Sydney School of Molecular Bioscience,,,faculty,Camperdown,2001,-33.890429,151.191319,0.0003340298355293,yes,,AU
+Q7896394,University of Sydney School of Physics,,,faculty,Camperdown,,-33.888025,151.187134,0.00033402042171091,yes,,AU
+Q1145731,University of Technology Sydney,,,nonprofit organization; public university,New South Wales,1988,-33.883255,151.200408,1e-08,yes,,AU
+Q180514,Victoria University,,,public university,Victoria,1916,-37.794167,144.9,0.00027777777777778,yes,,AU
+Q7927185,Victorian Artists Society,,,art academy; artist collective; building; nonprofit organization,Victoria,1887,-37.80932,144.97631,1e-05,yes,,AU
+Q27530148,Victorian College of the Arts,,,art academy; campus,Victoria,1972,-37.8248,144.9702,1e-06,yes,,AU
+Q7983886,Wesley College,,,nonprofit organization; residential college,New South Wales,1917,-33.889245,151.185865,0.010821550760515,no,coordinate precision 0.010821550760515 deg,AU
+Q8004456,William Angliss Institute,,,TAFE institute; cooking school; nonprofit organization,Victoria,1940,-37.8128,144.954,0.0001,yes,,AU

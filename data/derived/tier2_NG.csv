@@ -1,0 +1,42 @@
+id,name,aishe_code,aishe_kind,wikidata_types,admin_area,inception,lat,lon,precision_deg,usable,note,country
+Q107478056,"Ansar-Ud-Deen College of Education, Isolo",,,college; school of education,Isolo; Lagos State,1953,6.533421,3.325036,1e-08,yes,,NG
+Q99298320,Babcock University School of Law and Security Studies,,,law school,,,6.631626,3.343258,1e-06,yes,,NG
+Q105605633,"College of Medicine, University of Lagos",,,faculty,,1962,6.517615,3.354867,1e-08,yes,,NG
+Q107478079,"Corner Stone College of Education, Ikeja",,,school of education,Ikeja; Lagos State,,6.623454,3.349236,1e-08,yes,,NG
+Q107478104,"Corona College of Education, Lekki",,,school of education,Lagos State,2014,6.546791,3.366435,1e-08,yes,,NG
+Q13140628,"Delta State University, Abraka",,,nonprofit organization; public university; research university,Abraka,1992,6.51667,3.38611,0.0090415715419938,no,coordinate precision 0.0090415715419938 deg,NG
+Q25045429,Dowen College,,,college,Lekki,,6.43756,3.46437,1e-05,yes,,NG
+Q126118318,Edgewood College,,,college; school,Lagos,2010,6.45615,3.474026,1e-08,yes,,NG
+Q25203437,Federal College of Education(Technical) Akoka,,,educational institution; school of education,Lagos,1967,6.5261,3.3921,0.0001,yes,,NG
+Q5440063,Federal College of Fisheries and Marine Technology,,,college,Lagos State,1969,6.420833,3.411667,0.00027777777777778,yes,,NG
+Q107552716,"Federal College of Orthopaedic Technology, Igbobi",,,college,Lagos State,2008,6.531671,3.3708,1e-08,yes,,NG
+Q130551222,Grace Polytechnic Lagos,,,polytechnic,Lagos State,1999,6.502426,3.356645,1e-06,yes,,NG
+Q16733645,Igbobi College,,,college,Yaba,1932,6.532205,3.372114,1e-08,yes,,NG
+Q16733668,Institute for Industrial Technology,,,university,Lagos State,2000,6.575278,3.281389,0.00027777777777778,yes,,NG
+Q138357062,"Isaac Balami University of Aeronautics and Management,",,,university,Lagos,2025,6.549201,3.351563,1e-08,yes,,NG
+Q6086028,Isolog schools,,,university,Lagos,1998,6.647009,3.358919,1e-06,yes,,NG
+Q6472594,Lagos Business School,,,university,,1991,6.45,3.4,1e-06,yes,,NG
+Q6510876,Lebanese Community School,,,school; university,,1964,6.508166,3.373496,1e-08,yes,,NG
+Q24893128,Methodist Girls' High School,,,girls' school; high school,,,6.503592,3.374658,1e-08,yes,,NG
+Q19604474,Nigerian Academy of Engineering,,,academy,,1997,6.514782,3.398108,1e-06,yes,,NG
+Q21015871,Nigerian Academy of Science,,,academy of sciences,,1977,6.514297,3.386924,2.7777777777778e-08,yes,,NG
+Q134716511,Nigerian University of Technology and Management,,,university,,2019,6.449444,3.354722,0.00027777777777778,yes,,NG
+Q129396350,"Royal COE, Ikeja, Lagos State",,,college,Lagos State,,6.605874,3.349149,2.7777777777778e-08,yes,,NG
+Q129359494,St. Augustine College of Education,,,college,Akoka,1971,6.523949,3.38435,1e-07,yes,,NG
+Q107477978,"St. Augustine College of Education (Project Time), Lagos",,,school of education,,,6.524184,3.387064,1e-08,yes,,NG
+Q107478070,"St. Augustine College of Education Akoka, Lagos",,,school of education,,,6.52412,3.386882,1e-08,yes,,NG
+Q107717843,Trinity University,,,educational institution; school; university,Ogun State,,6.505465,3.383795,1e-08,yes,,NG
+Q100945134,University of  Lagos Faculty of Business Administration,,,business school,,,6.52086,3.399541,1e-08,yes,,NG
+Q1782980,University of Lagos,,,public university; university,Lagos,1962,6.516667,3.386111,0.00027777777777778,yes,,NG
+Q100945124,University of Lagos Department of Civil and Environmental Engineering,,,engineering school,,,6.534702,3.388568,1e-08,yes,,NG
+Q100945132,University of Lagos Faculty of Arts,,,faculty,,,6.52011,3.398046,1e-08,yes,,NG
+Q100945136,University of Lagos Faculty of Education,,,faculty,,,6.517108,3.385642,1e-08,yes,,NG
+Q100945139,University of Lagos Faculty of Engineering,,,engineering school,,,6.518362,3.399442,1e-08,yes,,NG
+Q100945141,University of Lagos Faculty of Environmental Sciences,,,faculty,,,6.517759,3.387398,1e-08,yes,,NG
+Q100945143,University of Lagos Faculty of Law,,,law school,,,6.525899,3.400328,1e-08,yes,,NG
+Q99289598,University of Lagos Faculty of Pharmacy,,,faculty of pharmacy,,,6.51805,3.387519,1e-08,yes,,NG
+Q100945145,University of Lagos Faculty of Science,,,campus radio; faculty,,,6.515324,3.399325,1e-08,yes,,NG
+Q100945147,University of Lagos Faculty of Social Sciences,,,faculty,,,6.516137,3.391717,1e-08,yes,,NG
+Q7937706,Vivian Fowler Memorial College for Girls,,,girls' school; school,,1991,6.60878,3.36112,1e-05,yes,,NG
+Q129285335,West Midlands Open University,,,academic institution; university,Oyo State,2023,6.609546,3.33608,1e-08,yes,,NG
+Q8046341,Yaba College of Technology,,,polytechnic,Lagos,1947,6.617194,3.32,2.7777777777778e-05,yes,,NG

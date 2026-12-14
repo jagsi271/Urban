@@ -14,6 +14,106 @@
     "unknown": 2,
     "college; standalone institution": 1
    }
+  },
+  "GB": {
+   "source": "Wikidata Query Service (CC0)",
+   "selection": "higher-education institutions (Q38723 and subclasses) with a coordinate, within 15 km of a Tier 1 point",
+   "pulled_at": "2026-12-14 20:11 UTC",
+   "institutions": 175,
+   "usable_for_counts": 164,
+   "by_aishe_kind": {
+    "unknown": 175
+   }
+  },
+  "US": {
+   "source": "Wikidata Query Service (CC0)",
+   "selection": "higher-education institutions (Q38723 and subclasses) with a coordinate, within 15 km of a Tier 1 point",
+   "pulled_at": "2026-12-14 20:14 UTC",
+   "institutions": 109,
+   "usable_for_counts": 98,
+   "by_aishe_kind": {
+    "unknown": 109
+   }
+  },
+  "KR": {
+   "source": "Wikidata Query Service (CC0)",
+   "selection": "higher-education institutions (Q38723 and subclasses) with a coordinate, within 15 km of a Tier 1 point",
+   "pulled_at": "2026-12-14 20:16 UTC",
+   "institutions": 142,
+   "usable_for_counts": 135,
+   "by_aishe_kind": {
+    "unknown": 142
+   }
+  },
+  "CN": {
+   "source": "Wikidata Query Service (CC0)",
+   "selection": "higher-education institutions (Q38723 and subclasses) with a coordinate, within 15 km of a Tier 1 point",
+   "pulled_at": "2026-12-14 20:18 UTC",
+   "institutions": 23,
+   "usable_for_counts": 14,
+   "by_aishe_kind": {
+    "unknown": 23
+   }
+  },
+  "QA": {
+   "source": "Wikidata Query Service (CC0)",
+   "selection": "higher-education institutions (Q38723 and subclasses) with a coordinate, within 15 km of a Tier 1 point",
+   "pulled_at": "2026-12-14 20:36 UTC",
+   "institutions": 11,
+   "usable_for_counts": 11,
+   "by_aishe_kind": {
+    "unknown": 11
+   }
+  },
+  "AE": {
+   "source": "Wikidata Query Service (CC0)",
+   "selection": "higher-education institutions (Q38723 and subclasses) with a coordinate, within 15 km of a Tier 1 point",
+   "pulled_at": "2026-12-14 20:38 UTC",
+   "institutions": 20,
+   "usable_for_counts": 18,
+   "by_aishe_kind": {
+    "unknown": 20
+   }
+  },
+  "AU": {
+   "source": "Wikidata Query Service (CC0)",
+   "selection": "higher-education institutions (Q38723 and subclasses) with a coordinate, within 15 km of a Tier 1 point",
+   "pulled_at": "2026-12-14 20:58 UTC",
+   "institutions": 110,
+   "usable_for_counts": 96,
+   "by_aishe_kind": {
+    "unknown": 110
+   }
+  },
+  "ZA": {
+   "source": "Wikidata Query Service (CC0)",
+   "selection": "higher-education institutions (Q38723 and subclasses) with a coordinate, within 15 km of a Tier 1 point",
+   "pulled_at": "2026-12-14 20:59 UTC",
+   "institutions": 34,
+   "usable_for_counts": 24,
+   "by_aishe_kind": {
+    "unknown": 34
+   }
+  },
+  "KE": {
+   "source": "Wikidata Query Service (CC0)",
+   "selection": "higher-education institutions (Q38723 and subclasses) with a coordinate, within 15 km of a Tier 1 point",
+   "pulled_at": "2026-12-14 21:01 UTC",
+   "institutions": 31,
+   "usable_for_counts": 26,
+   "by_aishe_kind": {
+    "unknown": 31
+   }
+  },
+  "NG": {
+   "source": "Wikidata Query Service (CC0)",
+   "selection": "higher-education institutions (Q38723 and subclasses) with a coordinate, within 15 km of a Tier 1 point",
+   "pulled_at": "2026-12-14 21:18 UTC",
+   "institutions": 41,
+   "usable_for_counts": 40,
+   "by_aishe_kind": {
+    "unknown": 41
+   }
   }
  },
  "categories": {
@@ -42,6 +142,213 @@
    "points": {
     "anchors": 34,
     "tier2": 4416
+   },
+   "buffers_m": [
+    500,
+    1000,
+    2000
+   ]
+  },
+  "AE": {
+   "source": "OpenStreetMap extract from Geofabrik (https://download.geofabrik.de/asia/gcc-states-latest.osm.pbf)",
+   "osm_snapshot": "2026-12-13T21:20:59Z",
+   "processed_at": "2026-12-14 20:19 UTC",
+   "features_read": 446846,
+   "features_by_group": {
+    "student_housing": 717,
+    "eateries": 24510,
+    "stationery_photocopy": 972,
+    "libraries_reading_rooms": 310,
+    "coaching": 365,
+    "transit_stops": 5131
+   },
+   "points": {
+    "anchors": 2,
+    "tier2": 0
+   },
+   "buffers_m": [
+    500,
+    1000,
+    2000
+   ]
+  },
+  "AU": {
+   "source": "OpenStreetMap extract from Geofabrik (https://download.geofabrik.de/australia-oceania/australia/victoria-latest.osm.pbf, https://download.geofabrik.de/australia-oceania/australia/new-south-wales-latest.osm.pbf)",
+   "osm_snapshot": "2026-12-13T21:20:59Z",
+   "processed_at": "2026-12-14 20:19 UTC",
+   "features_read": 1338952,
+   "features_by_group": {
+    "student_housing": 1170,
+    "eateries": 33653,
+    "stationery_photocopy": 479,
+    "libraries_reading_rooms": 1375,
+    "coaching": 388,
+    "transit_stops": 69991
+   },
+   "points": {
+    "anchors": 3,
+    "tier2": 0
+   },
+   "buffers_m": [
+    500,
+    1000,
+    2000
+   ]
+  },
+  "GB": {
+   "source": "OpenStreetMap extract from Geofabrik (https://download.geofabrik.de/europe/united-kingdom/england/west-yorkshire-latest.osm.pbf, https://download.geofabrik.de/europe/united-kingdom/england/oxfordshire-latest.osm.pbf, https://download.geofabrik.de/europe/united-kingdom/england/cambridgeshire-latest.osm.pbf)",
+   "osm_snapshot": "2026-12-13T21:20:59Z",
+   "processed_at": "2026-12-14 19:58 UTC",
+   "features_read": 361725,
+   "features_by_group": {
+    "student_housing": 594,
+    "eateries": 10291,
+    "stationery_photocopy": 113,
+    "libraries_reading_rooms": 694,
+    "coaching": 142,
+    "transit_stops": 21886
+   },
+   "points": {
+    "anchors": 3,
+    "tier2": 0
+   },
+   "buffers_m": [
+    500,
+    1000,
+    2000
+   ]
+  },
+  "KE": {
+   "source": "OpenStreetMap extract from Geofabrik (https://download.geofabrik.de/africa/kenya-latest.osm.pbf)",
+   "osm_snapshot": "2026-12-13T21:20:59Z",
+   "processed_at": "2026-12-14 20:15 UTC",
+   "features_read": 176854,
+   "features_by_group": {
+    "student_housing": 679,
+    "eateries": 3267,
+    "stationery_photocopy": 58,
+    "libraries_reading_rooms": 145,
+    "coaching": 181,
+    "transit_stops": 1131
+   },
+   "points": {
+    "anchors": 2,
+    "tier2": 0
+   },
+   "buffers_m": [
+    500,
+    1000,
+    2000
+   ]
+  },
+  "KR": {
+   "source": "OpenStreetMap extract from Geofabrik (https://download.geofabrik.de/asia/south-korea-latest.osm.pbf)",
+   "osm_snapshot": "2026-12-13T21:20:59Z",
+   "processed_at": "2026-12-14 20:12 UTC",
+   "features_read": 919391,
+   "features_by_group": {
+    "student_housing": 2118,
+    "eateries": 103985,
+    "stationery_photocopy": 930,
+    "libraries_reading_rooms": 3592,
+    "coaching": 1239,
+    "transit_stops": 108700
+   },
+   "points": {
+    "anchors": 2,
+    "tier2": 0
+   },
+   "buffers_m": [
+    500,
+    1000,
+    2000
+   ]
+  },
+  "NG": {
+   "source": "OpenStreetMap extract from Geofabrik (https://download.geofabrik.de/africa/nigeria-latest.osm.pbf)",
+   "osm_snapshot": "2026-12-13T21:20:59Z",
+   "processed_at": "2026-12-14 20:47 UTC",
+   "features_read": 518000,
+   "features_by_group": {
+    "student_housing": 649,
+    "eateries": 2626,
+    "stationery_photocopy": 46,
+    "libraries_reading_rooms": 94,
+    "coaching": 67,
+    "transit_stops": 1108
+   },
+   "points": {
+    "anchors": 1,
+    "tier2": 0
+   },
+   "buffers_m": [
+    500,
+    1000,
+    2000
+   ]
+  },
+  "QA": {
+   "source": "OpenStreetMap extract from Geofabrik (https://download.geofabrik.de/asia/gcc-states-latest.osm.pbf)",
+   "osm_snapshot": "2026-12-13T21:20:59Z",
+   "processed_at": "2026-12-14 20:05 UTC",
+   "features_read": 446846,
+   "features_by_group": {
+    "student_housing": 717,
+    "eateries": 24510,
+    "stationery_photocopy": 972,
+    "libraries_reading_rooms": 310,
+    "coaching": 365,
+    "transit_stops": 5131
+   },
+   "points": {
+    "anchors": 1,
+    "tier2": 0
+   },
+   "buffers_m": [
+    500,
+    1000,
+    2000
+   ]
+  },
+  "US": {
+   "source": "OpenStreetMap extract from Geofabrik (https://download.geofabrik.de/north-america/us/pennsylvania-latest.osm.pbf, https://download.geofabrik.de/north-america/us/california/norcal-latest.osm.pbf, https://download.geofabrik.de/north-america/us/michigan-latest.osm.pbf)",
+   "osm_snapshot": "2026-12-13T21:20:59Z",
+   "processed_at": "2026-12-14 20:46 UTC",
+   "features_read": 2454927,
+   "features_by_group": {
+    "student_housing": 3523,
+    "eateries": 72475,
+    "stationery_photocopy": 1324,
+    "libraries_reading_rooms": 4319,
+    "coaching": 1080,
+    "transit_stops": 47450
+   },
+   "points": {
+    "anchors": 3,
+    "tier2": 0
+   },
+   "buffers_m": [
+    500,
+    1000,
+    2000
+   ]
+  },
+  "ZA": {
+   "source": "OpenStreetMap extract from Geofabrik (https://download.geofabrik.de/africa/south-africa-latest.osm.pbf)",
+   "osm_snapshot": "2026-12-13T21:20:59Z",
+   "processed_at": "2026-12-14 20:56 UTC",
+   "features_read": 396843,
+   "features_by_group": {
+    "student_housing": 1273,
+    "eateries": 10466,
+    "stationery_photocopy": 187,
+    "libraries_reading_rooms": 734,
+    "coaching": 163,
+    "transit_stops": 6681
+   },
+   "points": {
+    "anchors": 1,
+    "tier2": 0
    },
    "buffers_m": [
     500,

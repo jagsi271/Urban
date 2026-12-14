@@ -1,0 +1,24 @@
+id,name,aishe_code,aishe_kind,wikidata_types,admin_area,inception,lat,lon,precision_deg,usable,note,country
+Q32180588,Guangdong Lingnan Institute of Technology,,,higher education institution; vocational school,Guangzhou; Qingyuan,2001,23.17135,113.41464,1e-05,yes,,CN
+Q15953010,Guangdong Nanhua Vocational College of Industry and Commerce,,,academic institution; higher education institution,Guangzhou,1993,23.077704,113.420959,0.00030139977202067,yes,,CN
+Q11061696,Guangdong Polytechnic Normal University,,,university,Guangzhou,1957,23.100556,113.285,0.00976623184047,no,coordinate precision 0.00976623184047 deg,CN
+Q5613646,Guangdong University of Finance and Economics,,,university,Guangzhou,1983,23.0894,113.355,0.0097654210136747,no,coordinate precision 0.0097654210136747 deg,CN
+Q716822,Guangdong University of Technology,,,university; university of technology,Guangzhou,1958,23.035921,113.391671,0.0097617640467657,no,coordinate precision 0.0097617640467657 deg,CN
+Q109345326,"Guanghua School of Stomatology, Sun Yat-sen University",,,faculty,,,23.130808,113.285206,2.7777777777778e-06,yes,,CN
+Q5613717,Guangzhou Academy of Fine Arts,,,university,Guangzhou,1953,23.095444,113.273028,2.7777777777778e-05,yes,,CN
+Q30262628,Guangzhou Maritime University,,,educational institution; university,Guangzhou,1964,23.094579,113.477901,1e-06,yes,,CN
+Q5613743,Guangzhou Sport University,,,university,Guangzhou,,23.1431,113.316,0.0097693287621506,no,coordinate precision 0.0097693287621506 deg,CN
+Q5613747,Guangzhou University,,,university,Guangzhou,2000,23.041055,113.364919,0.0097617495554927,no,coordinate precision 0.0097617495554927 deg,CN
+Q2687517,Jinan University,,,higher education institution; ministry-owned university; university,Guangzhou,1906,23.128,113.348,0.0097682287520456,no,coordinate precision 0.0097682287520456 deg,CN
+Q4569687,Lingnan University,,,academic institution; private university,Guangzhou,1888,23.099722,113.294167,0.00027777777777778,yes,,CN
+Q112676970,Private Hualian College,,,higher education institution,Guangzhou,,23.159772,113.399494,2.7777777777778e-06,yes,,CN
+Q7488457,Shanghai Institute of Visual Art,,,university,Shanghai,2005,31.048,121.202,0.00032364711982712,yes,,CN
+Q3152213,Shanghai University of International Business and Economics,,,university,Shanghai,1960,31.046547,121.217511,1e-08,yes,,CN
+Q7566809,South China Agricultural University,,,public university; research university,Guangzhou,1909,23.158222,113.348194,2.77778e-05,yes,,CN
+Q3551815,South China Normal University,,,university,Guangzhou,1933,23.1365,113.35,0.0097688478490849,no,coordinate precision 0.0097688478490849 deg,CN
+Q835366,South China University of Technology,,,higher education institution directly under Ministry of Education of the People’s Republic of China; public university; research university,Guangzhou,1952,23.155,113.34226,1e-05,yes,,CN
+Q178972,Sun Yat-sen University,,,higher education institution; higher education institution directly under Ministry of Education of the People’s Republic of China; public university; vice-ministerial level university,Guangdong; Guangzhou,1924,23.098278,113.292714,2.7777777777778e-06,yes,,CN
+Q26239,Whampoa Military Academy,,,military academy; military school,Huangpu District,1924,23.089583,113.420278,0.00027777777777778,yes,,CN
+Q60995464,Wushan Campus of South China University of Technology,,,university,Wushan Subdistrict,,23.155,113.342261,2.7777777777778e-06,yes,,CN
+Q8044545,Xinghai Conservatory of Music,,,academic institution; conservatory,Tianhe District,1932,23.1498,113.304,0.0097698171428167,no,coordinate precision 0.0097698171428167 deg,CN
+Q10884585,Zhongkai University of Agriculture and Engineering,,,academic institution; university,Guangzhou,1927,23.109625,113.276283,0.0097667659368008,no,coordinate precision 0.0097667659368008 deg,CN

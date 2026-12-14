@@ -1,0 +1,110 @@
+id,name,aishe_code,aishe_kind,wikidata_types,admin_area,inception,lat,lon,precision_deg,usable,note,country
+Q4671433,Academy of Chinese Culture and Health Sciences,,,private not-for-profit educational institution; university,Oakland,1982,37.806848,-122.2729,0.00035095100433111,yes,,US
+Q2822400,Academy of Natural Sciences of Drexel University,,,academy of sciences; learned society; natural history museum; nonprofit organization,Philadelphia,1812,39.95696,-75.17126,-1e-06,yes,,US
+Q337358,Academy of Vocal Arts,,,conservatory; nonprofit organization; private not-for-profit educational institution,Philadelphia,1934,39.948035,-75.173738,2.77777777778e-06,yes,,US
+Q4765090,Animation Mentor,,,higher education institution,Emeryville,2005,37.846611,-122.292814,2.77777777778e-06,yes,,US
+Q2864539,Art Institute of Philadelphia,,,art academy; private for-profit educational institution,Pennsylvania,,39.9513,-75.1681,0.0001,yes,,US
+Q4889733,Bennett S. LeBow College of Business,,,business school,Philadelphia,1891,39.9552,-75.1883,0.011718987975163,no,coordinate precision 0.011718987975163 deg,US
+Q4891998,Berkeley City College,,,community college; public educational institution of the United States; school,California,1974,37.8698,-122.27,0.0001,yes,,US
+Q4892009,Berkeley Digital Film Institute,,,film school,,,37.858472,-122.290511,2.77777777778e-06,yes,,US
+Q4951110,Bowles Hall,,,residential college,Berkeley,,37.873361,-122.252917,0.00027777777777778,yes,,US
+Q17511574,Boyer College of Music and Dance,,,university,,1962,39.9831,-75.1542,0.011723772060505,no,coordinate precision 0.011723772060505 deg,US
+Q995265,Bryn Mawr College,,,private not-for-profit educational institution; university; women's college,Lower Merion Township,1885,40.02639,-75.31361,1e-06,yes,,US
+Q1026804,California College of the Arts,,,art academy; private not-for-profit educational institution; university,Oakland; San Francisco,1907,37.8359,-122.25,0.0001,yes,,US
+Q5146625,College of Alameda,,,community college; public educational institution of the United States; school,California,1968,37.7822,-122.279,0.0001,yes,,US
+Q5146658,College of California,,,college,California,,37.8032,-122.27,0.0001,yes,,US
+Q2989707,Community College of Philadelphia,,,community college; public educational institution of the United States,Philadelphia,1965,40.106329,-74.97791,1e-08,yes,several coordinates on Wikidata,US
+Q5158997,Concordia University Ann Arbor,,,church college; private not-for-profit educational institution; private university,Ann Arbor,1963,42.274,-83.683,0.001,yes,,US
+Q5165598,Contra Costa College,,,community college; public educational institution of the United States; school,California,1949,37.9669,-122.343,0.0001,yes,,US
+Q17032823,Cooley Law School,,,law school; private not-for-profit educational institution,Lansing,1972,42.314782,-83.692187,1e-05,yes,,US
+Q60450,Curtis Institute of Music,,,college of music; conservatory; private not-for-profit educational institution,Pennsylvania,1924,39.9488,-75.1706,0.0001,yes,,US
+Q1237670,Dominican School of Philosophy and Theology,,,Catholic seminary; private not-for-profit educational institution,California,1851,37.8809,-122.265,0.0001,yes,,US
+Q603034,Drexel University,,,private not-for-profit educational institution; research university,Philadelphia,1891,39.956441,-75.188686,0.00027777777777778,yes,,US
+Q5307344,Drexel University College of Arts and Sciences,,,faculty,Philadelphia,1990,39.9536,-75.1894,0.0001,yes,,US
+Q5307345,Drexel University College of Engineering,,,engineering school,Philadelphia,1891,39.95411,-75.18673,2.77777777778e-06,yes,,US
+Q5307350,Drexel University School of Public Health,,,school; school of public health,Pennsylvania,1996,39.9569,-75.1645,0.0001,yes,,US
+Q1278221,Eastern Michigan University,,,public educational institution of the United States; public university,Michigan,1849,42.250154,-83.624454,0.00027777777777778,yes,,US
+Q5330304,Eastern Michigan University College of Education,,,academic department; school of education,Ypsilanti,1959,42.248917,-83.623583,0.00037458583091735,yes,,US
+Q8565218,Fox School of Business and Management,,,business school,Pennsylvania,1918,39.9803,-75.1558,0.0001,yes,,US
+Q5483015,Franciscan School of Theology,,,Catholic seminary; private not-for-profit educational institution,California,1854,37.8772,-122.261,0.0001,yes,,US
+Q3103916,Gerald R. Ford School of Public Policy,,,building; public policy school,Ann Arbor,1914,42.2725,-83.74028,1e-06,yes,,US
+Q5580240,Goldman School of Public Policy,,,public policy school; university,Berkeley,1969,37.875528,-122.257872,0.00027777777777778,yes,,US
+Q3113166,Graduate Theological Union,,,private not-for-profit educational institution; university,Berkeley,1962,37.875645,-122.261822,-1e-07,yes,,US
+Q5596013,Granoff School of Music,,,conservatory,Pennsylvania,,39.9515,-75.1688,0.0001,yes,,US
+Q5597737,Gratz College,,,academic publisher; college; private not-for-profit educational institution; school,Pennsylvania,1895,40.0685,-75.1332,0.0001,yes,,US
+Q3125258,Haas School of Business,,,business school,Berkeley,1898,37.871683,-122.253567,0.00027777777777778,yes,,US
+Q579611,Haverford College,,,private not-for-profit educational institution; university,Haverford,1833,40.009722,-75.307222,0.00027777777777778,yes,,US
+Q5885577,Holy Ghost Seminary,,,Catholic seminary,Michigan,,42.2539,-83.6775,0.0001,yes,,US
+Q5885852,Holy Names University,,,private not-for-profit educational institution; university,California,1868,37.802,-122.187,0.001,yes,,US
+Q15227112,Hussian College - School of Art,,,art academy; private for-profit educational institution,Philadelphia,1946,39.94971,-75.14851,2.77777777778e-06,yes,,US
+Q6039967,Institute of Buddhist Studies,,,private university; religious school,Berkeley,,37.866787,-122.265945,0.00035123628236941,yes,,US
+Q14956773,Jefferson Health,,,faculty; hospital network; medical organization,Center City,1825,39.9497,-75.1571,0.011718045664377,no,coordinate precision 0.011718045664377 deg,US
+Q6188028,Jesuit School of Theology of Santa Clara University,,,Jesuit seminary; faculty,Berkeley,1934,37.8777,-122.259,0.0001,yes,,US
+Q6436791,Kresge Hearing Research Institute,,,university,Ann Arbor,1963,42.284278,-83.73375,2.7777777777778e-05,yes,,US
+Q107814236,LBC | Capital - Philadelphia,,,Bible college; campus; seminary,Pennsylvania,,39.996154,-75.165171,1e-08,yes,,US
+Q3106542,La Salle University,,,Catholic university; private not-for-profit educational institution,Philadelphia,1863,40.03925,-75.15325,2.777777777778e-05,yes,,US
+Q6485557,Laney College,,,community college; public educational institution of the United States,Oakland,1953,37.7964,-122.263,0.0001,yes,,US
+Q6497830,Lauder Institute,,,business school,Pennsylvania,1983,39.9513,-75.1939,0.0001,yes,,US
+Q6551169,Lincoln University,,,private not-for-profit educational institution; university,California,1919,37.804794,-122.269581,0.00027777777777778,yes,,US
+Q6705747,Lutheran Theological Seminary at Philadelphia,,,graduate school; private not-for-profit educational institution; seminary,Pennsylvania,1864,40.0619,-75.1917,0.0001,yes,,US
+Q5960524,Maurice H. Kornberg School of Dentistry,,,dental school,Philadelphia,1863,40.002,-75.152,2.777777777778e-05,yes,,US
+Q6820339,Merritt College,,,community college; public educational institution of the United States,Oakland,1954,37.788811,-122.166392,0.00027777777777778,yes,,US
+Q638859,Mills College at Northeastern University,,,private not-for-profit educational institution; women's college,Oakland,1852,37.780556,-122.183056,0.00027777777777778,yes,,US
+Q3323609,Moore College of Art and Design,,,art academy; private not-for-profit educational institution; women's college,Pennsylvania,1848,39.974167,-75.159444,0.001,yes,,US
+Q16895788,"New School of Music, Philadelphia",,,conservatory,,1943,39.9831,-75.1543,0.011723772060505,no,coordinate precision 0.011723772060505 deg,US
+Q138040558,North Quadrangle,,,academic building; residential college; university dormitory,Ann Arbor,2010,42.280748,-83.739979,1e-06,yes,,US
+Q17013367,Pacific Lutheran Theological Seminary,,,private not-for-profit educational institution; university,Berkeley,1950,37.869722,-122.266944,0.00027777777777778,yes,,US
+Q7148347,Patten University,,,university,California,1944,37.7863,-122.22,0.0001,yes,,US
+Q7160940,Peirce College,,,college; private not-for-profit educational institution,Pennsylvania,1865,39.9455,-75.1663,0.0001,yes,,US
+Q1952033,Pennsylvania Academy of the Fine Arts,,,art academy; art museum; museum; private not-for-profit educational institution,Philadelphia,1805,39.955237,-75.163669,0.000277778,yes,,US
+Q16975397,Penny W. Stamps School of Art & Design,,,art academy,Ann Arbor,1974,42.29,-83.717278,0.00037483004955671,yes,,US
+Q3378846,Philadelphia College of Osteopathic Medicine,,,graduate school; medical school; private not-for-profit educational institution,Pennsylvania; Philadelphia,1899,40.005,-75.217,0.001,yes,,US
+Q18388154,Philadelphia School of Design for Women,,,art academy,Philadelphia,1850,39.974292,-75.159275,1e-05,yes,,US
+Q3551662,Philadelphia University,,,private not-for-profit educational institution; university,Pennsylvania; Philadelphia; Philadelphia County,1884,40.023,-75.192,0.00027777777777778,yes,,US
+Q3029157,Ross School of Business,,,business school,Ann Arbor,1924,42.272722,-83.737556,0.030350481644609,no,coordinate precision 0.030350481644609 deg,US
+Q7382807,Rutgers School of Business – Camden,,,business school,Camden,1988,39.948342,-75.123817,2.77777777778e-06,yes,,US
+Q7382823,Rutgers University–Camden,,,campus; public educational institution of the United States; university,Camden,1926,39.949,-75.124,2.777777777778e-05,yes,,US
+Q1475413,Saint Joseph's University,,,private not-for-profit educational institution; university,Lower Merion Township; Montgomery County; Pennsylvania; Philadelphia; Philadelphia County,1851,39.995278,-75.238889,0.00027777777777778,yes,,US
+Q7401829,Saint Mary's College of California,,,Colleges That Change Lives; liberal arts college; private not-for-profit educational institution,Moraga,1863,37.841389,-122.109167,0.00027777777777778,yes,,US
+Q7412178,Samuel Merritt University,,,private not-for-profit educational institution; university,Oakland,1909,37.803333,-122.273611,0.00027777777777778,yes,,US
+Q7412542,Samuel S. Fleisher Art Memorial,,,art academy; church building; private not-for-profit educational institution,Pennsylvania,1857,39.9389,-75.1556,0.0001,yes,,US
+Q7580509,Spring Garden College,,,university of technology,,1851,39.9626,-75.1611,0.0001,yes,,US
+Q7587500,St. Charles Borromeo Seminary,,,Catholic seminary; private not-for-profit educational institution,Pennsylvania,1832,39.991944,-75.256111,0.00027777777777778,yes,,US
+Q1378320,Swarthmore College,,,liberal arts college; private not-for-profit educational institution,Swarthmore,1864,39.905435,-75.353475,-1e-07,yes,,US
+Q1420239,Temple University,,,collection; public educational institution of the United States; university,Philadelphia,1884,39.981389,-75.154444,0.00027777777777778,yes,,US
+Q30637626,Temple University School of Pharmacy,,,academic institution; graduate school,Philadelphia,1901,40.003901,-75.151884,0.00036198399388538,yes,,US
+Q7760328,The Restaurant School at Walnut Hill College,,,college; private for-profit educational institution,Pennsylvania,1974,39.955,-75.2076,0.001,yes,,US
+Q1068615,The University of the Arts,,,private not-for-profit educational institution; university,Philadelphia,1987,39.946111,-75.165833,0.00027777777777778,yes,,US
+Q1329269,The Wharton School,,,business school; private university,Philadelphia,1881,39.953333,-75.198056,0.00027777777777778,yes,,US
+Q2471216,Thomas Jefferson University,,,private not-for-profit educational institution; university,Philadelphia,1824,40.0225,-75.1925,0.00027777777777778,yes,,US
+Q5326453,Thomas R. Kline School of Law,,,law school,Pennsylvania,2006,39.9554,-75.1904,0.0001,yes,,US
+Q7860144,Tyler School of Art,,,art academy; collection,Pennsylvania,1935,39.9832,-75.1536,0.0001,yes,,US
+Q108532572,UC Berkeley Extension,,,university,,1891,37.8721,-122.2713,0.0001,yes,,US
+Q7864148,UC Berkeley School of Optometry,,,graduate school,Berkeley,1923,37.8715,-122.255,0.011379873101733,no,coordinate precision 0.011379873101733 deg,US
+Q184478,University of California,,,land-grant university; state university system,Oakland,1868,37.802222,-122.271389,0.00027777777777778,yes,,US
+Q168756,"University of California, Berkeley",,,United Nations Depository Library; land-grant university; public educational institution of the United States; public research university; undesirable foreign organization in Russia,Berkeley,1868,37.871944,-122.258333,0.00027777777777778,yes,,US
+Q7864145,"University of California, Berkeley College of Chemistry",,,faculty,Berkeley,1872,37.872822,-122.256122,0.00027777777777778,yes,,US
+Q7864146,"University of California, Berkeley College of Engineering",,,engineering school; faculty,Berkeley,1931,37.873828,-122.259047,0.00027777777777778,yes,,US
+Q5146711,"University of California, Berkeley College of Environmental Design",,,faculty,Berkeley,1959,37.87055,-122.254883,0.00027777777777778,yes,,US
+Q7895156,"University of California, Berkeley College of Natural Resources",,,faculty,Berkeley,1868,37.8726,-122.265,0.011380043012288,no,coordinate precision 0.011380043012288 deg,US
+Q7895159,"University of California, Berkeley Graduate School of Education",,,school of education,Berkeley,1892,37.8741,-122.264,0.011380274723436,no,coordinate precision 0.011380274723436 deg,US
+Q846183,"University of California, Berkeley School of Law",,,law school,California,1894,37.8699,-122.253,0.0001,yes,,US
+Q7895162,"University of California, Berkeley School of Public Health",,,faculty; school of public health,Berkeley,1943,37.871905,-122.266415,0.0003512606806631,yes,,US
+Q7895163,"University of California, Berkeley School of Social Welfare",,,faculty,Berkeley,1957,37.8737,-122.261,0.011380212932112,no,coordinate precision 0.011380212932112 deg,US
+Q230492,University of Michigan,,,public educational institution of the United States; public research university,Ann Arbor,1817,42.276944,-83.738056,0.00027777777777778,yes,,US
+Q3304503,University of Michigan College of Engineering,,,university,Ann Arbor,1854,42.292222,-83.713889,0.00037484327405191,yes,,US
+Q911830,University of Michigan Law School,,,law school,Washtenaw County,1859,42.274139,-83.739333,0.00027777777777778,yes,,US
+Q7895774,University of Michigan School of Kinesiology,,,faculty,Ann Arbor,2008,42.2781,-83.739,0.0001,yes,,US
+Q7895775,"University of Michigan School of Music, Theatre & Dance",,,conservatory,Ann Arbor,1880,42.290306,-83.721,0.0003748318678643,yes,,US
+Q7895778,University of Michigan School of Public Health,,,school of public health; university,Ann Arbor,1941,42.280833,-83.730361,0.00037477551426018,yes,,US
+Q16902376,University of Michigan School of Social Work,,,academic department; faculty,Ann Arbor,1936,42.2747,-83.736,0.012140573631892,no,coordinate precision 0.012140573631892 deg,US
+Q49117,University of Pennsylvania,,,colonial colleges; private not-for-profit educational institution; private university; research university,Philadelphia,1740,39.951944,-75.193611,0.00027777777777778,yes,,US
+Q7896088,University of Pennsylvania Carey Law School,,,law school,,1850,39.953938,-75.192085,0.00027777777777778,yes,,US
+Q7896093,University of Pennsylvania School of Dental Medicine,,,dental school; educational institution,Pennsylvania,1878,39.9527,-75.2033,0.0001,yes,,US
+Q7896094,University of Pennsylvania School of Design,,,design school,Philadelphia,1868,39.9521,-75.1926,0.0001,yes,,US
+Q7896096,University of Pennsylvania School of Nursing,,,educational institution; nursing school,Pennsylvania,1935,39.9479,-75.1981,0.0001,yes,,US
+Q7896098,University of Pennsylvania School of Veterinary Medicine,,,veterinary school,Philadelphia,1884,39.949818,-75.199956,0.00036169763344978,yes,,US
+Q3443159,University of the Sciences in Philadelphia,,,private not-for-profit educational institution; university,Philadelphia,1998,39.9461,-75.2075,0.00027777777777778,yes,,US
+Q7972632,Washtenaw Community College,,,community college; public educational institution of the United States,Ann Arbor Charter Township,1965,42.2641,-83.665,0.0001,yes,,US
+Q130340354,Woman's Medical College of Pennsylvania,,,college; hospital building,Northwest Philadelphia; Philadelphia,,40.0135,-75.1836,0.01,no,coordinate precision 0.01 deg,US
+Q3151824,Zaytuna College,,,college; seminary; university,Berkeley,2008,37.864717,-122.25624,2.77777777778e-06,yes,,US

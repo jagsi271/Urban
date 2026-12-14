@@ -1,0 +1,35 @@
+id,name,aishe_code,aishe_kind,wikidata_types,admin_area,inception,lat,lon,precision_deg,usable,note,country
+Q97331008,Athlone Girls' High School,,,girls' school; secondary school,Gauteng,,-26.170861,28.090558,1e-05,yes,,ZA
+Q97331015,Beth Jacobs Girls' High School,,,girls' school; middle school; primary school,Gauteng,,-26.140347,28.081631,1e-05,yes,,ZA
+Q4997932,Bunting Road Campus Auckland Park,,,university,Johannesburg,,-26.186943,28.014387,1e-07,yes,,ZA
+Q5061301,Central Johannesburg College,,,college; school,Johannesburg,2001,-26.113809,28.102866,2.77777777778e-06,yes,,ZA
+Q5212152,Damelin,,,college,Durban; Johannesburg,1943,-26.097104,27.98528,1e-06,yes,,ZA
+Q5428964,Faculty of Engineering and the Built Environment,,,university,Johannesburg,,-26.1916,28.027,0.010011057287643,no,coordinate precision 0.010011057287643 deg,ZA
+Q5585343,Gordon Institute of Business Science,,,business school,,2000,-26.1294,28.0464,0.0001,yes,,ZA
+Q97336275,Grace Trinity School For Girls,,,girls' school; middle school; primary school,Gauteng,,-26.306824,28.107034,1e-05,yes,,ZA
+Q5972037,IMM Graduate School of Marketing,,,business school,Johannesburg,1960,-26.1846,28.0061,0.010010455790564,no,coordinate precision 0.010010455790564 deg,ZA
+Q18575815,Industrial and Mining Water Research Unit,,,academic institution; educational institution; educational organization; university,Johannesburg,2011,-26.1931,28.0297,0.01001118620872,no,coordinate precision 0.01001118620872 deg,ZA
+Q97336452,Islamiya Girls Institute,,,girls' school; secondary school,Gauteng,,-26.202535,28.001957,1e-05,yes,,ZA
+Q6180413,Jeppe High School for Girls,,,girls' school; high school; secondary school,Gauteng,1919,-26.19742,28.091765,1e-05,yes,,ZA
+Q97331062,Johannesburg Girls' Preparatory School,,,girls' school; primary school,Gauteng,,-26.183674,28.051272,1e-05,yes,,ZA
+Q97331368,Lofentse Girls High School,,,girls' school; secondary school,Gauteng,,-26.227567,27.927936,1e-05,yes,,ZA
+Q103821223,National School of the Arts,,,art academy,Johannesburg,,-26.18973,28.03713,1e-05,yes,,ZA
+Q97331193,Observatory Girls' Primary School,,,girls' school; primary school,Gauteng,,-26.178948,28.072862,1e-05,yes,,ZA
+Q2285622,Rand Afrikaans University,,,academic institution; educational institution; educational organization; university,,1968,-26.183333,27.998889,0.00027777777777778,yes,,ZA
+Q97331209,Rand Meisieskool-Girls' School,,,girls' school; secondary school,Gauteng,,-26.187896,28.036204,1e-05,yes,,ZA
+Q17152129,Regenesys Business School,,,business school; organization,Johannesburg,1997,-26.1108,28.0558,0.010004127770001,no,coordinate precision 0.010004127770001 deg,ZA
+Q18378064,School of Chemical and Metallurgical Engineering,,,university,Johannesburg,1904,-26.1931,28.0297,0.01001118620872,no,coordinate precision 0.01001118620872 deg,ZA
+Q141694614,Scuba Evolution,,,dive center; dive school,Johannesburg,2014,-26.285773,28.053965,1e-06,yes,,ZA
+Q97332058,St Andrews School For Girls,,,combined school; girls' school; primary school,Gauteng,,-26.161663,28.128348,1e-05,yes,,ZA
+Q1497583,St Augustine College of South Africa,,,Catholic university; academic organisation; educational institution; educational organization; seminary,Johannesburg,1999,-26.139167,28.004722,0.00027777777777778,yes,,ZA
+Q97331760,St Mary'S School For Girls,,,combined school; girls' school; primary school,Gauteng,,-26.142142,28.077013,1e-05,yes,,ZA
+Q7586901,St. Andrew's School for Girls,,,boarding school; girls' school,Bedfordview,1902,-26.160779,28.124875,0.0050042052781947,no,coordinate precision 0.0050042052781947 deg,ZA
+Q2929441,Technikon Witwatersrand,,,university,Johannesburg,1903,-26.19961,28.04268,1e-05,yes,,ZA
+Q1972050,University of Johannesburg,,,open-access publisher; university,Johannesburg,2005,-26.183333,27.998889,0.00027777777777778,yes,,ZA
+Q534643,University of the Witwatersrand,,,higher education institution; public research university; university,Johannesburg,1896,-26.190833,28.030278,0.00027777777777778,yes,,ZA
+Q5428977,University of the Witwatersrand Faculty of Health Sciences,,,faculty; health occupation school,,,-26.1761,28.0463,0.010009725699267,no,coordinate precision 0.010009725699267 deg,ZA
+Q5428988,University of the Witwatersrand Faculty of Humanities,,,university,Johannesburg,1922,-26.1919,28.0294,0.010011083071044,no,coordinate precision 0.010011083071044 deg,ZA
+Q5429065,University of the Witwatersrand Faculty of Science,,,faculty of science,Johannesburg,,-26.192,28.032,0.010011091665601,no,coordinate precision 0.010011091665601 deg,ZA
+Q7975420,Waverley Girls' High School,,,girls' school; high school,,1951,-26.1403,28.08,0.010006654311555,no,coordinate precision 0.010006654311555 deg,ZA
+Q97331768,Waverley Girls' High School,,,girls' school; secondary school,Gauteng,,-26.140233,28.0801,1e-05,yes,,ZA
+Q138547472,Wits Business School,,,business school,,,-26.179386,28.03689,1e-08,yes,,ZA

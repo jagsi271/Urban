@@ -1,0 +1,21 @@
+id,name,aishe_code,aishe_kind,wikidata_types,admin_area,inception,lat,lon,precision_deg,usable,note,country
+Q116909517,Abu Dhabi University–Dubai,,,university,,2017,25.104556,55.166965,2.7777777777778e-08,yes,,AE
+Q4703880,Al Ghurair University,,,university,Dubai,1999,25.11,55.406944,0.00027777777777778,yes,,AE
+Q467144,American University in Dubai,,,university,Dubai,1995,25.090833,55.156389,0.00027777777777778,yes,,AE
+Q4745311,American University in the Emirates,,,university,Dubai,2006,25.123,55.411164,0.00030625189050286,yes,,AE
+Q4835741,"BITS Pilani, Dubai Campus",,,deemed university; university of technology,Dubai,2000,25.131667,55.419722,0.00027777777777778,yes,,AE
+Q4971189,British University in Dubai,,,university,Dubai,2004,25.12514,55.410153,2.7777777777778e-07,yes,,AE
+Q111263363,Curtin University Dubai,,,university,Dubai,,25.125458,55.410517,2.77778e-06,yes,,AE
+Q5310583,Dubai Medical University,,,college,Dubai,2005,25.250278,55.417222,0.00027777777777778,yes,,AE
+Q5310594,Dubai Pharmacy College,,,college,Dubai,1992,25.250833,55.416667,0.00027777777777778,yes,,AE
+Q30294768,Emirates Aviation University,,,university,Dubai,2010,25.1136,55.4118,0.0001,yes,,AE
+Q5644372,Hamdan Bin Mohammed Smart University,,,university,Dubai,2009,25.10486,55.39243,1e-05,yes,,AE
+Q5738583,Heriot-Watt University Dubai,,,Heriot-Watt University; university,Dubai,1821,25.10217,55.16223,1e-05,yes,,AE
+Q6040520,"Institute of Management Technology, Dubai",,,business school,Dubai,2006,25.12359,55.41533,1e-05,yes,,AE
+Q22948633,MODUL University Dubai,,,university,Dubai,2016,25.07233,55.14528,1e-05,yes,,AE
+Q104864900,Middlesex University Dubai,,,university,Dubai,2005,25.10339,55.16438,1e-05,yes,,AE
+Q7353990,Rochester Institute of Technology of Dubai,,,university,Emirate of Dubai,,25.122362,55.378304,2.77777777778e-06,yes,,AE
+Q18211094,Synergy University Dubai Campus,,,university,Dubai,1995,25.069419,55.142284,0.00030611778527165,yes,,AE
+Q7895347,University of Dubai,,,university,Dubai,1997,25.10608,55.41439,1e-05,yes,,AE
+Q7896670,University of Wollongong in Dubai,,,university,Dubai,1993,25.1036,55.1647,0.0099201930035361,no,coordinate precision 0.0099201930035361 deg,AE
+Q8067559,Zayed University,,,public university; university,Abu Dhabi,1998,25.102,55.3856,0.0099200632203294,no,coordinate precision 0.0099200632203294 deg,AE

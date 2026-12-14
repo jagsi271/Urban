@@ -1,0 +1,32 @@
+id,name,aishe_code,aishe_kind,wikidata_types,admin_area,inception,lat,lon,precision_deg,usable,note,country
+Q16250182,Africa International University,,,university,Nairobi,1983,-1.301763,36.689759,0.00027735156582066,yes,,KE
+Q4689577,Africa Nazarene University,,,university,Nairobi,1993,-1.401424,36.789923,2.77777777778e-06,yes,,KE
+Q4689656,African Academy of Sciences,,,academy of sciences; nonprofit organization; organization,Nairobi,1985,-1.3096,36.7145,0.0001,yes,,KE
+Q48816436,Amref International University,,,private university,Nairobi,2017,-1.319278,36.809917,2.7777777777778e-05,yes,,KE
+Q5243437,Daystar University,,,university,Nairobi,1989,-1.297528,36.802278,2.7777777777778e-05,yes,,KE
+Q16979416,Inoorero University,,,university,Nairobi,1983,-1.269312,36.819878,0.00027734804074593,yes,,KE
+Q141783208,Institute of Advanced Technology,,,higher education institution,Nairobi,1991,-1.28234,36.81574,1e-05,yes,,KE
+Q1702696,Jomo Kenyatta University of Agriculture and Technology,,,public university,Nairobi,1994,-1.095148,37.014631,2.77777777778e-06,yes,,KE
+Q6326561,KCA University,,,university,Nairobi,1989,-1.252936,36.860136,2.77777777778e-06,yes,,KE
+Q141783159,Kamukunji Technical and Vocational College,,,college,Nairobi City County,2016,-1.2693,36.853571,1e-07,yes,,KE
+Q60520642,Kenya Institute of Management,,,business school,Nairobi,1954,-1.285175,36.819089,1e-07,yes,,KE
+Q6392691,Kenya School of Law,,,law school,,1995,-1.361476,36.746938,2.77777777778e-06,yes,,KE
+Q46756,Kenyatta University,,,public university,Nairobi,1985,-1.179722,36.933333,0.00027777777777778,yes,,KE
+Q6415328,Kiriri Women's University of Science and Technology,,,non-governmental organization; university,Nairobi,2002,-1.223737,36.966507,1e-08,yes,,KE
+Q16954019,Multimedia University of Kenya,,,university,Nairobi,1948,-1.3813,36.7676,0.0001,yes,,KE
+Q21015845,"National Defence College, Kenya",,,military academy; military school,Nairobi,1992,-1.302778,36.7,1e-06,yes,,KE
+Q7129540,Pan Africa Christian University,,,church college; university,Nairobi,1978,-1.215987,36.884524,2.77777777778e-06,yes,,KE
+Q127432617,Pangani Girls High School,,,girls' high school,,1932,-1.268847,36.837445,1e-08,yes,,KE
+Q30266511,Pioneer International University,,,educational institution; private university,Nairobi,2012,-1.27215,36.828118,1e-06,yes,,KE
+Q17110806,Riara University,,,university,Nairobi,2012,-1.314722,36.807,1e-06,yes,,KE
+Q24236224,Strathmore Business School,,,business school,Nairobi,2005,-1.31,36.813333,0.00027777777777778,yes,,KE
+Q7622156,Strathmore University,,,Catholic university; private university,Nairobi,1961,-1.31056,36.8125,0.089855033508089,no,coordinate precision 0.089855033508089 deg,KE
+Q136524138,Tangaza University,,,university,,,-1.348611,36.748889,0.00027777777777778,yes,,KE
+Q7692311,Technical University of Kenya,,,university,Nairobi,1956,-1.291944,36.824444,0.00027777777777778,yes,,KE
+Q7692314,Technical University of Mombasa,,,university,Mombasa,2007,-1.09515,37.0146,0.0089847940614172,no,coordinate precision 0.0089847940614172 deg,KE
+Q1736407,The Catholic University of Eastern Africa,,,Catholic university,Nairobi,1984,-1.351082,36.757579,2.77777777778e-06,yes,,KE
+Q100943489,The Co-operative University of Kenya,,,business school; university,Nairobi,2011,-1.281444,36.820806,2.7777777777778e-05,yes,,KE
+Q19720584,United States International University Africa,,,private university,Nairobi,1969,-1.21806,36.8792,0.0089851831994819,no,coordinate precision 0.0089851831994819 deg,KE
+Q649998,University of Nairobi,,,public university,Nairobi,1956,-1.27967,36.8165,0.0089853938304833,no,coordinate precision 0.0089853938304833 deg,KE
+Q8069744,Zetech University,,,college,Nairobi,1999,-1.263,36.8036,0.0089853358132066,no,coordinate precision 0.0089853358132066 deg,KE
+Q101110419,Zetech University,,,private university,Ruiru,2014,-1.149222,36.961972,2.7777777777778e-05,yes,,KE
