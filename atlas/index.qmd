@@ -85,4 +85,4 @@ and is unchecked; for sites it fills in as founding dates are added with sources
 Wikidata, CC0; extracts by Geofabrik GmbH; built-up area © European Union, JRC GHSL
 (reuse with acknowledgement); night lights from Li et al. (2020), Scientific Data. See the [data catalogue](../data-catalogue/index.qmd).
 
-<script src="../assets/atlas.js?v=5"></script>
+<script src="../assets/atlas.js?v=6"></script>

@@ -35,7 +35,7 @@
     .layers(null, {
       "Tier 1 case-study sites": layers[1],
       "Tier 2 sites from sites.yaml": layers[2],
-      "Tier 2: Indian institutions (Wikidata, AISHE-coded)": layers.inst,
+      "Tier 2: institutions (Wikidata)": layers.inst,
     }, { collapsed: window.innerWidth < 700 })
     .addTo(map);
   L.control.scale({ metric: true, imperial: false }).addTo(map);
