@@ -48,7 +48,7 @@
   "CN": {
    "source": "Wikidata Query Service (CC0)",
    "selection": "higher-education institutions (Q38723 and subclasses) with a coordinate, within 15 km of a Tier 1 point",
-   "pulled_at": "2026-12-14 20:18 UTC",
+   "pulled_at": "2026-12-14 23:28 UTC",
    "institutions": 23,
    "usable_for_counts": 14,
    "by_aishe_kind": {
