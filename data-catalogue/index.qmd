@@ -8,6 +8,10 @@ listing:
   type: table
   fields: [title, publisher, geography, years, access]
   field-display-names:
+    title: "Dataset"
+    publisher: "Publisher"
+    geography: "Geography"
+    years: "Years"
     access: "Access"
   sort: "title"
   filter-ui: true
