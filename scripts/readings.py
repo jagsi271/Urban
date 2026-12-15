@@ -74,10 +74,16 @@ def parse_bib(text: str) -> dict[str, dict]:
 
 
 def seed_records() -> dict[str, dict]:
+    leads = {}
+    cand = ROOT / "config" / "seed_candidates.yaml"
+    if cand.exists():
+        leads = {w["key"]: w.get("au", "") for w in yaml.safe_load(cand.read_text(encoding="utf-8"))["works"]}
     ok = set()
     if SEED_CHECK.exists():
         ok = {r["key"] for r in csv.DictReader(SEED_CHECK.open(encoding="utf-8")) if r["verified"] == "yes"}
     recs = parse_bib(SEED_BIB.read_text(encoding="utf-8")) if SEED_BIB.exists() else {}
+    for k, v in recs.items():
+        v["lead"] = leads.get(k, "")
     return {k: v for k, v in recs.items() if k in ok}
 
 
@@ -117,6 +123,7 @@ def check_extras(extras: list[dict], offline: bool) -> tuple[dict[str, dict], li
                 seen_doi.add(rec["doi"])
             rec["verified_by"] = res["verified_by"]
             rec["seed"] = False
+            rec["lead"] = w.get("au", "")
             if w.get("kind") == "book":
                 rec["type"] = "book"
                 rec["container"] = ""
@@ -140,15 +147,31 @@ def md(s: str) -> str:
 
 def surname(name: str) -> str:
     parts = name.replace(".", ". ").split()
-    return parts[-1] if parts else name
+    sn = parts[-1] if parts else name
+    return sn.title() if sn.isupper() and len(sn) > 2 else sn  # OpenAlex sometimes gives SURNAME
+
+
+def lead_first(authors: list[str], lead: str) -> list[str]:
+    """Put the first author named in the candidate file first, where the source lists them later."""
+    if not lead:
+        return authors
+    for i, a in enumerate(authors):
+        if refcheck.norm(lead) in refcheck.norm(a):
+            return [a] + authors[:i] + authors[i + 1:]
+    return authors
 
 
 def cite(rec: dict) -> str:
-    au = rec.get("authors") or []
-    if len(au) > 3:
-        who = f"{surname(au[0])} et al."
-    elif au:
-        who = ", ".join(surname(a) for a in au[:-1]) + (" and " if len(au) > 1 else "") + surname(au[-1])
+    lead = rec.get("lead", "")
+    au = lead_first(rec.get("authors") or [], lead)
+    names = [surname(a) for a in au]
+    # Some records swap given and family names; the candidate file's first author wins.
+    if names and lead and refcheck.norm(lead) in refcheck.norm(au[0]) and refcheck.norm(names[0]) != refcheck.norm(lead):
+        names[0] = lead
+    if len(names) > 3:
+        who = f"{names[0]} et al."
+    elif names:
+        who = ", ".join(names[:-1]) + (" and " if len(names) > 1 else "") + names[-1]
     else:
         who = "Unknown author"
     title = md(rec.get("title", "")).rstrip(". ")

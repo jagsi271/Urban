@@ -84,7 +84,7 @@ Planned clusters of education and research, from science parks to Gulf education
 - Knight (2011). “Education Hubs: A Fad, a Brand, an Innovation?”, *Journal of Studies in International Education*. [DOI](https://doi.org/10.1177/1028315311398046)
 - Olds (2007). “Global Assemblage: Singapore, Foreign Universities, and the Construction of a “Global Education Hub””, *World Development*. [DOI](https://doi.org/10.1016/j.worlddev.2006.05.014)
 - Yigitcanlar, Velibeyoglu and Martinez‐Fernandez (2008). “Rising knowledge cities: the role of urban knowledge precincts”, *Journal of Knowledge Management*. [DOI](https://doi.org/10.1108/13673270810902902)
-- Winden, Berg and Pol (2007). “European Cities in the Knowledge Economy: Towards a Typology”, *Urban Studies*. [DOI](https://doi.org/10.1080/00420980601131886)
+- van Winden, Berg and Pol (2007). “European Cities in the Knowledge Economy: Towards a Typology”, *Urban Studies*. [DOI](https://doi.org/10.1080/00420980601131886)
 - Peck (2005). “Struggling with the Creative Class”, *International Journal of Urban and Regional Research*. [DOI](https://doi.org/10.1111/j.1468-2427.2005.00620.x) <span class="badge-new">added</span>
 
 ### Branch campuses and student mobility
@@ -119,9 +119,9 @@ The expansion, privatisation and regulation that decide where new campuses go.
 The tools for asking whether campus-led change in Indian cities is gentrification or something else.
 
 - Smith (1979). “Toward a Theory of Gentrification A Back to the City Movement by Capital, not People”, *Journal of the American Planning Association*. [DOI](https://doi.org/10.1080/01944367908977002)
-- SLATER (2006). “The Eviction of Critical Perspectives from Gentrification Research”, *International Journal of Urban and Regional Research*. [DOI](https://doi.org/10.1111/j.1468-2427.2006.00689.x)
+- Slater (2006). “The Eviction of Critical Perspectives from Gentrification Research”, *International Journal of Urban and Regional Research*. [DOI](https://doi.org/10.1111/j.1468-2427.2006.00689.x)
 - Roy (2009). “Why India Cannot Plan Its Cities: Informality, Insurgence and the Idiom of Urbanization”, *Planning Theory*. [DOI](https://doi.org/10.1177/1473095208099299)
-- GOLDMAN (2011). “Speculative Urbanism and the Making of the Next World City”, *International Journal of Urban and Regional Research*. [DOI](https://doi.org/10.1111/j.1468-2427.2010.01001.x)
+- Goldman (2011). “Speculative Urbanism and the Making of the Next World City”, *International Journal of Urban and Regional Research*. [DOI](https://doi.org/10.1111/j.1468-2427.2010.01001.x)
 - Benjamin (2008). “Occupancy Urbanism: Radicalizing Politics and Economy beyond Policy and Programs”, *International Journal of Urban and Regional Research*. [DOI](https://doi.org/10.1111/j.1468-2427.2008.00809.x) <span class="badge-new">added</span>
 - Watson (2009). “‘The planned city sweeps the poor away…’: Urban planning and 21st century urbanisation”, *Progress in Planning*. [DOI](https://doi.org/10.1016/j.progress.2009.06.002) <span class="badge-new">added</span>
 
@@ -129,7 +129,7 @@ The tools for asking whether campus-led change in Indian cities is gentrificatio
 
 The basis for the built-up and night-light charts on the case pages.
 
-- Martino et al. (2016). “Operating procedure for the production of the Global Human Settlement Layer from Landsat data of the epochs 1975, 1990, 2000, and 2014”, *Joint Research Centre (European Commission)*. [Record](https://openalex.org/W2418543604)
+- Pesaresi et al. (2016). “Operating procedure for the production of the Global Human Settlement Layer from Landsat data of the epochs 1975, 1990, 2000, and 2014”, *Joint Research Centre (European Commission)*. [Record](https://openalex.org/W2418543604)
 - Elvidge et al. (2017). “VIIRS night-time lights”, *International Journal of Remote Sensing*. [DOI](https://doi.org/10.1080/01431161.2017.1342050)
 - Henderson, Storeygard and Weil (2012). “Measuring Economic Growth from Outer Space”, *American Economic Review*. [DOI](https://doi.org/10.1257/aer.102.2.994) <span class="badge-new">added</span>
 - Li et al. (2020). “A harmonized global nighttime light dataset 1992–2018”, *Scientific Data*. [DOI](https://doi.org/10.1038/s41597-020-0510-y) <span class="badge-new">added</span>
@@ -138,7 +138,7 @@ The basis for the built-up and night-light charts on the case pages.
 
 Who can use the streets around a campus, when, and how they get there.
 
-- Khan and Phadke (2011). *Why Loiter?: Women and Risk on Mumbai Streets*. [Record](https://openalex.org/W2889116346)
+- Phadke and Khan (2011). *Why Loiter?: Women and Risk on Mumbai Streets*. [Record](https://openalex.org/W2889116346)
 - Cervero and Kockelman (1997). “Travel demand and the 3Ds: Density, diversity, and design”, *Transportation Research Part D Transport and Environment*. [DOI](https://doi.org/10.1016/s1361-9209(97)00009-6) <span class="badge-new">added</span>
 
 ## Related fields to explore
