@@ -164,8 +164,6 @@ cases:
           why: What students want from rentals near an institute in Dehradun; argues for purpose-built housing.
         - key: ladousa2018language
           why: Coaching centres in Delhi and Varanasi through the language of the exam; English as the product.
-        - key: sharma2025engineering
-          why: An ethnography of a Delhi engineering coaching institute moving online during COVID-19.
         - key: gupta2021exposing
           why: How tutoring centres copy schools to win trust; fieldwork in Dehradun.
         - key: gupta2021social
@@ -198,8 +196,6 @@ cases:
           why: The same team on low-income neighbourhoods; read with the Concepción paper.
         - key: he2015consuming
           why: Students in Guangzhou's urban villages; the closest parallel to Delhi's urban villages.
-        - key: gu2020living
-          why: Students living off campus in Beijing.
 
 # Documents that are not journal works: policy, law, theses and reports. They are checked on the
 # issuer's or repository's own page (not in OpenAlex or Crossref); `checked` is that date.
@@ -260,6 +256,13 @@ documents:
       url: https://brocku.scholaris.ca/items/b1e89376-9788-4e28-8750-956beb484b61
       checked: '2026-12-15'
       why: How Kota's JEE coaching centres organise students' days, from their own documents.
+    - title: "Engineering Coaching Industry and Popular Media: Emerging Forms during the COVID-19 Pandemic in Delhi"
+      by: Ruchi Sharma, Comparative Education Studies 2(2), 23–49 (journal not found in OpenAlex or Crossref)
+      year: 2025
+      kind: Journal article
+      url: https://journal.cesindia.net/wp-content/uploads/2025/12/CES.Vol_2.2_Research-Article_Sharma.pdf
+      checked: '2026-12-15'
+      why: An ethnography of a Delhi engineering coaching institute moving online during COVID-19.
     - title: "Education as Real Estate: The Commodification of Higher Learning and Peri-Urban Transformation in Sonipat, India"
       by: Ishita Chatterjee and Minati Dash, Progressive City (Planners Network)
       year: 2025
@@ -296,7 +299,6 @@ extras:
   - {key: padhan2023urban, au: Padhan, year: 2023, title: "Urban Housing for Migrant Students in India: Field-based Evidence from the National Capital Region", doi: 10.1177/09737030231175283}
   - {key: tiwari2025analysing, au: Tiwari, year: 2025, title: "Analysing Student Housing Preferences and Urban Impact in Dehradun, India", doi: 10.14246/irspsd.13.4_100}
   - {key: ladousa2018language, au: LaDousa, year: 2018, title: "Language medium and a high-stakes test: Language ideology and coaching centers in North India", doi: 10.1515/ijsl-2018-0025}
-  - {key: sharma2025engineering, au: Sharma, year: 2025, title: "Engineering Coaching Industry and Popular Media: Emerging Forms during the COVID-19 Pandemic in Delhi"}
   - {key: gupta2021exposing, au: Gupta, year: 2021, title: "Exposing the 'shadow': an empirical scrutiny of the 'shadowing process' of private tutoring in India", doi: 10.1080/00131911.2021.1931038}
   - {key: gupta2021social, au: Gupta, year: 2021, title: "Social legitimacy of private tutoring: an investigation of institutional and affective educational practices in India", doi: 10.1080/01596306.2020.1868978}
   - {key: gupta2025nature, au: Gupta, year: 2025, title: "The nature and extent of heterogeneity of India's shadow education industry: a scoping review", doi: 10.1007/978-3-658-47630-4_8}
@@ -307,5 +309,5 @@ extras:
   - {key: gregory2020studentification, au: Gregory, year: 2020, title: "Studentification and Urban Change in South Africa"}
   - {key: gbadegesin2021studentification, au: Gbadegesin, year: 2021, title: "Studentification and governance in South Africa: dependencies and conflicts", doi: 10.1016/j.landusepol.2021.105639}
   - {key: abegunde2022impacts, au: Abegunde, year: 2022, title: "Impacts and acceptance of studentification in Ile-Ife, Nigeria", doi: 10.1007/s10901-022-09935-3}
-  - {key: pradatrigo2020cambios, au: Prada-Trigo, year: 2020, title: "Cambios barriales como consecuencia de la llegada de estudiantes universitarios en dos sectores de Concepción-Chile"}
-  - {key: asher2021development, au: Asher, year: 2021, title: "Development research at high geographic resolution: an analysis of night lights, firms, and poverty in India using the SHRUG open data platform"}
+  - {key: pradatrigo2020cambios, au: Prada-Trigo, year: 2020, title: "Neighborhood changes as a consequence of the arrival of university students in two areas of Concepción – Chile"}
+  - {key: asher2021development, au: Asher, year: 2021, title: "Development research at high geographic resolution: an analysis of night lights, firms, and poverty in India using the SHRUG open data platform", doi: 10.1093/wber/lhab003}
