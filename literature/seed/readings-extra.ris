@@ -547,17 +547,40 @@ KW  - suggested-reading
 N1  - Citation key: abegunde2022impacts. Checked against OpenAlex.
 ER  - 
 
-TY  - BOOK
+TY  - JOUR
+AU  - Prada-Trigo, José
+AU  - Nieto, Carlos Cornejo
+AU  - Quijada-Prado, Paula
+TI  - Neighborhood changes as a consequence of the arrival of university students in two areas of Concepción - Chile
+PY  - 2020
+JO  - Revista INVI
+VL  - 35
+IS  - 99
+SP  - 109
+EP  - 129
+PB  - Universidad de Chile
+DO  - 10.4067/s0718-83582020000200109
+UR  - https://doi.org/10.4067/s0718-83582020000200109
+KW  - suggested-reading
+N1  - Citation key: pradatrigo2020cambios. Checked against Crossref.
+ER  - 
+
+TY  - JOUR
 AU  - Asher, Sam
 AU  - Lunt, Tobias
 AU  - Matsuura, Ryu
-AU  - Novosad, Paul
-TI  - Development Research at High Geographic Resolution: An Analysis of Night Lights, Firms, and Poverty in India using the SHRUG Open Data Platform
+AU  - Novosad, Paul Michael
+TI  - Development Research at High Geographic Resolution: An Analysis of Night-Lights, Firms, and Poverty in India Using the SHRUG Open Data Platform
 PY  - 2021
-PB  - World Bank, Washington, DC
-DO  - 10.1596/1813-9450-9540
-UR  - https://doi.org/10.1596/1813-9450-9540
+JO  - The World Bank Economic Review
+VL  - 35
+IS  - 4
+SP  - 845
+EP  - 871
+PB  - Oxford University Press
+DO  - 10.1093/wber/lhab003
+UR  - https://doi.org/10.1093/wber/lhab003
 KW  - suggested-reading
-N1  - Citation key: asher2021development. Checked against Crossref.
+N1  - Citation key: asher2021development. Checked against OpenAlex.
 ER  - 
 

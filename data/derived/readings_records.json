@@ -610,14 +610,6 @@
   "checked": "2026-12-15",
   "hash": "d1ea2416d5b6"
  },
- "sharma2025engineering": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "no close match in OpenAlex or Crossref",
-  "record": {},
-  "checked": "2026-12-15",
-  "hash": "d3d20c4ae6f5"
- },
  "gupta2021exposing": {
   "verified": true,
   "verified_by": "OpenAlex",
@@ -878,38 +870,56 @@
   "hash": "25748a884c91"
  },
  "pradatrigo2020cambios": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "no close match in OpenAlex or Crossref",
-  "record": {},
-  "checked": "2026-12-15",
-  "hash": "694977a5332b"
- },
- "asher2021development": {
   "verified": true,
   "verified_by": "Crossref",
   "reason": "title match 1.00",
   "record": {
-   "title": "Development Research at High Geographic Resolution: An Analysis of Night Lights, Firms, and Poverty in India using the SHRUG Open Data Platform",
+   "title": "Neighborhood changes as a consequence of the arrival of university students in two areas of Concepción - Chile",
+   "authors": [
+    "José Prada-Trigo",
+    "Carlos Cornejo Nieto",
+    "Paula Quijada-Prado"
+   ],
+   "year": 2020,
+   "doi": "10.4067/s0718-83582020000200109",
+   "type": "journal-article",
+   "container": "Revista INVI",
+   "publisher": "Universidad de Chile",
+   "volume": "35",
+   "issue": "99",
+   "first_page": "109",
+   "last_page": "129",
+   "openalex_id": "W3047428931",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
+  "hash": "aa37586dc58e"
+ },
+ "asher2021development": {
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Development Research at High Geographic Resolution: An Analysis of Night-Lights, Firms, and Poverty in India Using the SHRUG Open Data Platform",
    "authors": [
     "Sam Asher",
     "Tobias Lunt",
     "Ryu Matsuura",
-    "Paul Novosad"
+    "Paul Michael Novosad"
    ],
    "year": 2021,
-   "doi": "10.1596/1813-9450-9540",
-   "type": "book",
-   "container": "",
-   "publisher": "World Bank, Washington, DC",
-   "volume": "",
-   "issue": "",
-   "first_page": "",
-   "last_page": "",
-   "openalex_id": "W3126485073",
-   "oa_url": ""
+   "doi": "10.1093/wber/lhab003",
+   "type": "article",
+   "container": "The World Bank Economic Review",
+   "publisher": "Oxford University Press",
+   "volume": "35",
+   "issue": "4",
+   "first_page": "845",
+   "last_page": "871",
+   "openalex_id": "W3139510498",
+   "oa_url": "https://doi.org/10.1596/40832"
   },
   "checked": "2026-12-15",
-  "hash": "718763faf5c4"
+  "hash": "8e931b77151e"
  }
 }
