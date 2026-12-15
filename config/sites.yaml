@@ -437,7 +437,7 @@ sites:
     country: CN
     world_region: East Asia
     anchors:
-      - {id: xiaoguwei, name: "Xiaoguwei island", lat: 23.0600, lon: 113.3900}
+      - {id: xiaoguwei, name: "Xiaoguwei island", lat: 23.0600, lon: 113.3900, coords_checked: true, coords_source: "On Xiaoguwei Island, about 560 m from the centre of OpenStreetMap relation/6900823, 2026-12-15"}
     institutions: []
 
   - id: shanghai-songjiang

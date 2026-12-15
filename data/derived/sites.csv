@@ -27,7 +27,7 @@ ann-arbor,Ann Arbor,1,college-town,Ann Arbor,Michigan,US,North America,Universit
 oxford-cambridge,Oxford and Cambridge,1,college-town,Oxford; Cambridge,England,GB,Europe,University of Oxford; University of Cambridge,university,,False,cases/oxford-cambridge.html,2
 seoul-sinchon,Seoul – Sinchon,1,university-district,Seoul,Seoul,KR,East Asia,Yonsei University; Sogang University; Ewha Womans University,university,,True,cases/seoul-sinchon.html,1
 seoul-noryangjin,Seoul – Noryangjin exam-prep district,1,exam-prep-district,Seoul,Seoul,KR,East Asia,Civil-service exam cram schools (hagwon),coaching,,True,cases/seoul-noryangjin.html,1
-guangzhou-hemc,Guangzhou Higher Education Mega Centre,1,education-city,Guangzhou,Guangdong,CN,East Asia,,,,False,cases/guangzhou-hemc.html,1
+guangzhou-hemc,Guangzhou Higher Education Mega Centre,1,education-city,Guangzhou,Guangdong,CN,East Asia,,,,True,cases/guangzhou-hemc.html,1
 shanghai-songjiang,Shanghai – Songjiang University Town,1,education-city,Shanghai,Shanghai,CN,East Asia,,,,False,cases/shanghai-songjiang.html,1
 doha-education-city,Doha – Education City,1,branch-campus-zone,Doha,Al Rayyan,QA,Middle East,,,,True,cases/doha-education-city.html,1
 dubai-knowledge-park,Dubai – Knowledge Park and international branch campuses,1,branch-campus-zone,Dubai,Dubai,AE,Middle East,,,,False,cases/dubai-knowledge-park.html,2
