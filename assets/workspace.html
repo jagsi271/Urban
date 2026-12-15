@@ -1,0 +1,88 @@
+<script>
+/* Workspace helpers on every page (Dec 2026).
+   Everything here is saved in this browser only (localStorage), on this device.
+   - remembers the pages you open (shown on the home page)
+   - a Pin button under each page title (pinned pages show on the home page)
+   - on Suggested readings: a To read / Reading / Read marker on every work, with a filter bar */
+(function () {
+  const KEY = { recent: "cc-recent", pins: "cc-pins", reading: "cc-reading" };
+  const get = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } };
+  const put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+  const path = location.pathname.replace(/index\.html$/, "");
+  const isHome = !!document.getElementById("ws-home");
+  const titleEl = document.querySelector("#title-block-header h1.title, main h1.title");
+  const title = (titleEl ? titleEl.textContent : document.title.split("–")[0]).trim();
+  const section = (document.querySelector(".navbar .nav-link.active .menu-text") || {}).textContent || "";
+
+  // 1. Recently opened
+  if (!isHome && title) {
+    const list = get(KEY.recent, []).filter(x => x.u !== path);
+    list.unshift({ u: path, t: title, s: section.trim(), d: Date.now() });
+    put(KEY.recent, list.slice(0, 15));
+  }
+
+  // 2. Pin button
+  if (!isHome && titleEl) {
+    const btn = document.createElement("button");
+    btn.className = "ws-pin";
+    const pinned = () => get(KEY.pins, []).some(x => x.u === path);
+    const draw = () => { const p = pinned(); btn.setAttribute("aria-pressed", p); btn.textContent = p ? "★ Pinned to home" : "☆ Pin to home"; };
+    btn.addEventListener("click", () => {
+      let pins = get(KEY.pins, []);
+      pins = pinned() ? pins.filter(x => x.u !== path) : [{ u: path, t: title, s: section.trim() }, ...pins];
+      put(KEY.pins, pins.slice(0, 30)); draw();
+    });
+    draw();
+    titleEl.insertAdjacentElement("afterend", btn);
+  }
+
+  // 3. Reading tracker on the Suggested readings page
+  if (/\/literature\/readings\.html$/.test(location.pathname)) {
+    const states = ["", "to-read", "reading", "read"];
+    const labels = { "": "+ My list", "to-read": "To read", "reading": "Reading", "read": "Read ✓" };
+    const main = document.querySelector("main.content") || document.body;
+    const items = [...main.querySelectorAll("li")].filter(li => li.querySelector("a[href]") && !li.closest("nav, #TOC, .sidebar"));
+    const keyOf = li => { const a = li.querySelector("a[href]"); return a.getAttribute("href") || a.textContent; };
+    const store = get(KEY.reading, {});
+    const seen = new Set();
+    items.forEach(li => {
+      const k = keyOf(li);
+      if (seen.has(k + "|" + li.textContent.length)) return;
+      seen.add(k + "|" + li.textContent.length);
+      const b = document.createElement("button");
+      b.className = "rt-btn"; b.type = "button";
+      const draw = () => { const s = (get(KEY.reading, {})[k] || {}).s || ""; b.dataset.s = s; b.textContent = labels[s]; li.dataset.rt = s; };
+      b.addEventListener("click", () => {
+        const all = get(KEY.reading, {});
+        const cur = (all[k] || {}).s || "";
+        const next = states[(states.indexOf(cur) + 1) % states.length];
+        if (next) {
+          const a = li.querySelector("a[href]");
+          all[k] = { s: next, t: (li.textContent.split("\n")[0] || a.textContent).replace(/\s+/g, " ").slice(0, 160), u: a.href, d: Date.now() };
+        } else delete all[k];
+        put(KEY.reading, all); draw(); count();
+      });
+      const br = li.querySelector("br");
+      if (br) br.before(b); else li.append(b);
+      draw();
+    });
+    const bar = document.createElement("div");
+    bar.className = "rt-bar";
+    bar.innerHTML = '<span>My list:</span>' +
+      ["all", "to-read", "reading", "read"].map(f => `<button type="button" data-f="${f}" aria-pressed="${f === "all"}">${f === "all" ? "Everything" : labels[f]} <span data-c="${f}"></span></button>`).join("") +
+      '<span style="margin-left:auto;opacity:.7">Saved in this browser</span>';
+    const firstH2 = main.querySelector("h2");
+    (firstH2 || main.firstChild).before(bar);
+    function count() {
+      const all = Object.values(get(KEY.reading, {}));
+      ["to-read", "reading", "read"].forEach(f => { bar.querySelector(`[data-c="${f}"]`).textContent = `(${all.filter(x => x.s === f).length})`; });
+    }
+    bar.addEventListener("click", e => {
+      const f = e.target.closest("button")?.dataset.f; if (!f) return;
+      bar.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x.dataset.f === f));
+      items.forEach(li => li.classList.toggle("rt-hide", f !== "all" && li.dataset.rt !== f));
+    });
+    count();
+  }
+})();
+</script>

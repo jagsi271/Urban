@@ -1,0 +1,156 @@
+{
+ "built": "2026-12-15 19:45 UTC",
+ "counts": {
+  "sites": 37,
+  "tier1": 37,
+  "cases": 37,
+  "datasets": 19,
+  "seed_verified": 115,
+  "readings_added": 35,
+  "documents": 10,
+  "glossary": 35,
+  "methods": 25,
+  "fieldnotes": 0,
+  "ideas": 0,
+  "ideas_by_status": {}
+ },
+ "radar": {
+  "date": "2026-12-14",
+  "description": "48 new works across 10 searches",
+  "page": "radar/2026-12-14.html",
+  "items": [
+   {
+    "title": "The parental co-residence paradox: Studentification, housing financialization, and rent burden among university students of the Aristotle University of Thessaloniki, Greece",
+    "url": "https://doi.org/10.1016/j.cities.2026.107913",
+    "search": "studentification",
+    "year": "2026"
+   },
+   {
+    "title": "Decompartmentalized Student Affairs",
+    "url": "https://doi.org/10.64211/oidaijsd191207",
+    "search": "studentification",
+    "year": "2026"
+   },
+   {
+    "title": "IMPACT OF STUDENT MIGRATION ON HOST SOCIETY: A STUDY OF HIGHER EDUCATION INSTITUTIONS IN SIKKIM",
+    "url": "https://doi.org/10.5281/zenodo.24749430",
+    "search": "studentification",
+    "year": "2026"
+   },
+   {
+    "title": "Housing affordability and student mobility: exploratory evidence on commute duration among student renters in a University City",
+    "url": "https://doi.org/10.1016/j.trip.2026.102433",
+    "search": "student housing",
+    "year": "2026"
+   },
+   {
+    "title": "UTHM Student Housing Search and Rental Management System",
+    "url": "https://openalex.org/W7251554850",
+    "search": "student housing",
+    "year": "2026"
+   },
+   {
+    "title": "Penerapan Robotic Process Automation Berbasis N8n Pada Sistem Pengingat Pembayaran Sewa Rusunawa Politeknik Negeri Bengkalis",
+    "url": "https://doi.org/10.70428/kze33q52",
+    "search": "student housing",
+    "year": "2026"
+   },
+   {
+    "title": "La città futura è la città esistente. Il progetto di recupero di Palazzo Frisini a Taranto",
+    "url": "https://doi.org/10.60923/issn.2036-1602/26659",
+    "search": "student housing",
+    "year": "2026"
+   },
+   {
+    "title": "Taking responsibility for student housing: Alternatives to the selling of ETH properties amidst Zurich’s housing crisis",
+    "url": "https://openalex.org/W7250188377",
+    "search": "student housing",
+    "year": "2026"
+   }
+  ]
+ },
+ "recent": [
+  {
+   "title": "Suggested readings",
+   "url": "literature/readings.html",
+   "date": "2026-12-15",
+   "section": "literature"
+  },
+  {
+   "title": "ESA WorldCover 10 m (v200, 2021)",
+   "url": "data-catalogue/esa-worldcover.html",
+   "date": "2026-12-15",
+   "section": "data-catalogue"
+  },
+  {
+   "title": "Google Open Buildings (v3)",
+   "url": "data-catalogue/google-open-buildings.html",
+   "date": "2026-12-15",
+   "section": "data-catalogue"
+  },
+  {
+   "title": "SHRUG (Socioeconomic High-resolution Rural-Urban Geographic Platform for India)",
+   "url": "data-catalogue/shrug.html",
+   "date": "2026-12-15",
+   "section": "data-catalogue"
+  },
+  {
+   "title": "Library",
+   "url": "literature/index.html",
+   "date": "2026-12-15",
+   "section": "literature"
+  },
+  {
+   "title": "Build status and gaps",
+   "url": "about/status.html",
+   "date": "2026-12-15",
+   "section": "about"
+  },
+  {
+   "title": "Atlas",
+   "url": "atlas/index.html",
+   "date": "2026-12-15",
+   "section": "atlas"
+  },
+  {
+   "title": "Sources and licences",
+   "url": "about/sources.html",
+   "date": "2026-12-14",
+   "section": "about"
+  },
+  {
+   "title": "Harmonized DMSP and VIIRS night-time lights, 1992–2024",
+   "url": "data-catalogue/night-lights-harmonized.html",
+   "date": "2026-12-14",
+   "section": "data-catalogue"
+  },
+  {
+   "title": "VIIRS night-time lights (annual VNL)",
+   "url": "data-catalogue/viirs.html",
+   "date": "2026-12-14",
+   "section": "data-catalogue"
+  }
+ ],
+ "review": [
+  {
+   "title": "Glossary terms",
+   "url": "glossary/index.html",
+   "count": 36
+  },
+  {
+   "title": "Methods kit instruments",
+   "url": "methods/index.html",
+   "count": 21
+  },
+  {
+   "title": "Theory map pages",
+   "url": "theory/index.html",
+   "count": 8
+  },
+  {
+   "title": "Data catalogue pages",
+   "url": "data-catalogue/index.html",
+   "count": 3
+  }
+ ]
+}

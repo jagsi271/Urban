@@ -19,26 +19,39 @@ website:
   description: "A research workspace on universities, colleges, coaching centres and the urban areas around them."
   # Pages with `draft: true` stay in the repo but are left out of the built site entirely.
   draft-mode: gone
+  site-url: https://jagsi271.github.io/Urban/
+  repo-url: https://github.com/jagsi271/Urban
+  repo-branch: main
+  repo-actions: [edit, source]
   search:
     location: navbar
     type: overlay
+    keyboard-shortcut: ["/", "s"]
+    copy-button: true
   page-navigation: true
   back-to-top-navigation: true
   reader-mode: false
   navbar:
     collapse-below: lg
     left:
+      - text: Home
+        icon: house
+        href: index.qmd
       - text: Atlas
+        icon: map
         href: atlas/index.qmd
       - text: Cases
+        icon: geo-alt
         menu:
           - text: Case studies
             href: cases/index.qmd
           - text: Comparison
             href: cases/compare.qmd
       - text: Data
+        icon: database
         href: data-catalogue/index.qmd
       - text: Literature
+        icon: book
         menu:
           - text: Library
             href: literature/index.qmd
@@ -51,6 +64,7 @@ website:
           - text: Glossary
             href: glossary/index.qmd
       - text: Work
+        icon: pencil-square
         menu:
           - text: Idea log
             href: ideas/index.qmd
@@ -60,6 +74,7 @@ website:
             href: methods/index.qmd
     right:
       - text: About
+        icon: info-circle
         menu:
           - text: How to edit
             href: about/editing.qmd
@@ -74,8 +89,10 @@ website:
 format:
   html:
     theme:
-      light: [cosmo, assets/custom.scss]
-      dark: [darkly, assets/custom.scss]
+      light: [cosmo, assets/custom.scss, assets/light.scss]
+      dark: [darkly, assets/custom.scss, assets/dark.scss]
+    include-after-body:
+      - assets/workspace.html
     toc: true
     toc-depth: 3
     smooth-scroll: true

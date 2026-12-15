@@ -1,46 +1,95 @@
 ---
-title: "Campus & City"
-subtitle: "How universities, colleges and coaching centres reshape the places around them"
+pagetitle: "Campus & City"
+description: "A research workspace on universities, colleges, coaching centres and the urban areas around them."
+page-layout: full
 toc: false
 ---
 
-A working research tool for a PhD-scale project on studentification, PG and hostel economies,
-coaching corridors, education cities and knowledge parks, campus–community relations and
-land-use change around higher-education institutions, in India and abroad. Global South cases
-come first; Global North cases are here for theory and contrast.
+<!-- The home page is a dashboard. Live parts come from data/derived/dashboard.json (built by
+     scripts/dashboard.py on every publish) and from this browser's own storage (pins, recently
+     opened, notes, reading list). Edit the static text below freely. -->
 
-::: {.grid}
+::: {#ws-home .ws-home}
 
-::: {.g-col-12 .g-col-md-6}
-### [Atlas](atlas/index.qmd)
-Every study site on one map, with 500 m, 1 km and 2 km rings and a comparison table.
+::: {.ws-hero}
+<h1>Campus &amp; City</h1>
+
+How universities, colleges and coaching centres reshape the places around them: studentification,
+PG and hostel economies, coaching corridors, education cities and land-use change, in India and abroad.
+
+<button type="button" class="ws-search" id="ws-search"><i class="bi bi-search"></i> Search cases, readings, data, terms… <kbd>/</kbd></button>
 :::
 
-::: {.g-col-12 .g-col-md-6}
-### [Case studies](cases/index.qmd)
-Deep pages for the Tier 1 sites, plus a page that lines them up on the same indicators.
+::: {#ws-stats .ws-stats}
 :::
 
-::: {.g-col-12 .g-col-md-6}
-### [Data catalogue](data-catalogue/index.qmd)
-What each dataset measures, its coverage, licence, access route and known problems.
+::: {.ws-cols}
+
+::: {}
+
+::: {.ws-card}
+### <i class="bi bi-star"></i> Pinned <small>this browser</small>
+<div id="ws-pins"><p class="ws-empty">Use “☆ Pin to home” under any page title to keep it here.</p></div>
 :::
 
-::: {.g-col-12 .g-col-md-6}
-### [Literature](literature/index.qmd)
-The library synced from Zotero, checked against OpenAlex and Crossref, with reading notes.
+::: {.ws-card}
+### <i class="bi bi-clock-history"></i> Recently opened <small>this browser</small>
+<div id="ws-recent"><p class="ws-empty">Pages you open will show here.</p></div>
 :::
 
-::: {.g-col-12 .g-col-md-6}
-### [Theory map](theory/index.qmd) and [glossary](glossary/index.qmd)
-Frameworks and core terms, each with checked references.
+::: {.ws-card}
+### <i class="bi bi-broadcast"></i> Latest from the weekly radar <small id="ws-radar-date"></small>
+<div id="ws-radar"><p class="ws-empty">Loading…</p></div>
 :::
 
-::: {.g-col-12 .g-col-md-6}
-### [Ideas](ideas/index.qmd), [field notes](fieldnotes/index.qmd) and [methods](methods/index.qmd)
-Research questions by status, anonymised field notes and survey and interview instruments.
+::: {.ws-card}
+### <i class="bi bi-arrow-repeat"></i> Recently updated in the workspace
+<div id="ws-updated"><p class="ws-empty">Loading…</p></div>
 :::
 
 :::
 
-[How to edit from a tablet](about/editing.qmd) · [Sources and licences](about/sources.qmd) · [Build status and gaps](about/status.qmd)
+::: {}
+
+::: {.ws-card}
+### <i class="bi bi-journal-text"></i> Quick notes <small>saved in this browser</small>
+<textarea id="ws-notes" class="ws-notes" placeholder="Jot ideas, questions, things to check…"></textarea>
+<div class="ws-row"><span id="ws-notes-state"></span><button type="button" id="ws-notes-dl" style="margin-left:auto">Download as Markdown</button></div>
+:::
+
+::: {.ws-card}
+### <i class="bi bi-bookmark-check"></i> My reading list
+<div id="ws-reading"><p class="ws-empty">Mark works on <a href="literature/readings.qmd">Suggested readings</a> as To read, Reading or Read.</p></div>
+:::
+
+::: {.ws-card}
+### <i class="bi bi-pencil"></i> Waiting for your review
+<div id="ws-review"><p class="ws-empty">Loading…</p></div>
+:::
+
+:::
+
+:::
+
+## Sections
+
+::: {.ws-sections}
+<a class="ws-section" href="atlas/index.html"><b><i class="bi bi-map"></i> Atlas</b><span>Every study site on one map, with 500 m, 1 km and 2 km rings.</span></a>
+<a class="ws-section" href="cases/index.html"><b><i class="bi bi-geo-alt"></i> Case studies</b><span>Tier 1 site pages with change-over-time charts.</span></a>
+<a class="ws-section" href="cases/compare.html"><b><i class="bi bi-columns-gap"></i> Comparison</b><span>All cases side by side on the same indicators.</span></a>
+<a class="ws-section" href="data-catalogue/index.html"><b><i class="bi bi-database"></i> Data catalogue</b><span>What each dataset measures, licence, access and problems.</span></a>
+<a class="ws-section" href="literature/index.html"><b><i class="bi bi-book"></i> Library</b><span>Zotero library and the checked seed reading list.</span></a>
+<a class="ws-section" href="literature/readings.html"><b><i class="bi bi-bookmark-star"></i> Suggested readings</b><span>Where to start, themes, Southern cases, policy and theses.</span></a>
+<a class="ws-section" href="radar/index.html"><b><i class="bi bi-broadcast"></i> Weekly radar</b><span>New work from OpenAlex every Monday.</span></a>
+<a class="ws-section" href="theory/index.html"><b><i class="bi bi-diagram-3"></i> Theory map</b><span>Frameworks and how they connect.</span></a>
+<a class="ws-section" href="glossary/index.html"><b><i class="bi bi-alphabet"></i> Glossary</b><span>Core terms with checked references.</span></a>
+<a class="ws-section" href="ideas/index.html"><b><i class="bi bi-lightbulb"></i> Idea log</b><span>Research questions by status.</span></a>
+<a class="ws-section" href="fieldnotes/index.html"><b><i class="bi bi-journal"></i> Field notes</b><span>Anonymised notes from the field.</span></a>
+<a class="ws-section" href="methods/index.html"><b><i class="bi bi-clipboard-check"></i> Methods kit</b><span>Survey, interview and observation instruments.</span></a>
+:::
+
+<p style="margin-top:1rem;font-size:.85rem;opacity:.75">[How to edit from a tablet](about/editing.qmd) · [Sources and licences](about/sources.qmd) · [Build status and gaps](about/status.qmd) · <span id="ws-built"></span></p>
+
+:::
+
+<script src="assets/home.js?v=1"></script>

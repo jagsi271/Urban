@@ -48,6 +48,25 @@ site in about a minute or two.
 
 To create a file: open the folder → **Add file → Create new file** → paste the template → **Commit changes**.
 
+## Home page and workspace tools
+
+The home page is a dashboard. Its counts, the latest radar items, recently updated pages and the
+"waiting for your review" list come from `data/derived/dashboard.json`, which
+`scripts/dashboard.py` rebuilds on every publish (from the repo and its git history).
+
+Some things are saved in your browser only, on that device, and never reach the repo:
+
+- **Pin to home**: a button under every page title; pinned pages show on the home page.
+- **Recently opened**: the last pages you opened in that browser.
+- **Quick notes**: a notes box on the home page, with a button to download it as Markdown.
+  Clearing the browser's site data deletes it, so download anything worth keeping and put it in
+  `ideas/` or `fieldnotes/`.
+- **My reading list**: on Suggested readings, mark each work To read, Reading or Read, and filter
+  the page by that.
+
+Search opens with `/` or `s` from any page. Every page has an "Edit this page" link (bottom right)
+that opens the file on GitHub.
+
 ## Running things on a computer
 
 ```bash
@@ -179,6 +198,11 @@ works not in the seed list go under `extras` and are checked against OpenAlex an
 Anything that doesn't match is left off the page and listed in `data/derived/readings_check.csv`.
 Edit the YAML and push; the Literature workflow re-checks and rebuilds the page. The verified extras
 are in `literature/seed/readings-extra.ris` for Zotero.
+
+The readings page also has **Indian and Global South cases** (checked like the rest) and
+**Policy, law, theses and reports**, which are not in OpenAlex or Crossref. Each of those is
+checked on the issuer's or repository's own page, and `checked` in `config/readings.yaml`
+records the date.
 
 ### Reading notes
 
