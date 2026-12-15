@@ -1,0 +1,177 @@
+# Suggested readings page (literature/readings.qmd is built from this file by scripts/readings.py).
+#
+# A reading is named by its key:
+#   - a key from config/seed_candidates.yaml (the seed list), used only if the seed check verified it;
+#   - or a key from `extras` below: works that are not in the seed list. Each extra is checked against
+#     OpenAlex, then Crossref, exactly like the seed list. Anything that can't be matched is left off
+#     the page and listed in data/derived/readings_check.csv with the reason.
+# `why` lines are a starting note for you, not a summary of the work. Edit them freely.
+# The "Literature" GitHub Action rebuilds the page whenever this file changes.
+
+start_here:
+  intro: >-
+    Nine readings, in this order, that take you from the student-neighbourhood literature to the
+    institution, the corridor, the coaching economy and back to theory written from Indian cities.
+  items:
+    - key: smith2007studentification
+      why: Where the word "studentification" gets its working meaning, and its tie to gentrification.
+    - key: chatterton2010student
+      why: The student city as a market and a political project, not only a population.
+    - key: goddard2013university
+      why: The university as a civic institution with a stake in its place; the anchor-institution view.
+    - key: addie2017urban
+      why: Moves the question from the campus in a city to universities shaping urban society.
+    - key: kleibert2021transnational
+      why: Education cities and zones as a planned urban form; closest to Kota, Greater Noida and Education City.
+    - key: bhorkar2018expansion
+      why: How private tutoring in India grew from extra help to a parallel system.
+    - key: jeffrey2010timepassbook
+      why: Young men waiting in a north Indian university town; the everyday life of an education economy.
+    - key: ghertner2015why
+      why: Why gentrification theory needs care when used in Delhi and other cities of the South.
+    - key: robinson2011cities
+      why: How to compare cities without ranking them; the logic behind the comparison page.
+
+books:
+  intro: Books worth owning or borrowing, roughly from the topic inwards to theory.
+  items:
+    - key: goddard2013university
+      why: Universities as civic and place-based institutions, UK-led but widely cited.
+    - key: perry2005university
+      why: Case studies of universities buying land and redeveloping their neighbourhoods.
+    - key: gumprecht2008american
+      why: The college town as a distinct kind of place, with its own streets, housing and politics.
+    - key: baldwin2021shadow
+      why: A sharp critical account of universities as landlords, employers and police in US cities.
+    - key: haar2011city
+      why: How campus design and the city were made together in Chicago; useful for campus edges.
+    - key: jeffrey2010timepassbook
+      why: Ethnography of educated unemployment and waiting in Meerut; core for the coaching chapters.
+    - key: jeffrey2008degrees
+      why: Education, caste and masculinity in rural Uttar Pradesh; why degrees do not guarantee jobs.
+    - key: kapur2017navigating
+      why: Wide-ranging essays on how Indian higher education is governed, funded and expanded.
+    - key: marginson2016high
+      why: What happens when most young people enter higher education; the massification frame.
+    - key: bray1999shadow
+      why: The founding comparative account of shadow education and what planners should make of it.
+    - key: vora2018teach
+      why: American branch campuses in Qatar's Education City, seen from inside.
+    - key: ghertner2015rule
+      why: How Delhi's planning came to rule by how places look; the setting for Delhi cases.
+    - key: bhan2016public
+      why: Evictions, courts and citizenship in Delhi; the other side of world-class city making.
+    - key: searle2016landscapes
+      why: How real estate finance and land shaped India's new urban edges.
+    - key: smith1996new
+      why: Gentrification as a movement of capital; the theory most studentification work answers to.
+    - key: logan1987urban
+      why: The growth machine; who gains when land around an institution rises in value.
+    - key: lefebvre1996writings
+      why: The right to the city in Lefebvre's own words.
+    - key: saxenian1994regional
+      why: Why some knowledge regions thrive; the classic Silicon Valley and Route 128 comparison.
+
+themes:
+  intro: >-
+    Three to five papers per theme, picked from the checked seed list (plus a few additions). The
+    full list for each theme is in the seed list import file.
+  items:
+    - name: Studentification and student housing
+      why: The main literature on what students do to the housing market, population and daily life around a campus.
+      keys: [smith2005gentrification, hubbard2009geographies, sage2012rapidity, kinton2018frontiers, revington2020market, he2015consuming, prada2019understanding]
+    - name: Universities as anchor institutions and developers
+      why: How universities act on their surroundings through land, money and partnerships, on purpose or not.
+      keys: [ehlenz2016neighborhood, cortes2004estimating, benneworth2010building, addie2015beyond, bose2015universities]
+    - name: Town and gown
+      why: The everyday friction and dependence between a campus and its neighbours.
+      keys: [bromley2006campus, allinson2006overeducated, munro2009students]
+    - name: Knowledge cities, education hubs and education cities
+      why: Planned clusters of education and research, from science parks to Gulf education cities.
+      keys: [knight2011education, olds2007global, yigitcanlar2008rising, vanwinden2007european, peck2005struggling]
+    - name: Branch campuses and student mobility
+      why: Why students and campuses move across borders, and what that does to receiving cities.
+      keys: [wilkins2012international, findlay2011world, brooks2011student, collins2010international, fincher2009unintended]
+    - name: Coaching and shadow education
+      why: The coaching economy that builds Kota, Mukherjee Nagar and Rajendra Nagar; mostly studied from education, rarely from urban studies.
+      keys: [bray2017schooling, ghosh2018school, sujatha2014private, zhang2020comparative, aurini2013out]
+    - name: Indian higher education policy
+      why: The expansion, privatisation and regulation that decide where new campuses go.
+      keys: [kapur2004indian, agarwal2009indian, deshpande2006exclusive]
+    - name: Gentrification and urban theory from the South
+      why: The tools for asking whether campus-led change in Indian cities is gentrification or something else.
+      keys: [smith1979toward, slater2006eviction, roy2009why, goldman2011speculative, benjamin2008occupancy, watson2009planned]
+    - name: Land use and change measured from above
+      why: The basis for the built-up and night-light charts on the case pages.
+      keys: [pesaresi2016operating, elvidge2017viirs, henderson2012measuring, li2020harmonized]
+    - name: Gender, safety and moving around
+      why: Who can use the streets around a campus, when, and how they get there.
+      keys: [phadke2011why, cervero1997travel]
+
+fields:
+  intro: >-
+    Neighbouring fields that the campus–city question draws on. Each has a line on why it matters,
+    one or two ways in, and journals to watch.
+  items:
+    - name: Urban sociology
+      why: Gives the vocabulary for neighbourhood change, community and who belongs; asks what an influx of students does to a place's social life.
+      keys: [wirth1938urbanism, zukin1987gentrification]
+      journals: [Urban Studies, City & Community, International Journal of Urban and Regional Research]
+    - name: Economic geography and urban economics
+      why: Measures what universities add to local jobs, wages, rents and innovation, and how knowledge spills over a short distance.
+      keys: [anselin1997local, moretti2004estimating, storper2004buzz]
+      journals: [Journal of Economic Geography, Regional Studies, Journal of Urban Economics]
+    - name: Higher-education studies
+      why: Explains how institutions grow, compete and are governed, which decides where campuses and seats go.
+      keys: [trow2007reflections, marginson2011higher]
+      journals: [Higher Education, Studies in Higher Education, Higher Education Quarterly]
+    - name: Geographies of education and youth
+      why: Treats schools, campuses and coaching as places, and students as urban residents with their own geographies.
+      keys: [holloway2010geographies, holton2013student, waters2006geographies]
+      journals: [Children's Geographies, Social & Cultural Geography, Area]
+    - name: Studentification and gentrification studies
+      why: The closest literature to this project; the debate over whether students are gentrifiers and on what terms.
+      keys: [smith2009student, moos2019knowledge, ghertner2015why]
+      journals: [Environment and Planning A, Urban Studies, Housing Studies]
+    - name: Planning and urban governance
+      why: Covers master plans, land acquisition and zoning that decide what can be built near a campus.
+      keys: [harvey1989managerialism, datta2015new]
+      journals: [Progress in Planning, Planning Theory, Environment and Urbanization]
+    - name: Comparative urbanism and case-study method
+      why: Helps defend a design that sets Delhi beside Kota, Leeds or Doha, and choosing how many cases are enough.
+      keys: [mcfarlane2010comparative, flyvbjerg2006five, small2009how]
+      journals: [International Journal of Urban and Regional Research, Urban Geography, Qualitative Inquiry]
+    - name: Remote sensing and open map data
+      why: Supplies the change-over-time and atlas methods, and their limits.
+      keys: [haklay2010good, boeing2017osmnx]
+      journals: [Remote Sensing of Environment, Computers Environment and Urban Systems, Scientific Data]
+
+# Works not in the seed list. Checked against OpenAlex, then Crossref. The DOI, when given, is a hint
+# that is checked, never trusted on its own.
+extras:
+  - {key: robinson2011cities, au: Robinson, year: 2011, title: "Cities in a world of cities: the comparative gesture", doi: 10.1111/j.1468-2427.2010.00982.x}
+  - {key: baldwin2021shadow, au: Baldwin, year: 2021, title: "In the Shadow of the Ivory Tower: How Universities Are Plundering Our Cities"}
+  - {key: haar2011city, au: Haar, year: 2011, title: "The City as Campus: Urbanism and Higher Education in Chicago"}
+  - {key: kapur2017navigating, au: Kapur, year: 2017, title: "Navigating the Labyrinth: Perspectives on India's Higher Education"}
+  - {key: smith1996new, au: Smith, year: 1996, title: "The New Urban Frontier: Gentrification and the Revanchist City", doi: 10.4324/9780203975640}
+  - {key: logan1987urban, au: Logan, year: 1987, title: "Urban Fortunes: The Political Economy of Place"}
+  - {key: bose2015universities, au: Bose, year: 2015, title: "Universities and the redevelopment politics of the neoliberal city", doi: 10.1177/0042098014550950}
+  - {key: peck2005struggling, au: Peck, year: 2005, title: "Struggling with the creative class", doi: 10.1111/j.1468-2427.2005.00620.x}
+  - {key: deshpande2006exclusive, au: Deshpande, year: 2006, title: "Exclusive Inequalities: Merit, Caste and Discrimination in Indian Higher Education Today"}
+  - {key: benjamin2008occupancy, au: Benjamin, year: 2008, title: "Occupancy urbanism: radicalizing politics and economy beyond policy and programs", doi: 10.1111/j.1468-2427.2008.00809.x}
+  - {key: watson2009planned, au: Watson, year: 2009, title: "'The planned city sweeps the poor away…': Urban planning and 21st century urbanisation", doi: 10.1016/j.progress.2009.06.002}
+  - {key: henderson2012measuring, au: Henderson, year: 2012, title: "Measuring economic growth from outer space", doi: 10.1257/aer.102.2.994}
+  - {key: li2020harmonized, au: Li, year: 2020, title: "A harmonized global nighttime light dataset 1992–2018", doi: 10.1038/s41597-020-0510-y}
+  - {key: cervero1997travel, au: Cervero, year: 1997, title: "Travel demand and the 3Ds: density, diversity, and design", doi: 10.1016/S1361-9209(97)00009-6}
+  - {key: wirth1938urbanism, au: Wirth, year: 1938, title: "Urbanism as a way of life", doi: 10.1086/217913}
+  - {key: zukin1987gentrification, au: Zukin, year: 1987, title: "Gentrification: culture and capital in the urban core", doi: 10.1146/annurev.so.13.080187.001021}
+  - {key: anselin1997local, au: Anselin, year: 1997, title: "Local geographic spillovers between university research and high technology innovations", doi: 10.1006/juec.1997.2032}
+  - {key: moretti2004estimating, au: Moretti, year: 2004, title: "Estimating the social return to higher education: evidence from longitudinal and repeated cross-sectional data", doi: 10.1016/j.jeconom.2003.10.015}
+  - {key: storper2004buzz, au: Storper, year: 2004, title: "Buzz: face-to-face contact and the urban economy", doi: 10.1093/jnlecg/lbh027}
+  - {key: trow2007reflections, au: Trow, year: 2007, title: "Reflections on the transition from elite to mass to universal access: forms and phases of higher education in modern societies since WWII"}
+  - {key: marginson2011higher, au: Marginson, year: 2011, title: "Higher education and public good", doi: 10.1111/j.1468-2273.2011.00496.x}
+  - {key: harvey1989managerialism, au: Harvey, year: 1989, title: "From managerialism to entrepreneurialism: the transformation in urban governance in late capitalism", doi: 10.1080/04353684.1989.11879583}
+  - {key: datta2015new, au: Datta, year: 2015, title: "New urban utopias of postcolonial India: 'Entrepreneurial urbanization' in Dholera smart city, Gujarat", doi: 10.1177/2043820614565748}
+  - {key: mcfarlane2010comparative, au: McFarlane, year: 2010, title: "The comparative city: knowledge, learning, urbanism", doi: 10.1111/j.1468-2427.2010.00917.x}
+  - {key: flyvbjerg2006five, au: Flyvbjerg, year: 2006, title: "Five misunderstandings about case-study research", doi: 10.1177/1077800405284363}
+  - {key: small2009how, au: Small, year: 2009, title: "'How many cases do I need?': On science and the logic of case selection in field-based research", doi: 10.1177/1466138108099586}

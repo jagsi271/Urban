@@ -40,6 +40,11 @@ it, name a Zotero collection in `config/literature.yaml`, or tag items `private`
 
 ## Seed reading list {#seed}
 
+::: {.callout-tip appearance="simple"}
+**Not sure where to begin?** [Suggested readings](readings.qmd) picks a start-here path, core books,
+key papers by theme and neighbouring fields from this list, plus a few works it doesn't cover.
+:::
+
 <div id="seed-status">Loading…</div>
 
 A starting set of works on studentification, anchor institutions, knowledge cities, education hubs,

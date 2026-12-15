@@ -19,6 +19,7 @@ on:
     paths:
       - config/seed_candidates.yaml
       - config/literature.yaml
+      - config/readings.yaml
 
 permissions:
   contents: write
@@ -47,6 +48,10 @@ jobs:
           else
             python scripts/seed_list.py --if-changed
           fi
+      - name: Suggested readings
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python scripts/readings.py
       - name: Zotero library
         env:
           ZOTERO_API_KEY: ${{ secrets.ZOTERO_API_KEY }}
@@ -59,7 +64,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/derived/ literature/seed/ references/references.bib
+          git add data/derived/ literature/seed/ literature/readings.qmd references/references.bib
           # The run time alone is not a change worth a commit.
           if git diff --cached --quiet -- . ':!data/derived/literature_meta.json'; then
             echo "No changes."; echo "CHANGED=0" >> "$GITHUB_ENV"

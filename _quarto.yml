@@ -42,6 +42,8 @@ website:
         menu:
           - text: Library
             href: literature/index.qmd
+          - text: Suggested readings
+            href: literature/readings.qmd
           - text: Weekly radar
             href: radar/index.qmd
           - text: Theory map
