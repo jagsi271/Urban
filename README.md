@@ -170,6 +170,16 @@ the Literature workflow checks each one against OpenAlex and Crossref and writes
 **Literature** with "Re-check the whole seed list" ticked. Import the `.ris` file with the Zotero desktop app,
 **File → Import**; the items then sync to your other devices.
 
+### Suggested readings
+
+The Suggested readings page (Literature menu) is built by `scripts/readings.py` from
+`config/readings.yaml`: a start-here path, core books, key papers by theme and related fields with
+journals to watch. It names works by key. Seed-list keys are used only if the seed check verified them;
+works not in the seed list go under `extras` and are checked against OpenAlex and Crossref the same way.
+Anything that doesn't match is left off the page and listed in `data/derived/readings_check.csv`.
+Edit the YAML and push; the Literature workflow re-checks and rebuilds the page. The verified extras
+are in `literature/seed/readings-extra.ris` for Zotero.
+
 ### Reading notes
 
 Copy `_templates/paper-note.md` to `literature/notes/<zotero-item-key>.md` and fill it in. The
