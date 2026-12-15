@@ -133,6 +133,7 @@ The basis for the built-up and night-light charts on the case pages.
 - Elvidge et al. (2017). “VIIRS night-time lights”, *International Journal of Remote Sensing*. [DOI](https://doi.org/10.1080/01431161.2017.1342050)
 - Henderson, Storeygard and Weil (2012). “Measuring Economic Growth from Outer Space”, *American Economic Review*. [DOI](https://doi.org/10.1257/aer.102.2.994) <span class="badge-new">added</span>
 - Li et al. (2020). “A harmonized global nighttime light dataset 1992–2018”, *Scientific Data*. [DOI](https://doi.org/10.1038/s41597-020-0510-y) <span class="badge-new">added</span>
+- Asher et al. (2021). *Development Research at High Geographic Resolution: An Analysis of Night Lights, Firms, and Poverty in India using the SHRUG Open Data Platform*. World Bank, Washington, DC. [DOI](https://doi.org/10.1596/1813-9450-9540) <span class="badge-new">added</span>
 
 ### Gender, safety and moving around
 
@@ -145,10 +146,33 @@ Who can use the streets around a campus, when, and how they get there.
 
 Studies of particular places in India and the Global South, closest to the Tier 1 cases. Most are recent and by local researchers, and few are in the core studentification canon yet.
 
+### Coaching towns, PGs and student rentals in India
+
+The housing and street-level side of the coaching economy, from Delhi NCR to Dehradun.
+
+- Padhan (2023). “Urban Housing for Migrant Students in India: Field-based Evidence from the National Capital Region”, *Indian Journal of Human Development*. [DOI](https://doi.org/10.1177/09737030231175283) <span class="badge-new">added</span><br>Field survey of migrant students' rented rooms in Delhi NCR; rents, crowding and landlords.
+- Tiwari and Roy (2025). “Analysing Student Housing Preferences and Urban Impact in Dehradun, India”, *International Review for Spatial Planning and Sustainable Development*. [DOI](https://doi.org/10.14246/irspsd.13.4_100) <span class="badge-new">added</span><br>What students want from rentals near an institute in Dehradun; argues for purpose-built housing.
+- LaDousa (2018). “Language medium and a high-stakes test: Language ideology and coaching centers in North India”, *International Journal of the Sociology of Language*. [DOI](https://doi.org/10.1515/ijsl-2018-0025) <span class="badge-new">added</span><br>Coaching centres in Delhi and Varanasi through the language of the exam; English as the product.
+- Gupta (2021). “Exposing the “shadow”: an empirical scrutiny of the “shadowing process” of private tutoring in India”, *Educational Review*. [DOI](https://doi.org/10.1080/00131911.2021.1931038) <span class="badge-new">added</span><br>How tutoring centres copy schools to win trust; fieldwork in Dehradun.
+- Gupta (2021). “Social legitimacy of private tutoring: an investigation of institutional and affective educational practices in India”, *Discourse Studies in the Cultural Politics of Education*. [DOI](https://doi.org/10.1080/01596306.2020.1868978) <span class="badge-new">added</span><br>Companion paper on why parents and students see tutoring as legitimate.
+- Gupta (2025). “The Nature and Extent of Heterogeneity of India’s Shadow Education Industry: A Scoping Review”, *Edition ZfE*. [DOI](https://doi.org/10.1007/978-3-658-47630-4_8) <span class="badge-new">added</span><br>A scoping review of three decades of work on India's tutoring industry; a map of the field.
+
+### Education cities and private campuses
+
+Planned education zones and private campus clusters as real-estate and planning projects.
+
+- Rizzo (2017). “Why Knowledge Megaprojects Will Fail to Transform Gulf Countries in Post-Carbon Economies: The Case of Qatar”, *Journal of Urban Technology*. [DOI](https://doi.org/10.1080/10630732.2017.1311569) <span class="badge-new">added</span><br>A sceptical reading of Qatar's knowledge megaprojects, Education City included.
+- AL-Mohannadi et al. (2023). “Sustainable Status Assessment of the Transit-Oriented Development in Doha’s Education City”, *Sustainability*. [DOI](https://doi.org/10.3390/su15031913) <span class="badge-new">added</span><br>Transit-oriented development around Doha's Education City metro station, measured.
+
 ### Studentification in Africa, Latin America and China
 
 Southern cases that test the British model; useful for the Johannesburg and comparison pages.
 
+- Visser and Kisting (2019). “Studentification in Stellenbosch, South Africa”, *Urbani izziv*. [DOI](https://doi.org/10.5379/urbani-izziv-en-2019-30-supplement-011) <span class="badge-new">added</span><br>Stellenbosch, a university town where student housing drives the land market.
+- Gregory and Rogerson (2019). “Studentification and commodification of student lifestyle in Braamfontein, Johannesburg”, *Urbani izziv*. [DOI](https://doi.org/10.5379/urbani-izziv-en-2019-30-supplement-012) <span class="badge-new">added</span><br>Braamfontein, Johannesburg; private student residences and student lifestyle as a product.
+- Gregory (2020). “Studentification and Urban Change in South Africa”, *GeoJournal Library*. [DOI](https://doi.org/10.1007/978-3-030-25369-1_14) <span class="badge-new">added</span><br>An overview chapter on studentification and urban change across South Africa.
+- Gbadegesin et al. (2021). “Studentification and governance in South Africa: Dependencies and conflicts”, *Land Use Policy*. [DOI](https://doi.org/10.1016/j.landusepol.2021.105639) <span class="badge-new">added</span><br>Who governs student housing in South Africa, and the conflicts between universities, cities and landlords.
+- Abegunde et al. (2022). “Impacts and acceptance of studentification in Ile-Ife, Nigeria”, *Journal of Housing and the Built Environment*. [DOI](https://doi.org/10.1007/s10901-022-09935-3) <span class="badge-new">added</span><br>Ile-Ife, Nigeria; how residents weigh the costs and gains of students next door.
 - Prada (2019). “Understanding studentification dynamics in low-income neighbourhoods: Students as gentrifiers in Concepción (Chile)”, *Urban Studies*. [DOI](https://doi.org/10.1177/0042098018807623)<br>The same team on low-income neighbourhoods; read with the Concepción paper.
 - He (2015). “Consuming urban living in ‘villages in the city’: Studentification in Guangzhou, China”, *Urban Studies*. [DOI](https://doi.org/10.1177/0042098014543703)<br>Students in Guangzhou's urban villages; the closest parallel to Delhi's urban villages.
 
@@ -249,7 +273,7 @@ Journals to watch: *Remote Sensing of Environment*, *Computers Environment and U
 
 ## Policy, law, theses and reports
 
-Policy, law, theses and reports. These are not in OpenAlex or Crossref, so each was checked on the issuer's or repository's own page on the date shown.
+These are not journal works and are not in OpenAlex or Crossref, so each was checked on the issuer's or repository's own page on the date shown.
 
 - [Guidelines for Registration and Regulation of Coaching Center 2024](https://education.gov.in/sites/upload_files/mhrd/files/document-reports/Guideliens_Coaching_Centres_en.pdf) (2024). Department of Higher Education, Ministry of Education, Government of India. <span class="badge-kind">Policy guidelines</span> <span class="checked-on">checked on the source page 15 Dec 2026</span><br>Registration, fire and building safety, one square metre per student and no students under 16; hostels only through fee refunds.
 - [The Rajasthan Coaching Centres (Control and Regulation) Act, 2025 (Act 16 of 2025)](https://prsindia.org/files/bills_acts/acts_states/rajasthan/2025/Act16of2025RJ.pdf) (2025). Government of Rajasthan (copy hosted by PRS Legislative Research). <span class="badge-kind">State law</span> <span class="checked-on">checked on the source page 15 Dec 2026</span><br>The Kota law; district committees, five-hour days, fee rules and a definition of a hostel (ten or more paying students). PRS notes its copy is unofficial; the Gazette is the authority.
@@ -263,7 +287,7 @@ Policy, law, theses and reports. These are not in OpenAlex or Crossref, so each 
 
 ## About this list
 
-Added works last checked: 15 December 2026. 21 of 40 added works were matched; the rest are left off and listed with the reason in `data/derived/readings_check.csv`.
-These keys in `config/readings.yaml` have no checked work, so they are left off: `abegunde2022impacts`, `almohannadi2023sustainable`, `asher2021development`, `baldwin2021shadow`, `deshpande2006exclusive`, `gbadegesin2021studentification`, `gregory2019studentification`, `gregory2020studentification`, `gu2020living`, `gupta2021exposing`, `gupta2021social`, `gupta2025nature`, `kapur2017navigating`, `ladousa2018language`, `padhan2023urban`, `pradatrigo2020cambios`, `rizzo2017why`, `sharma2025engineering`, `tiwari2025analysing`, `visser2019studentification`.
+Added works last checked: 15 December 2026. 35 of 40 added works were matched; the rest are left off and listed with the reason in `data/derived/readings_check.csv`.
+These keys in `config/readings.yaml` have no checked work, so they are left off: `baldwin2021shadow`, `deshpande2006exclusive`, `gu2020living`, `kapur2017navigating`, `pradatrigo2020cambios`, `sharma2025engineering`.
 
 To change the list, edit `config/readings.yaml` (the comments there explain how). The Literature action checks any new work and rebuilds this page.

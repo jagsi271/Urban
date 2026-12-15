@@ -538,115 +538,378 @@
   "hash": "6563d7bf91a3"
  },
  "padhan2023urban": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Urban Housing for Migrant Students in India: Field-based Evidence from the National Capital Region",
+   "authors": [
+    "Sarbeswar Padhan"
+   ],
+   "year": 2023,
+   "doi": "10.1177/09737030231175283",
+   "type": "article",
+   "container": "Indian Journal of Human Development",
+   "publisher": "SAGE Publishing",
+   "volume": "17",
+   "issue": "1",
+   "first_page": "165",
+   "last_page": "178",
+   "openalex_id": "W4378530704",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "49ce4dd32201"
  },
  "tiwari2025analysing": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Analysing Student Housing Preferences and Urban Impact in Dehradun, India",
+   "authors": [
+    "Dikchha Tiwari",
+    "Uttam Kumar Roy"
+   ],
+   "year": 2025,
+   "doi": "10.14246/irspsd.13.4_100",
+   "type": "article",
+   "container": "International Review for Spatial Planning and Sustainable Development",
+   "publisher": "International Community of Spatial Planning and Sustainable Development",
+   "volume": "13",
+   "issue": "4",
+   "first_page": "100",
+   "last_page": "127",
+   "openalex_id": "W4415202702",
+   "oa_url": "https://www.jstage.jst.go.jp/article/irspsd/13/4/13_6/_pdf"
+  },
+  "checked": "2026-12-15",
   "hash": "1b9ce9636bbd"
  },
  "ladousa2018language": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Language medium and a high-stakes test: Language ideology and coaching centers in North India",
+   "authors": [
+    "Chaise LaDousa"
+   ],
+   "year": 2018,
+   "doi": "10.1515/ijsl-2018-0025",
+   "type": "article",
+   "container": "International Journal of the Sociology of Language",
+   "publisher": "De Gruyter",
+   "volume": "2018",
+   "issue": "253",
+   "first_page": "103",
+   "last_page": "124",
+   "openalex_id": "W2888532356",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "d1ea2416d5b6"
  },
  "sharma2025engineering": {
   "verified": false,
   "verified_by": "",
-  "reason": "not checked yet (offline run)",
+  "reason": "no close match in OpenAlex or Crossref",
   "record": {},
+  "checked": "2026-12-15",
   "hash": "d3d20c4ae6f5"
  },
  "gupta2021exposing": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Exposing the “shadow”: an empirical scrutiny of the “shadowing process” of private tutoring in India",
+   "authors": [
+    "Achala Gupta"
+   ],
+   "year": 2021,
+   "doi": "10.1080/00131911.2021.1931038",
+   "type": "article",
+   "container": "Educational Review",
+   "publisher": "Taylor & Francis",
+   "volume": "75",
+   "issue": "3",
+   "first_page": "394",
+   "last_page": "410",
+   "openalex_id": "W3172884377",
+   "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/00131911.2021.1931038?needAccess=true"
+  },
+  "checked": "2026-12-15",
   "hash": "a7daa3b8c30f"
  },
  "gupta2021social": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Social legitimacy of private tutoring: an investigation of institutional and affective educational practices in India",
+   "authors": [
+    "Achala Gupta"
+   ],
+   "year": 2021,
+   "doi": "10.1080/01596306.2020.1868978",
+   "type": "article",
+   "container": "Discourse Studies in the Cultural Politics of Education",
+   "publisher": "Taylor & Francis",
+   "volume": "43",
+   "issue": "4",
+   "first_page": "571",
+   "last_page": "584",
+   "openalex_id": "W3120255264",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "e7b8955454a7"
  },
  "gupta2025nature": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "The Nature and Extent of Heterogeneity of India’s Shadow Education Industry: A Scoping Review",
+   "authors": [
+    "Achala Gupta"
+   ],
+   "year": 2025,
+   "doi": "10.1007/978-3-658-47630-4_8",
+   "type": "book-chapter",
+   "container": "Edition ZfE",
+   "publisher": "",
+   "volume": "",
+   "issue": "",
+   "first_page": "189",
+   "last_page": "208",
+   "openalex_id": "W4413848306",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "2a906293f27f"
  },
  "rizzo2017why": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Why Knowledge Megaprojects Will Fail to Transform Gulf Countries in Post-Carbon Economies: The Case of Qatar",
+   "authors": [
+    "Agatino Rizzo"
+   ],
+   "year": 2017,
+   "doi": "10.1080/10630732.2017.1311569",
+   "type": "article",
+   "container": "Journal of Urban Technology",
+   "publisher": "Taylor & Francis",
+   "volume": "24",
+   "issue": "3",
+   "first_page": "85",
+   "last_page": "98",
+   "openalex_id": "W2613082400",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "ecb99bba1054"
  },
  "almohannadi2023sustainable": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Sustainable Status Assessment of the Transit-Oriented Development in Doha’s Education City",
+   "authors": [
+    "Mooza Saqr AL-Mohannadi",
+    "Reem Awwaad",
+    "Raffaello Furlan",
+    "Michael Grosvald",
+    "Rashid Saad Al-Matwi",
+    "Rima J. Isaifan"
+   ],
+   "year": 2023,
+   "doi": "10.3390/su15031913",
+   "type": "article",
+   "container": "Sustainability",
+   "publisher": "Multidisciplinary Digital Publishing Institute",
+   "volume": "15",
+   "issue": "3",
+   "first_page": "1913",
+   "last_page": "",
+   "openalex_id": "W4317425969",
+   "oa_url": "https://www.mdpi.com/2071-1050/15/3/1913/pdf?version=1675050598"
+  },
+  "checked": "2026-12-15",
   "hash": "6ff67c0fb047"
  },
  "visser2019studentification": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "Crossref",
+  "reason": "title match 1.00",
+  "record": {
+   "title": "Studentification in Stellenbosch, South Africa",
+   "authors": [
+    "Gustav Visser",
+    "Dene Kisting"
+   ],
+   "year": 2019,
+   "doi": "10.5379/urbani-izziv-en-2019-30-supplement-011",
+   "type": "journal-article",
+   "container": "Urbani izziv",
+   "publisher": "Urban Planning Institute of the Republic of Slovenia",
+   "volume": "Supplement",
+   "issue": "30",
+   "first_page": "158",
+   "last_page": "177",
+   "openalex_id": "W2950243707",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "10764995d77c"
  },
  "gregory2019studentification": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "Crossref",
+  "reason": "title match 1.00",
+  "record": {
+   "title": "Studentification and commodification of student lifestyle in Braamfontein, Johannesburg",
+   "authors": [
+    "James J. Gregory",
+    "Jayne M. ROGERSON Rogerson"
+   ],
+   "year": 2019,
+   "doi": "10.5379/urbani-izziv-en-2019-30-supplement-012",
+   "type": "journal-article",
+   "container": "Urbani izziv",
+   "publisher": "Urban Planning Institute of the Republic of Slovenia",
+   "volume": "Supplement",
+   "issue": "30",
+   "first_page": "178",
+   "last_page": "193",
+   "openalex_id": "W2952734318",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "69de5bc551b6"
  },
  "gregory2020studentification": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "Crossref",
+  "reason": "title match 1.00",
+  "record": {
+   "title": "Studentification and Urban Change in South Africa",
+   "authors": [
+    "James J. Gregory"
+   ],
+   "year": 2020,
+   "doi": "10.1007/978-3-030-25369-1_14",
+   "type": "book-chapter",
+   "container": "GeoJournal Library",
+   "publisher": "Springer International Publishing",
+   "volume": "",
+   "issue": "",
+   "first_page": "225",
+   "last_page": "238",
+   "openalex_id": "W2968407993",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "f63cc64decf7"
  },
  "gbadegesin2021studentification": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Studentification and governance in South Africa: Dependencies and conflicts",
+   "authors": [
+    "Job Taiwo Gbadegesin",
+    "Lochner Marais",
+    "Stuart Paul Denoon-Stevens",
+    "Jan Cloete",
+    "Anita Venter",
+    "Kholisa Rani",
+    "Molefi Lenka",
+    "Maléne Campbell",
+    "Quintin Koetaan"
+   ],
+   "year": 2021,
+   "doi": "10.1016/j.landusepol.2021.105639",
+   "type": "article",
+   "container": "Land Use Policy",
+   "publisher": "Elsevier BV",
+   "volume": "109",
+   "issue": "",
+   "first_page": "105639",
+   "last_page": "105639",
+   "openalex_id": "W3182745483",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "c01d4d1f4634"
  },
  "abegunde2022impacts": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Impacts and acceptance of studentification in Ile-Ife, Nigeria",
+   "authors": [
+    "Albert Ayorinde Abegunde",
+    "Y. M. D. Adedeji",
+    "Olumuyiwa Bayode Adegun",
+    "Ore Fika",
+    "Benjamin Damilare Ojo"
+   ],
+   "year": 2022,
+   "doi": "10.1007/s10901-022-09935-3",
+   "type": "article",
+   "container": "Journal of Housing and the Built Environment",
+   "publisher": "Springer Science+Business Media",
+   "volume": "37",
+   "issue": "4",
+   "first_page": "2035",
+   "last_page": "2057",
+   "openalex_id": "W4221081546",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "25748a884c91"
  },
  "pradatrigo2020cambios": {
   "verified": false,
   "verified_by": "",
-  "reason": "not checked yet (offline run)",
+  "reason": "no close match in OpenAlex or Crossref",
   "record": {},
+  "checked": "2026-12-15",
   "hash": "694977a5332b"
  },
  "asher2021development": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "Crossref",
+  "reason": "title match 1.00",
+  "record": {
+   "title": "Development Research at High Geographic Resolution: An Analysis of Night Lights, Firms, and Poverty in India using the SHRUG Open Data Platform",
+   "authors": [
+    "Sam Asher",
+    "Tobias Lunt",
+    "Ryu Matsuura",
+    "Paul Novosad"
+   ],
+   "year": 2021,
+   "doi": "10.1596/1813-9450-9540",
+   "type": "book",
+   "container": "",
+   "publisher": "World Bank, Washington, DC",
+   "volume": "",
+   "issue": "",
+   "first_page": "",
+   "last_page": "",
+   "openalex_id": "W3126485073",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "718763faf5c4"
  }
 }
