@@ -9,25 +9,27 @@ review". If a card reads wrong, fix the term's page (the link on the back of eac
 cards update on the next build.
 :::
 
+```{=html}
 <div id="fc">
-  <div class="fc-bar">
-    <span id="fc-count"></span>
-    <span class="fc-btns">
-      <button id="fc-mode" class="btn btn-sm btn-outline-secondary" type="button">Show definition first</button>
-      <button id="fc-shuffle" class="btn btn-sm btn-outline-secondary" type="button">Shuffle</button>
-      <button id="fc-reset" class="btn btn-sm btn-outline-secondary" type="button">Start over</button>
-    </span>
-  </div>
-  <div id="fc-card" class="fc-card" tabindex="0" role="button" aria-label="Flip card">
-    <div id="fc-front" class="fc-front"></div>
-    <div id="fc-back" class="fc-back" hidden></div>
-  </div>
-  <div class="fc-actions">
-    <button id="fc-again" class="btn btn-outline-danger" type="button">Not yet</button>
-    <button id="fc-knew" class="btn btn-success" type="button">Knew it</button>
-  </div>
-  <p class="fc-help">Keys: space flips, → knew it, ← not yet. Your score stays in this browser.</p>
-  <div id="fc-done" hidden></div>
+<div class="fc-bar">
+<span id="fc-count"></span>
+<span class="fc-btns">
+<button id="fc-mode" class="btn btn-sm btn-outline-secondary" type="button">Show definition first</button>
+<button id="fc-shuffle" class="btn btn-sm btn-outline-secondary" type="button">Shuffle</button>
+<button id="fc-reset" class="btn btn-sm btn-outline-secondary" type="button">Start over</button>
+</span>
 </div>
+<div id="fc-card" class="fc-card" tabindex="0" role="button" aria-label="Flip card">
+<div id="fc-front" class="fc-front"></div>
+<div id="fc-back" class="fc-back" hidden></div>
+</div>
+<div class="fc-actions">
+<button id="fc-again" class="btn btn-outline-danger" type="button">Not yet</button>
+<button id="fc-knew" class="btn btn-success" type="button">Knew it</button>
+</div>
+<p class="fc-help">Keys: space flips, → knew it, ← not yet. Your score stays in this browser.</p>
+<div id="fc-done" hidden></div>
+</div>
+```
 
 <script src="../assets/flashcards.js?v=1"></script>
