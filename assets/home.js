@@ -41,6 +41,8 @@
     });
     const lbl = $("ws-notes-where");
     if (lbl && localStorage.getItem("cc-sync-token")) lbl.textContent = "synced, public";
+    const pl = $("ws-pins-where");
+    if (pl && localStorage.getItem("cc-sync-token")) pl.textContent = "synced";
   }
 
   // Everything kept in this browser; drawn again when another device's changes arrive

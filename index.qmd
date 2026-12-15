@@ -28,7 +28,7 @@ PG and hostel economies, coaching corridors, education cities and land-use chang
 ::: {}
 
 ::: {.ws-card}
-### <i class="bi bi-star"></i> Pinned <small>this browser</small>
+### <i class="bi bi-star"></i> Pinned <small id="ws-pins-where">this browser</small>
 <div id="ws-pins"><p class="ws-empty">Use “☆ Pin to home” under any page title to keep it here.</p></div>
 :::
 
