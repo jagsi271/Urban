@@ -26,6 +26,35 @@ you save (commit), the site rebuilds itself.
 | A glossary term | `_templates/glossary-term.md` | `glossary/<term>.md` |
 | A method or instrument | `_templates/method.md` | `methods/<slug>.md` |
 
+## Sync across devices {#sync-across-devices}
+
+Pins, quick notes and your reading list can follow you between tablet, phone and laptop. The site
+saves them to `workspace/state.json` on the `workspace-data` branch of this repo. That branch has no
+workflows, so a save never rebuilds the site. **The repo is public, so anyone can read that file.**
+Keep respondent names, phone numbers and private details out of your quick notes.
+"Recently opened" stays on each device.
+
+Make one key for each device, so a lost phone's key can be deleted on its own.
+
+1. On github.com, signed in as jagsi271, open **Settings → Developer settings → Personal access
+   tokens → Fine-grained tokens → Generate new token**
+   (or go straight to <https://github.com/settings/personal-access-tokens/new>).
+2. **Token name:** for example `Urban sync, tablet`. **Expiration:** the longest it offers.
+3. **Repository access:** choose **Only select repositories** and pick **Urban**.
+4. **Permissions → Repository permissions → Contents:** set **Read and write**. Leave everything
+   else as it is.
+5. Tap **Generate token** and copy the key (it starts with `github_pat_`). GitHub shows it only once.
+6. On that device, open the site's home page, paste the key in **Sync across devices** and tap
+   **Save**. It should say "Synced just now".
+
+The key is kept in that browser only. It can change files in Urban and nothing else on your
+account; if it leaks, someone could change the site, so delete it on GitHub (same page as step 1)
+and make a new one. When a key expires, the home page says so; make a new one the same way.
+**Turn off here** removes the key from that browser.
+
+If two devices change the same thing before they sync, nothing is lost: pins and reading lists
+are combined, and two different versions of the notes are kept one after the other.
+
 ## Keep a page out of the site
 
 Put `draft: true` in its front-matter. It stays in the repo and is left out of the built site,

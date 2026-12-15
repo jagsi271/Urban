@@ -43,8 +43,7 @@
     const main = document.querySelector("main.content") || document.body;
     const items = [...main.querySelectorAll("li")].filter(li => li.querySelector("a[href]") && !li.closest("nav, #TOC, .sidebar"));
     const keyOf = li => { const a = li.querySelector("a[href]"); return a.getAttribute("href") || a.textContent; };
-    const store = get(KEY.reading, {});
-    const seen = new Set();
+    const seen = new Set(), redraws = [];
     items.forEach(li => {
       const k = keyOf(li);
       if (seen.has(k + "|" + li.textContent.length)) return;
@@ -64,13 +63,13 @@
       });
       const br = li.querySelector("br");
       if (br) br.before(b); else li.append(b);
-      draw();
+      draw(); redraws.push(draw);
     });
     const bar = document.createElement("div");
     bar.className = "rt-bar";
     bar.innerHTML = '<span>My list:</span>' +
       ["all", "to-read", "reading", "read"].map(f => `<button type="button" data-f="${f}" aria-pressed="${f === "all"}">${f === "all" ? "Everything" : labels[f]} <span data-c="${f}"></span></button>`).join("") +
-      '<span style="margin-left:auto;opacity:.7">Saved in this browser</span>';
+      `<span style="margin-left:auto;opacity:.7">${localStorage.getItem("cc-sync-token") ? "Synced across your devices" : "Saved in this browser"}</span>`;
     const firstH2 = main.querySelector("h2");
     (firstH2 || main.firstChild).before(bar);
     function count() {
@@ -83,6 +82,146 @@
       items.forEach(li => li.classList.toggle("rt-hide", f !== "all" && li.dataset.rt !== f));
     });
     count();
+    window.addEventListener("cc-sync-pulled", () => { redraws.forEach(f => f()); count(); });
   }
+})();
+</script>
+<script>
+/* Sync across devices (Dec 2026).
+   Pins, quick notes and the reading list are copied to workspace/state.json on the
+   "workspace-data" branch of this repo, using a GitHub key pasted once in each browser
+   (home page, "Sync across devices"). The branch holds only that file and has no workflows,
+   so a save never rebuilds the site. The repo is public, so anyone can read that file.
+   "Recently opened" stays on each device. */
+(function () {
+  const REPO = "jagsi271/Urban", BRANCH = "workspace-data", FILE = "workspace/state.json";
+  const API = `https://api.github.com/repos/${REPO}/contents/${FILE}`;
+  const TOKEN = "cc-sync-token", BASE = "cc-sync-base", SEEN = "cc-sync-seen", LAST = "cc-sync-last", ERR = "cc-sync-error";
+  const ls = window.localStorage;
+  const jget = (k, d) => { try { return JSON.parse(ls.getItem(k)) ?? d; } catch (e) { return d; } };
+  const jput = (k, v) => { try { ls.setItem(k, JSON.stringify(v)); } catch (e) {} };
+
+  // Each synced section: how to read it from and write it to this browser.
+  const SECTIONS = {
+    pins:    { read: () => jget("cc-pins", []),    write: v => jput("cc-pins", v),    empty: [] },
+    notes:   { read: () => ls.getItem("cc-notes") || "", write: v => { ls.setItem("cc-notes", v); ls.setItem("cc-notes-at", Date.now()); }, empty: "" },
+    reading: { read: () => jget("cc-reading", {}), write: v => jput("cc-reading", v), empty: {} },
+  };
+  const ser = v => JSON.stringify(v);
+  // When two devices changed the same thing before syncing, keep both.
+  const MERGE = {
+    pins: (remote, local) => local.concat(remote.filter(r => !local.some(l => l.u === r.u))).slice(0, 30),
+    reading: (remote, local) => Object.assign({}, remote, local),
+    notes: (remote, local) => remote.includes(local) ? remote : local.includes(remote) ? local
+      : remote + "\n\n(from another device)\n" + local,
+  };
+
+  const b64enc = str => { const b = new TextEncoder().encode(str); let s = ""; for (let i = 0; i < b.length; i += 0x8000) s += String.fromCharCode.apply(null, b.subarray(i, i + 0x8000)); return btoa(s); };
+  const b64dec = b64 => new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\s/g, "")), c => c.charCodeAt(0)));
+
+  function localChanged() {
+    const base = jget(BASE, {});
+    return Object.keys(SECTIONS).some(k => ser(SECTIONS[k].read()) !== (base[k] ?? ser(SECTIONS[k].empty)));
+  }
+
+  async function gh(method, token, body) {
+    const url = method === "GET" ? `${API}?ref=${BRANCH}&t=${Date.now()}` : API;
+    const r = await fetch(url, { method, cache: "no-store",
+      headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" },
+      body: body ? JSON.stringify(body) : undefined });
+    if (r.status === 404 && method === "GET") return null;
+    if (!r.ok) { const e = new Error(String(r.status)); e.status = r.status; throw e; }
+    return r.json();
+  }
+
+  let busy = false;
+  async function sync(opts = {}) {
+    const token = ls.getItem(TOKEN);
+    if (!token || busy) return;
+    busy = true; status("Syncing…");
+    try {
+      for (let attempt = 0; attempt < 2; attempt++) {
+        const got = await gh("GET", token);
+        const remote = got ? JSON.parse(b64dec(got.content)) : {};
+        const base = jget(BASE, {}), seen = jget(SEEN, {});
+        const out = { about: "Pins, quick notes and reading list saved by the Campus & City site's sync. Public, like the rest of this repo.", version: 1 };
+        let pulled = false, changed = !got || !!opts.force;
+        const now = Date.now();
+        for (const k of Object.keys(SECTIONS)) {
+          const S = SECTIONS[k], local = S.read(), r = remote[k] || { t: 0, v: S.empty };
+          const lc = ser(local) !== (base[k] ?? ser(S.empty));
+          const rc = r.t > 0 && r.t !== (seen[k] || 0);
+          if (lc && rc) { out[k] = { t: now, v: MERGE[k](r.v, local) }; changed = true; }
+          else if (lc) { out[k] = { t: now, v: local }; changed = true; }
+          else out[k] = r;
+          if (ser(out[k].v) !== ser(local)) { S.write(out[k].v); pulled = true; }
+        }
+        if (changed) {
+          out.saved = new Date(now).toISOString();
+          try {
+            await gh("PUT", token, { message: "Sync workspace from the site", branch: BRANCH,
+              content: b64enc(JSON.stringify(out, null, 1) + "\n"), ...(got ? { sha: got.sha } : {}) });
+          } catch (e) {
+            if ((e.status === 409 || e.status === 422) && attempt === 0) continue;  // someone saved first: read again
+            throw e;
+          }
+        }
+        jput(BASE, Object.fromEntries(Object.keys(SECTIONS).map(k => [k, ser(out[k].v)])));
+        jput(SEEN, Object.fromEntries(Object.keys(SECTIONS).map(k => [k, out[k].t])));
+        ls.setItem(LAST, Date.now()); ls.removeItem(ERR);
+        if (pulled) window.dispatchEvent(new Event("cc-sync-pulled"));
+        break;
+      }
+    } catch (e) {
+      const msg = e.status === 401 ? "GitHub did not accept the key. It may have expired; make a new one."
+        : e.status === 403 ? "The key can't save to Urban. Check it has Contents: Read and write for Urban."
+        : "Could not reach GitHub. Will try again.";
+      ls.setItem(ERR, msg);
+    } finally { busy = false; status(); }
+  }
+  window.ccSync = sync;
+
+  // Home page box
+  const box = document.getElementById("ws-sync");
+  const ago = t => { const m = Math.round((Date.now() - t) / 60000); return m < 1 ? "just now" : m < 60 ? m + " min ago" : Math.round(m / 60) + " h ago"; };
+  function status(now) {
+    if (!box) return;
+    const st = box.querySelector("#ws-sync-state"); if (!st) return;
+    const err = ls.getItem(ERR), last = +ls.getItem(LAST);
+    st.textContent = now || err || (last ? "Synced " + ago(last) : "Not synced yet");
+    st.style.color = err && !now ? "var(--bs-danger, #b91c1c)" : "";
+  }
+  function drawBox() {
+    if (!box) return;
+    if (ls.getItem(TOKEN)) {
+      box.innerHTML = '<p style="margin:0 0 .5rem;font-size:.9rem">Pins, quick notes and your reading list are saved to the repo, so every device with a key sees the same ones. <b>Public:</b> keep respondent names and private details out of your notes.</p>' +
+        '<div class="ws-row"><span id="ws-sync-state"></span><button type="button" id="ws-sync-now" style="margin-left:auto">Sync now</button><button type="button" id="ws-sync-off">Turn off here</button></div>';
+      box.querySelector("#ws-sync-now").onclick = () => sync();
+      box.querySelector("#ws-sync-off").onclick = () => {
+        if (!confirm("Remove the key from this browser? Your pins and notes stay here and in the repo.")) return;
+        [TOKEN, BASE, SEEN, LAST, ERR].forEach(k => ls.removeItem(k)); drawBox();
+      };
+      status();
+    } else {
+      box.innerHTML = '<p style="margin:0 0 .5rem;font-size:.9rem">Paste a GitHub key to keep pins, quick notes and your reading list the same on every device. They are saved in this public repo. <a href="about/editing.html#sync-across-devices">How to make the key</a></p>' +
+        '<div class="ws-row"><input type="password" id="ws-sync-key" placeholder="github_pat_…" autocomplete="off" style="flex:1;min-width:0"><button type="button" id="ws-sync-save">Save</button></div>';
+      box.querySelector("#ws-sync-save").onclick = async () => {
+        const v = box.querySelector("#ws-sync-key").value.trim(); if (!v) return;
+        ls.setItem(TOKEN, v); drawBox(); await sync({ force: true }); start();
+        if (ls.getItem(ERR)) { const e = ls.getItem(ERR); ls.removeItem(TOKEN); drawBox(); box.querySelector("p").insertAdjacentHTML("beforeend", `<br><span style="color:var(--bs-danger,#b91c1c)">${e}</span>`); }
+      };
+    }
+  }
+  drawBox();
+
+  // Sync when a page opens, when you come back to it, and a few seconds after a change.
+  let started = false;
+  function start() {
+    if (started || !ls.getItem(TOKEN)) return;
+    started = true;
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") sync(); });
+    setInterval(() => { if (!busy && ls.getItem(TOKEN) && localChanged()) sync(); }, 4000);
+  }
+  if (ls.getItem(TOKEN)) { sync(); start(); }
 })();
 </script>

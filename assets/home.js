@@ -17,44 +17,55 @@
 
   // Pins and recently opened
   function list(el, rows, removable, key) {
-    if (!rows.length) return;
+    if (!el) return;
+    if (el.dataset.empty == null) el.dataset.empty = el.innerHTML;
+    if (!rows.length) { el.innerHTML = el.dataset.empty; return; }
     el.innerHTML = '<ul class="ws-list">' + rows.map((r, i) =>
       `<li><a href="${esc(r.u)}">${esc(r.t)}</a>${r.s ? `<span class="ws-tag">${esc(r.s)}</span>` : ""}` +
       `<span class="ws-meta">${r.d ? ago(r.d) : ""}</span>` +
       (removable ? `<button type="button" title="Remove" data-i="${i}">✕</button>` : "") + "</li>").join("") + "</ul>";
     if (removable) el.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
-      const all = get(key, []); all.splice(+b.dataset.i, 1); put(key, all); location.reload();
+      const all = get(key, []); all.splice(+b.dataset.i, 1); put(key, all); renderLocal();
     }));
   }
-  list($("ws-pins"), get("cc-pins", []), true, "cc-pins");
-  list($("ws-recent"), get("cc-recent", []).slice(0, 8), false);
 
   // Quick notes
   const notes = $("ws-notes"), state = $("ws-notes-state");
   if (notes) {
-    notes.value = localStorage.getItem("cc-notes") || "";
     let t;
     notes.addEventListener("input", () => { state.textContent = "Saving…"; clearTimeout(t);
       t = setTimeout(() => { localStorage.setItem("cc-notes", notes.value); localStorage.setItem("cc-notes-at", Date.now()); state.textContent = "Saved"; }, 400); });
-    const at = +localStorage.getItem("cc-notes-at"); if (at) state.textContent = "Saved " + ago(at);
     $("ws-notes-dl").addEventListener("click", () => {
       const blob = new Blob([`# Quick notes, ${new Date().toISOString().slice(0, 10)}\n\n${notes.value}\n`], { type: "text/markdown" });
       const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "quick-notes.md"; a.click();
     });
+    const lbl = $("ws-notes-where");
+    if (lbl && localStorage.getItem("cc-sync-token")) lbl.textContent = "synced, public";
   }
 
-  // Reading list
-  const rl = Object.values(get("cc-reading", {}));
-  if (rl.length) {
+  // Everything kept in this browser; drawn again when another device's changes arrive
+  function renderLocal() {
+    list($("ws-pins"), get("cc-pins", []), true, "cc-pins");
+    list($("ws-recent"), get("cc-recent", []).slice(0, 8), false);
+    if (notes && document.activeElement !== notes) {
+      notes.value = localStorage.getItem("cc-notes") || "";
+      const at = +localStorage.getItem("cc-notes-at"); if (at) state.textContent = "Saved " + ago(at);
+    }
+    const box = $("ws-reading"); if (!box) return;
+    if (box.dataset.empty == null) box.dataset.empty = box.innerHTML;
+    const rl = Object.values(get("cc-reading", {}));
+    if (!rl.length) { box.innerHTML = box.dataset.empty; return; }
     const n = s => rl.filter(x => x.s === s).length;
     const total = rl.length, done = n("read");
     const now = rl.filter(x => x.s === "reading").concat(rl.filter(x => x.s === "to-read")).slice(0, 5);
-    $("ws-reading").innerHTML =
+    box.innerHTML =
       `<div style="font-size:.9rem">${n("to-read")} to read · ${n("reading")} reading · ${done} read</div>` +
       `<div class="ws-bar"><i style="width:${Math.round(100 * done / total)}%"></i></div>` +
       (now.length ? '<ul class="ws-list">' + now.map(x => `<li><a href="${esc(x.u)}">${esc(x.t.slice(0, 90))}${x.t.length > 90 ? "…" : ""}</a><span class="ws-tag">${x.s === "reading" ? "Reading" : "To read"}</span></li>`).join("") + "</ul>" : "") +
       '<p style="margin:.4rem 0 0;font-size:.85rem"><a href="literature/readings.html">Open the readings page</a></p>';
   }
+  renderLocal();
+  window.addEventListener("cc-sync-pulled", renderLocal);
 
   // Data built on publish
   fetch("data/derived/dashboard.json", { cache: "no-cache" }).then(r => r.json()).then(d => {

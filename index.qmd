@@ -52,9 +52,14 @@ PG and hostel economies, coaching corridors, education cities and land-use chang
 ::: {}
 
 ::: {.ws-card}
-### <i class="bi bi-journal-text"></i> Quick notes <small>saved in this browser</small>
+### <i class="bi bi-journal-text"></i> Quick notes <small id="ws-notes-where">saved in this browser</small>
 <textarea id="ws-notes" class="ws-notes" placeholder="Jot ideas, questions, things to check…"></textarea>
 <div class="ws-row"><span id="ws-notes-state"></span><button type="button" id="ws-notes-dl" style="margin-left:auto">Download as Markdown</button></div>
+:::
+
+::: {.ws-card}
+### <i class="bi bi-cloud-arrow-up"></i> Sync across devices
+<div id="ws-sync"><p class="ws-empty">Loading…</p></div>
 :::
 
 ::: {.ws-card}

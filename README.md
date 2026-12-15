@@ -54,12 +54,16 @@ The home page is a dashboard. Its counts, the latest radar items, recently updat
 "waiting for your review" list come from `data/derived/dashboard.json`, which
 `scripts/dashboard.py` rebuilds on every publish (from the repo and its git history).
 
-Some things are saved in your browser only, on that device, and never reach the repo:
+Some things are saved in your browser (localStorage). Pins, quick notes and the reading list
+can also be synced across devices: paste a GitHub key in **Sync across devices** on the home page
+(steps in `about/editing.qmd`). They are then saved to `workspace/state.json` on the
+`workspace-data` branch, which is public and has no workflows. The sync code is the second script
+in `assets/workspace.html`.
 
 - **Pin to home**: a button under every page title; pinned pages show on the home page.
 - **Recently opened**: the last pages you opened in that browser.
 - **Quick notes**: a notes box on the home page, with a button to download it as Markdown.
-  Clearing the browser's site data deletes it, so download anything worth keeping and put it in
+  Without sync, clearing the browser's site data deletes it, so download anything worth keeping into
   `ideas/` or `fieldnotes/`.
 - **My reading list**: on Suggested readings, mark each work To read, Reading or Read, and filter
   the page by that.
