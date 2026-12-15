@@ -88,10 +88,28 @@
   "hash": "0e7e60f11dbd"
  },
  "logan1987urban": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "title match 1.00",
+  "record": {
+   "title": "Urban Fortunes: The Political Economy of Place",
+   "authors": [
+    "John R. Logan",
+    "Harvey Luskin Molotch"
+   ],
+   "year": 1987,
+   "doi": "",
+   "type": "article",
+   "container": "University of Michigan Library Repository",
+   "publisher": "",
+   "volume": "",
+   "issue": "",
+   "first_page": "",
+   "last_page": "",
+   "openalex_id": "W2026983239",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "cd1ddc019d22"
  },
  "bose2015universities": {

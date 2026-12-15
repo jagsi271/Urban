@@ -4,7 +4,7 @@ baldwin2021shadow,no,,no close match in OpenAlex or Crossref,In the Shadow of th
 haar2011city,yes,OpenAlex,title match 1.00,The City as Campus: Urbanism and Higher Education in Chicago,The City as Campus: Urbanism and Higher Education in Chicago,2011,10.5749/minnesota/9780816665648.001.0001,W4252541268
 kapur2017navigating,no,,no close match in OpenAlex or Crossref,Navigating the Labyrinth: Perspectives on India's Higher Education,,,,
 smith1996new,yes,OpenAlex,title match 1.00,The New Urban Frontier: Gentrification and the Revanchist City,The new urban frontier : gentrification and the revanchist city,1996,,W1499479468
-logan1987urban,no,,not checked yet (offline run),Urban Fortunes: The Political Economy of Place,,,,
+logan1987urban,yes,OpenAlex,title match 1.00,Urban Fortunes: The Political Economy of Place,Urban Fortunes: The Political Economy of Place,1987,,W2026983239
 bose2015universities,yes,OpenAlex,DOI found in OpenAlex,Universities and the redevelopment politics of the neoliberal city,Universities and the redevelopment politics of the neoliberal city,2014,10.1177/0042098014550950,W2155440193
 peck2005struggling,yes,OpenAlex,DOI found in OpenAlex,Struggling with the creative class,Struggling with the Creative Class,2005,10.1111/j.1468-2427.2005.00620.x,W2110903858
 deshpande2006exclusive,no,,no close match in OpenAlex or Crossref,"Exclusive Inequalities: Merit, Caste and Discrimination in Indian Higher Education Today",,,,

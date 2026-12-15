@@ -39,6 +39,7 @@ Books worth owning or borrowing, roughly from the topic inwards to theory.
 - Bhan (2016). *In the Public's Interest: Evictions, Citizenship, and Inequality in Contemporary Delhi*. University of Georgia Press. [DOI](https://doi.org/10.1353/book49012)<br>Evictions, courts and citizenship in Delhi; the other side of world-class city making.
 - Searle (2016). *Landscapes of Accumulation*. University of Chicago Press. [DOI](https://doi.org/10.7208/chicago/9780226385235.001.0001)<br>How real estate finance and land shaped India's new urban edges.
 - Smith (1996). *The new urban frontier : gentrification and the revanchist city*. Routledge. [OpenAlex](https://openalex.org/W1499479468) <span class="badge-new">added</span><br>Gentrification as a movement of capital; the theory most studentification work answers to.
+- Logan and Molotch (1987). *Urban Fortunes: The Political Economy of Place*. [OpenAlex](https://openalex.org/W2026983239) <span class="badge-new">added</span><br>The growth machine; who gains when land around an institution rises in value.
 - Lefebvre and Lebas (1996). *Writings on cities*. [Record](https://openalex.org/W1516080007)<br>The right to the city in Lefebvre's own words.
 - Saxenian (1994). *Regional advantage : culture and competition in Silicon Valley and Route 128*. Harvard University Press. [Record](https://openalex.org/W3121694862)<br>Why some knowledge regions thrive; the classic Silicon Valley and Route 128 comparison.
 
@@ -151,6 +152,7 @@ Gives the vocabulary for neighbourhood change, community and who belongs; asks w
 Ways in:
 
 - Zukin (1987). “Gentrification: Culture And Capital In The Urban Core”, *Annual Review of Sociology*. [DOI](https://doi.org/10.1146/annurev.so.13.080187.001021) <span class="badge-new">added</span>
+- Logan and Molotch (1987). *Urban Fortunes: The Political Economy of Place*. [OpenAlex](https://openalex.org/W2026983239) <span class="badge-new">added</span>
 
 Journals to watch: *Urban Studies*, *City & Community*, *International Journal of Urban and Regional Research*.
 
@@ -236,7 +238,7 @@ Journals to watch: *Remote Sensing of Environment*, *Computers Environment and U
 
 ## About this list
 
-Added works last checked: 15 December 2026. 20 of 24 added works were matched; the rest are left off and listed with the reason in `data/derived/readings_check.csv`.
-These keys in `config/readings.yaml` have no checked work, so they are left off: `baldwin2021shadow`, `deshpande2006exclusive`, `kapur2017navigating`, `logan1987urban`.
+Added works last checked: 15 December 2026. 21 of 24 added works were matched; the rest are left off and listed with the reason in `data/derived/readings_check.csv`.
+These keys in `config/readings.yaml` have no checked work, so they are left off: `baldwin2021shadow`, `deshpande2006exclusive`, `kapur2017navigating`.
 
 To change the list, edit `config/readings.yaml` (the comments there explain how). The Literature action checks any new work and rebuilds this page.
