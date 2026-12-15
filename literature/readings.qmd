@@ -20,6 +20,7 @@ Nine readings, in this order, that take you from the student-neighbourhood liter
 6. Bhorkar and Bray (2018). “The expansion and roles of private tutoring in India: From supplementation to supplantation”, *International Journal of Educational Development*. [DOI](https://doi.org/10.1016/j.ijedudev.2018.03.003)<br>How private tutoring in India grew from extra help to a parallel system.
 7. Jeffrey (2010). *Timepass: Youth, Class, and the Politics of Waiting in India*. Stanford University Press eBooks. [DOI](https://doi.org/10.1515/9780804775137)<br>Young men waiting in a north Indian university town; the everyday life of an education economy.
 8. Ghertner (2015). “Why gentrification theory fails in ‘much of the world’”, *City*. [DOI](https://doi.org/10.1080/13604813.2015.1051745)<br>Why gentrification theory needs care when used in Delhi and other cities of the South.
+9. Robinson (2010). “Cities in a World of Cities: The Comparative Gesture”, *International Journal of Urban and Regional Research*. [DOI](https://doi.org/10.1111/j.1468-2427.2010.00982.x) <span class="badge-new">added</span><br>How to compare cities without ranking them; the logic behind the comparison page.
 
 ## Core books
 
@@ -28,6 +29,7 @@ Books worth owning or borrowing, roughly from the topic inwards to theory.
 - Goddard and Vallance (2013). *The University and the City*. Routledge. [DOI](https://doi.org/10.4324/9780203068366)<br>Universities as civic and place-based institutions, UK-led but widely cited.
 - Perry and Wiewel (2005). *The University as Urban Developer: Case Studies and Analysis*. [Record](https://openalex.org/W2895374173)<br>Case studies of universities buying land and redeveloping their neighbourhoods.
 - Gumprecht (2010). *The American College Town*. University of Massachusetts Press. [DOI](https://doi.org/10.65516/9781613761007)<br>The college town as a distinct kind of place, with its own streets, housing and politics.
+- Haar (2011). *The City as Campus: Urbanism and Higher Education in Chicago*. University of Minnesota Press. [DOI](https://doi.org/10.5749/minnesota/9780816665648.001.0001) <span class="badge-new">added</span><br>How campus design and the city were made together in Chicago; useful for campus edges.
 - Jeffrey (2010). *Timepass: Youth, Class, and the Politics of Waiting in India*. Stanford University Press eBooks. [DOI](https://doi.org/10.1515/9780804775137)<br>Ethnography of educated unemployment and waiting in Meerut; core for the coaching chapters.
 - Jeffrey, Jeffery and Jeffery (2007). *Degrees Without Freedom? Education, Masculinities, and Unemployment in North India*. Stanford University Press eBooks. [DOI](https://doi.org/10.1515/9780804768429)<br>Education, caste and masculinity in rural Uttar Pradesh; why degrees do not guarantee jobs.
 - Marginson (2018). *High Participation Systems of Higher Education*. Oxford University Press. [DOI](https://doi.org/10.1093/oso/9780198828877.003.0001)<br>What happens when most young people enter higher education; the massification frame.
@@ -36,6 +38,8 @@ Books worth owning or borrowing, roughly from the topic inwards to theory.
 - Ghertner (2015). *Rule By Aesthetics: World-Class City Making in Delhi*. Oxford University Press. [DOI](https://doi.org/10.1093/acprof:oso/9780199385560.001.0001)<br>How Delhi's planning came to rule by how places look; the setting for Delhi cases.
 - Bhan (2016). *In the Public's Interest: Evictions, Citizenship, and Inequality in Contemporary Delhi*. University of Georgia Press. [DOI](https://doi.org/10.1353/book49012)<br>Evictions, courts and citizenship in Delhi; the other side of world-class city making.
 - Searle (2016). *Landscapes of Accumulation*. University of Chicago Press. [DOI](https://doi.org/10.7208/chicago/9780226385235.001.0001)<br>How real estate finance and land shaped India's new urban edges.
+- Smith (1996). *The new urban frontier : gentrification and the revanchist city*. Routledge. [OpenAlex](https://openalex.org/W1499479468) <span class="badge-new">added</span><br>Gentrification as a movement of capital; the theory most studentification work answers to.
+- Logan and Molotch (1987). “Urban Fortunes: The Political Economy of Place”, *University of Michigan Library Repository*. [OpenAlex](https://openalex.org/W2026983239) <span class="badge-new">added</span><br>The growth machine; who gains when land around an institution rises in value.
 - Lefebvre and Lebas (1996). *Writings on cities*. [Record](https://openalex.org/W1516080007)<br>The right to the city in Lefebvre's own words.
 - Saxenian (1994). *Regional advantage : culture and competition in Silicon Valley and Route 128*. Harvard University Press. [Record](https://openalex.org/W3121694862)<br>Why some knowledge regions thrive; the classic Silicon Valley and Route 128 comparison.
 
@@ -63,6 +67,7 @@ How universities act on their surroundings through land, money and partnerships,
 - Cortes (2004). “Estimating the Impacts Urban Universities on Neighborhood Housing Markets”, *Urban Affairs Review*. [DOI](https://doi.org/10.1177/1078087403255654)
 - Benneworth, Charles and Madanipour (2010). “Building Localized Interactions Between Universities and Cities Through University Spatial Development”, *European Planning Studies*. [DOI](https://doi.org/10.1080/09654313.2010.504345)
 - Addie, Keil and Olds (2015). “Beyond Town and Gown: Universities, Territoriality and the Mobilization of New Urban Structures in Canada”, *Territory, Politics, Governance*. [DOI](https://doi.org/10.1080/21622671.2014.924875)
+- Bose (2014). “Universities and the redevelopment politics of the neoliberal city”, *Urban Studies*. [DOI](https://doi.org/10.1177/0042098014550950) <span class="badge-new">added</span>
 
 ### Town and gown
 
@@ -80,6 +85,7 @@ Planned clusters of education and research, from science parks to Gulf education
 - Olds (2007). “Global Assemblage: Singapore, Foreign Universities, and the Construction of a “Global Education Hub””, *World Development*. [DOI](https://doi.org/10.1016/j.worlddev.2006.05.014)
 - Yigitcanlar, Velibeyoglu and Martinez‐Fernandez (2008). “Rising knowledge cities: the role of urban knowledge precincts”, *Journal of Knowledge Management*. [DOI](https://doi.org/10.1108/13673270810902902)
 - Winden, Berg and Pol (2007). “European Cities in the Knowledge Economy: Towards a Typology”, *Urban Studies*. [DOI](https://doi.org/10.1080/00420980601131886)
+- Peck (2005). “Struggling with the Creative Class”, *International Journal of Urban and Regional Research*. [DOI](https://doi.org/10.1111/j.1468-2427.2005.00620.x) <span class="badge-new">added</span>
 
 ### Branch campuses and student mobility
 
@@ -116,6 +122,8 @@ The tools for asking whether campus-led change in Indian cities is gentrificatio
 - SLATER (2006). “The Eviction of Critical Perspectives from Gentrification Research”, *International Journal of Urban and Regional Research*. [DOI](https://doi.org/10.1111/j.1468-2427.2006.00689.x)
 - Roy (2009). “Why India Cannot Plan Its Cities: Informality, Insurgence and the Idiom of Urbanization”, *Planning Theory*. [DOI](https://doi.org/10.1177/1473095208099299)
 - GOLDMAN (2011). “Speculative Urbanism and the Making of the Next World City”, *International Journal of Urban and Regional Research*. [DOI](https://doi.org/10.1111/j.1468-2427.2010.01001.x)
+- Benjamin (2008). “Occupancy Urbanism: Radicalizing Politics and Economy beyond Policy and Programs”, *International Journal of Urban and Regional Research*. [DOI](https://doi.org/10.1111/j.1468-2427.2008.00809.x) <span class="badge-new">added</span>
+- Watson (2009). “‘The planned city sweeps the poor away…’: Urban planning and 21st century urbanisation”, *Progress in Planning*. [DOI](https://doi.org/10.1016/j.progress.2009.06.002) <span class="badge-new">added</span>
 
 ### Land use and change measured from above
 
@@ -123,12 +131,15 @@ The basis for the built-up and night-light charts on the case pages.
 
 - Martino et al. (2016). “Operating procedure for the production of the Global Human Settlement Layer from Landsat data of the epochs 1975, 1990, 2000, and 2014”, *Joint Research Centre (European Commission)*. [Record](https://openalex.org/W2418543604)
 - Elvidge et al. (2017). “VIIRS night-time lights”, *International Journal of Remote Sensing*. [DOI](https://doi.org/10.1080/01431161.2017.1342050)
+- Henderson, Storeygard and Weil (2012). “Measuring Economic Growth from Outer Space”, *American Economic Review*. [DOI](https://doi.org/10.1257/aer.102.2.994) <span class="badge-new">added</span>
+- Li et al. (2020). “A harmonized global nighttime light dataset 1992–2018”, *Scientific Data*. [DOI](https://doi.org/10.1038/s41597-020-0510-y) <span class="badge-new">added</span>
 
 ### Gender, safety and moving around
 
 Who can use the streets around a campus, when, and how they get there.
 
 - Khan and Phadke (2011). *Why Loiter?: Women and Risk on Mumbai Streets*. [Record](https://openalex.org/W2889116346)
+- Cervero and Kockelman (1997). “Travel demand and the 3Ds: Density, diversity, and design”, *Transportation Research Part D Transport and Environment*. [DOI](https://doi.org/10.1016/s1361-9209(97)00009-6) <span class="badge-new">added</span>
 
 ## Related fields to explore
 
@@ -138,17 +149,33 @@ Neighbouring fields that the campus–city question draws on. Each has a line on
 
 Gives the vocabulary for neighbourhood change, community and who belongs; asks what an influx of students does to a place's social life.
 
+Ways in:
+
+- Wirth (1938). “Urbanism as a Way of Life”, *Routledge eBooks*. [DOI](https://doi.org/10.4324/9781003519508-16) <span class="badge-new">added</span>
+- Zukin (1987). “Gentrification: Culture And Capital In The Urban Core”, *Annual Review of Sociology*. [DOI](https://doi.org/10.1146/annurev.so.13.080187.001021) <span class="badge-new">added</span>
+
 Journals to watch: *Urban Studies*, *City & Community*, *International Journal of Urban and Regional Research*.
 
 ### Economic geography and urban economics
 
 Measures what universities add to local jobs, wages, rents and innovation, and how knowledge spills over a short distance.
 
+Ways in:
+
+- Anselin, Varga and Ács (1997). “Local Geographic Spillovers between University Research and High Technology Innovations”, *Journal of Urban Economics*. [DOI](https://doi.org/10.1006/juec.1997.2032) <span class="badge-new">added</span>
+- Moretti (2003). “Estimating the social return to higher education: evidence from longitudinal and repeated cross-sectional data”, *Journal of Econometrics*. [DOI](https://doi.org/10.1016/j.jeconom.2003.10.015) <span class="badge-new">added</span>
+- Storper and Venables (2004). “Buzz: face-to-face contact and the urban economy”, *Journal of Economic Geography*. [DOI](https://doi.org/10.1093/jnlecg/lbh027) <span class="badge-new">added</span>
+
 Journals to watch: *Journal of Economic Geography*, *Regional Studies*, *Journal of Urban Economics*.
 
 ### Higher-education studies
 
 Explains how institutions grow, compete and are governed, which decides where campuses and seats go.
+
+Ways in:
+
+- Trow (2008). “Reflections on the Transition from Elite to Mass to Universal Access: Forms and Phases of Higher Education in Modern Societies since WWII”, *Springer International Handbooks of Education*. [DOI](https://doi.org/10.1007/978-1-4020-4012-2_13) <span class="badge-new">added</span>
+- Marginson (2011). “Higher Education and Public Good”, *Higher Education Quarterly*. [DOI](https://doi.org/10.1111/j.1468-2273.2011.00496.x) <span class="badge-new">added</span>
 
 Journals to watch: *Higher Education*, *Studies in Higher Education*, *Higher Education Quarterly*.
 
@@ -180,11 +207,22 @@ Journals to watch: *Environment and Planning A*, *Urban Studies*, *Housing Studi
 
 Covers master plans, land acquisition and zoning that decide what can be built near a campus.
 
+Ways in:
+
+- Harvey (1989). “From Managerialism to Entrepreneurialism: The Transformation in Urban Governance in Late Capitalism”, *Geografiska Annaler Series B Human Geography*. [DOI](https://doi.org/10.1080/04353684.1989.11879583) <span class="badge-new">added</span>
+- Datta (2015). “New urban utopias of postcolonial India: ‘Entrepreneurial urbanization’ in Dholera smart city, Gujarat”, *Dialogues in Human Geography*. [DOI](https://doi.org/10.1177/2043820614565748) <span class="badge-new">added</span>
+
 Journals to watch: *Progress in Planning*, *Planning Theory*, *Environment and Urbanization*.
 
 ### Comparative urbanism and case-study method
 
 Helps defend a design that sets Delhi beside Kota, Leeds or Doha, and choosing how many cases are enough.
+
+Ways in:
+
+- McFarlane (2010). “The Comparative City: Knowledge, Learning, Urbanism”, *International Journal of Urban and Regional Research*. [DOI](https://doi.org/10.1111/j.1468-2427.2010.00917.x) <span class="badge-new">added</span>
+- Flyvbjerg (2004). “Five Misunderstandings About Case-Study Research”, *Sosiologisk tidsskrift*. [DOI](https://doi.org/10.18261/issn1504-2928-2004-02-02) <span class="badge-new">added</span>
+- Small (2009). “`How many cases do I need?': On science and the logic of case selection in field-based research”, *Ethnography*. [DOI](https://doi.org/10.1177/1466138108099586) <span class="badge-new">added</span>
 
 Journals to watch: *International Journal of Urban and Regional Research*, *Urban Geography*, *Qualitative Inquiry*.
 
@@ -201,7 +239,7 @@ Journals to watch: *Remote Sensing of Environment*, *Computers Environment and U
 
 ## About this list
 
-Added works last checked: not yet. 0 of 26 added works were matched; the rest are left off and listed with the reason in `data/derived/readings_check.csv`.
-These keys in `config/readings.yaml` have no checked work, so they are left off: `anselin1997local`, `baldwin2021shadow`, `benjamin2008occupancy`, `bose2015universities`, `cervero1997travel`, `datta2015new`, `deshpande2006exclusive`, `flyvbjerg2006five`, `haar2011city`, `harvey1989managerialism`, `henderson2012measuring`, `kapur2017navigating`, `li2020harmonized`, `logan1987urban`, `marginson2011higher`, `mcfarlane2010comparative`, `moretti2004estimating`, `peck2005struggling`, `robinson2011cities`, `small2009how`, `smith1996new`, `storper2004buzz`, `trow2007reflections`, `watson2009planned`, `wirth1938urbanism`, `zukin1987gentrification`.
+Added works last checked: 15 December 2026. 23 of 26 added works were matched; the rest are left off and listed with the reason in `data/derived/readings_check.csv`.
+These keys in `config/readings.yaml` have no checked work, so they are left off: `baldwin2021shadow`, `deshpande2006exclusive`, `kapur2017navigating`.
 
 To change the list, edit `config/readings.yaml` (the comments there explain how). The Literature action checks any new work and rebuilds this page.

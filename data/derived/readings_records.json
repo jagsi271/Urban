@@ -1,184 +1,588 @@
 {
  "robinson2011cities": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Cities in a World of Cities: The Comparative Gesture",
+   "authors": [
+    "Jennifer Robinson"
+   ],
+   "year": 2010,
+   "doi": "10.1111/j.1468-2427.2010.00982.x",
+   "type": "article",
+   "container": "International Journal of Urban and Regional Research",
+   "publisher": "Wiley",
+   "volume": "35",
+   "issue": "1",
+   "first_page": "1",
+   "last_page": "23",
+   "openalex_id": "W1955423543",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "a517b08da516"
  },
  "baldwin2021shadow": {
   "verified": false,
   "verified_by": "",
-  "reason": "not checked yet (offline run)",
+  "reason": "no close match in OpenAlex or Crossref",
   "record": {},
+  "checked": "2026-12-15",
   "hash": "606d0a670f42"
  },
  "haar2011city": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "title match 1.00",
+  "record": {
+   "title": "The City as Campus: Urbanism and Higher Education in Chicago",
+   "authors": [
+    "Sharon Haar"
+   ],
+   "year": 2011,
+   "doi": "10.5749/minnesota/9780816665648.001.0001",
+   "type": "book",
+   "container": "University of Minnesota Press eBooks",
+   "publisher": "University of Minnesota Press",
+   "volume": "",
+   "issue": "",
+   "first_page": "",
+   "last_page": "",
+   "openalex_id": "W4252541268",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "1a5bd91f56f0"
  },
  "kapur2017navigating": {
   "verified": false,
   "verified_by": "",
-  "reason": "not checked yet (offline run)",
+  "reason": "no close match in OpenAlex or Crossref",
   "record": {},
+  "checked": "2026-12-15",
   "hash": "13b95dea575b"
  },
  "smith1996new": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "title match 1.00",
+  "record": {
+   "title": "The new urban frontier : gentrification and the revanchist city",
+   "authors": [
+    "Neil Smith"
+   ],
+   "year": 1996,
+   "doi": "",
+   "type": "book",
+   "container": "Routledge eBooks",
+   "publisher": "Routledge",
+   "volume": "",
+   "issue": "",
+   "first_page": "",
+   "last_page": "",
+   "openalex_id": "W1499479468",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "0e7e60f11dbd"
  },
  "logan1987urban": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "title match 1.00",
+  "record": {
+   "title": "Urban Fortunes: The Political Economy of Place",
+   "authors": [
+    "John R. Logan",
+    "Harvey Luskin Molotch"
+   ],
+   "year": 1987,
+   "doi": "",
+   "type": "article",
+   "container": "University of Michigan Library Repository",
+   "publisher": "",
+   "volume": "",
+   "issue": "",
+   "first_page": "",
+   "last_page": "",
+   "openalex_id": "W2026983239",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "bfcaa2c31d10"
  },
  "bose2015universities": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Universities and the redevelopment politics of the neoliberal city",
+   "authors": [
+    "Sayoni Bose"
+   ],
+   "year": 2014,
+   "doi": "10.1177/0042098014550950",
+   "type": "article",
+   "container": "Urban Studies",
+   "publisher": "SAGE Publishing",
+   "volume": "52",
+   "issue": "14",
+   "first_page": "2616",
+   "last_page": "2632",
+   "openalex_id": "W2155440193",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "0474a97a116b"
  },
  "peck2005struggling": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Struggling with the Creative Class",
+   "authors": [
+    "Jamie Peck"
+   ],
+   "year": 2005,
+   "doi": "10.1111/j.1468-2427.2005.00620.x",
+   "type": "article",
+   "container": "International Journal of Urban and Regional Research",
+   "publisher": "Wiley",
+   "volume": "29",
+   "issue": "4",
+   "first_page": "740",
+   "last_page": "770",
+   "openalex_id": "W2110903858",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "885b3bb6da40"
  },
  "deshpande2006exclusive": {
   "verified": false,
   "verified_by": "",
-  "reason": "not checked yet (offline run)",
+  "reason": "no close match in OpenAlex or Crossref",
   "record": {},
+  "checked": "2026-12-15",
   "hash": "2eb5f604893d"
  },
  "benjamin2008occupancy": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Occupancy Urbanism: Radicalizing Politics and Economy beyond Policy and Programs",
+   "authors": [
+    "Solomon Benjamin"
+   ],
+   "year": 2008,
+   "doi": "10.1111/j.1468-2427.2008.00809.x",
+   "type": "article",
+   "container": "International Journal of Urban and Regional Research",
+   "publisher": "Wiley",
+   "volume": "32",
+   "issue": "3",
+   "first_page": "719",
+   "last_page": "729",
+   "openalex_id": "W1915460725",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "668c559a6b0e"
  },
  "watson2009planned": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "‘The planned city sweeps the poor away…’: Urban planning and 21st century urbanisation",
+   "authors": [
+    "Vanessa Watson"
+   ],
+   "year": 2009,
+   "doi": "10.1016/j.progress.2009.06.002",
+   "type": "article",
+   "container": "Progress in Planning",
+   "publisher": "Elsevier BV",
+   "volume": "72",
+   "issue": "3",
+   "first_page": "151",
+   "last_page": "193",
+   "openalex_id": "W2096108738",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "8cf2786b2c43"
  },
  "henderson2012measuring": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Measuring Economic Growth from Outer Space",
+   "authors": [
+    "J. Vernon Henderson",
+    "Adam Storeygard",
+    "David Nathan Weil"
+   ],
+   "year": 2012,
+   "doi": "10.1257/aer.102.2.994",
+   "type": "article",
+   "container": "American Economic Review",
+   "publisher": "American Economic Association",
+   "volume": "102",
+   "issue": "2",
+   "first_page": "994",
+   "last_page": "1028",
+   "openalex_id": "W3125333792",
+   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4108272/"
+  },
+  "checked": "2026-12-15",
   "hash": "a64aec44f63e"
  },
  "li2020harmonized": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "A harmonized global nighttime light dataset 1992–2018",
+   "authors": [
+    "Xuecao Li",
+    "Yuyu Zhou",
+    "Min Jie Zhao",
+    "Xia Zhao"
+   ],
+   "year": 2020,
+   "doi": "10.1038/s41597-020-0510-y",
+   "type": "data-paper",
+   "container": "Scientific Data",
+   "publisher": "Nature Portfolio",
+   "volume": "7",
+   "issue": "1",
+   "first_page": "168",
+   "last_page": "168",
+   "openalex_id": "W3033973892",
+   "oa_url": "https://www.nature.com/articles/s41597-020-0510-y.pdf"
+  },
+  "checked": "2026-12-15",
   "hash": "25bbf00b8a0d"
  },
  "cervero1997travel": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Travel demand and the 3Ds: Density, diversity, and design",
+   "authors": [
+    "Robert Cervero",
+    "Kara Maria Kockelman"
+   ],
+   "year": 1997,
+   "doi": "10.1016/s1361-9209(97)00009-6",
+   "type": "article",
+   "container": "Transportation Research Part D Transport and Environment",
+   "publisher": "Elsevier BV",
+   "volume": "2",
+   "issue": "3",
+   "first_page": "199",
+   "last_page": "219",
+   "openalex_id": "W1987233492",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "562d6e38776c"
  },
  "wirth1938urbanism": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Urbanism as a Way of Life",
+   "authors": [
+    "Louis Wirth"
+   ],
+   "year": 1938,
+   "doi": "10.4324/9781003519508-16",
+   "type": "book-chapter",
+   "container": "Routledge eBooks",
+   "publisher": "Routledge",
+   "volume": "44",
+   "issue": "1",
+   "first_page": "114",
+   "last_page": "123",
+   "openalex_id": "W2092596755",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "2f01f2306cf8"
  },
  "zukin1987gentrification": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Gentrification: Culture And Capital In The Urban Core",
+   "authors": [
+    "Sharon Zukin"
+   ],
+   "year": 1987,
+   "doi": "10.1146/annurev.so.13.080187.001021",
+   "type": "article",
+   "container": "Annual Review of Sociology",
+   "publisher": "Annual Reviews",
+   "volume": "13",
+   "issue": "1",
+   "first_page": "129",
+   "last_page": "147",
+   "openalex_id": "W2097009770",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "fe7a5887c4fa"
  },
  "anselin1997local": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Local Geographic Spillovers between University Research and High Technology Innovations",
+   "authors": [
+    "Luc Anselin",
+    "Attila Varga",
+    "Zoltán J. Ács"
+   ],
+   "year": 1997,
+   "doi": "10.1006/juec.1997.2032",
+   "type": "article",
+   "container": "Journal of Urban Economics",
+   "publisher": "Elsevier BV",
+   "volume": "42",
+   "issue": "3",
+   "first_page": "422",
+   "last_page": "448",
+   "openalex_id": "W2155918720",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "acc1ebd27cd3"
  },
  "moretti2004estimating": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Estimating the social return to higher education: evidence from longitudinal and repeated cross-sectional data",
+   "authors": [
+    "Enrico Moretti"
+   ],
+   "year": 2003,
+   "doi": "10.1016/j.jeconom.2003.10.015",
+   "type": "article",
+   "container": "Journal of Econometrics",
+   "publisher": "Elsevier BV",
+   "volume": "121",
+   "issue": "1-2",
+   "first_page": "175",
+   "last_page": "212",
+   "openalex_id": "W2890818893",
+   "oa_url": "https://www.nber.org/papers/w9108.pdf"
+  },
+  "checked": "2026-12-15",
   "hash": "fe682b7bdf45"
  },
  "storper2004buzz": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Buzz: face-to-face contact and the urban economy",
+   "authors": [
+    "Michael Storper",
+    "Anthony J. Venables"
+   ],
+   "year": 2004,
+   "doi": "10.1093/jnlecg/lbh027",
+   "type": "article",
+   "container": "Journal of Economic Geography",
+   "publisher": "Oxford University Press",
+   "volume": "4",
+   "issue": "4",
+   "first_page": "351",
+   "last_page": "370",
+   "openalex_id": "W1543531352",
+   "oa_url": "https://researchonline.lse.ac.uk/id/eprint/20008/1/Buzz_Face-to-Face_Contact_and_the_Urban_Economy.pdf"
+  },
+  "checked": "2026-12-15",
   "hash": "b0c639b59cbb"
  },
  "trow2007reflections": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "Crossref",
+  "reason": "title match 1.00",
+  "record": {
+   "title": "Reflections on the Transition from Elite to Mass to Universal Access: Forms and Phases of Higher Education in Modern Societies since WWII",
+   "authors": [
+    "Martin Trow"
+   ],
+   "year": 2008,
+   "doi": "10.1007/978-1-4020-4012-2_13",
+   "type": "book-chapter",
+   "container": "Springer International Handbooks of Education",
+   "publisher": "Springer Netherlands",
+   "volume": "",
+   "issue": "",
+   "first_page": "243",
+   "last_page": "280",
+   "openalex_id": "W1558862564",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "e3cd9c8e5895"
  },
  "marginson2011higher": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Higher Education and Public Good",
+   "authors": [
+    "Simon Marginson"
+   ],
+   "year": 2011,
+   "doi": "10.1111/j.1468-2273.2011.00496.x",
+   "type": "article",
+   "container": "Higher Education Quarterly",
+   "publisher": "Wiley",
+   "volume": "65",
+   "issue": "4",
+   "first_page": "411",
+   "last_page": "433",
+   "openalex_id": "W2329333124",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "7d680f12e0c8"
  },
  "harvey1989managerialism": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "From Managerialism to Entrepreneurialism: The Transformation in Urban Governance in Late Capitalism",
+   "authors": [
+    "David Harvey"
+   ],
+   "year": 1989,
+   "doi": "10.1080/04353684.1989.11879583",
+   "type": "article",
+   "container": "Geografiska Annaler Series B Human Geography",
+   "publisher": "Taylor & Francis",
+   "volume": "71",
+   "issue": "1",
+   "first_page": "3",
+   "last_page": "17",
+   "openalex_id": "W2069072514",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "d7c6149f071f"
  },
  "datta2015new": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "New urban utopias of postcolonial India: ‘Entrepreneurial urbanization’ in Dholera smart city, Gujarat",
+   "authors": [
+    "Ayona Datta"
+   ],
+   "year": 2015,
+   "doi": "10.1177/2043820614565748",
+   "type": "article",
+   "container": "Dialogues in Human Geography",
+   "publisher": "SAGE Publishing",
+   "volume": "5",
+   "issue": "1",
+   "first_page": "3",
+   "last_page": "22",
+   "openalex_id": "W2152746086",
+   "oa_url": "https://kclpure.kcl.ac.uk/portal/en/publications/73af858c-82a0-43d8-aa11-25058db4df57"
+  },
+  "checked": "2026-12-15",
   "hash": "b9e58d042f08"
  },
  "mcfarlane2010comparative": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "The Comparative City: Knowledge, Learning, Urbanism",
+   "authors": [
+    "Colin McFarlane"
+   ],
+   "year": 2010,
+   "doi": "10.1111/j.1468-2427.2010.00917.x",
+   "type": "article",
+   "container": "International Journal of Urban and Regional Research",
+   "publisher": "Wiley",
+   "volume": "34",
+   "issue": "4",
+   "first_page": "725",
+   "last_page": "742",
+   "openalex_id": "W2117846280",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "75fa72345ec4"
  },
  "flyvbjerg2006five": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "Five Misunderstandings About Case-Study Research",
+   "authors": [
+    "Bent Flyvbjerg"
+   ],
+   "year": 2004,
+   "doi": "10.18261/issn1504-2928-2004-02-02",
+   "type": "article",
+   "container": "Sosiologisk tidsskrift",
+   "publisher": "Scandinavian University Press/Universitetsforlaget",
+   "volume": "12",
+   "issue": "2",
+   "first_page": "117",
+   "last_page": "142",
+   "openalex_id": "W2174253539",
+   "oa_url": "https://vbn.aau.dk/da/publications/274af220-73cb-11db-abfe-000ea68e967b"
+  },
+  "checked": "2026-12-15",
   "hash": "984739f568fe"
  },
  "small2009how": {
-  "verified": false,
-  "verified_by": "",
-  "reason": "not checked yet (offline run)",
-  "record": {},
+  "verified": true,
+  "verified_by": "OpenAlex",
+  "reason": "DOI found in OpenAlex",
+  "record": {
+   "title": "`How many cases do I need?': On science and the logic of case selection in field-based research",
+   "authors": [
+    "Mario Luis Small"
+   ],
+   "year": 2009,
+   "doi": "10.1177/1466138108099586",
+   "type": "article",
+   "container": "Ethnography",
+   "publisher": "SAGE Publishing",
+   "volume": "10",
+   "issue": "1",
+   "first_page": "5",
+   "last_page": "38",
+   "openalex_id": "W2168033482",
+   "oa_url": ""
+  },
+  "checked": "2026-12-15",
   "hash": "6563d7bf91a3"
  }
 }
