@@ -81,7 +81,7 @@ def recent_changes(n: int = 10) -> list[dict]:
             day = line[2:]
             continue
         rel = special.get(line.strip(), line.strip())
-        if not rel or rel in seen or not rel.endswith((".qmd", ".md")) or rel == "README.md":
+        if not rel or rel in seen or not rel.endswith((".qmd", ".md")) or rel in ("README.md", "index.qmd"):
             continue
         if rel.split("/")[0] in SKIP_DIRS or rel.split("/")[0].startswith("."):
             continue
