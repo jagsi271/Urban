@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15 19:52 UTC",
+ "built": "2026-12-15 20:10 UTC",
  "counts": {
   "sites": 37,
   "tier1": 37,
@@ -71,6 +71,12 @@
  },
  "recent": [
   {
+   "title": "How to edit",
+   "url": "about/editing.html",
+   "date": "2026-12-15",
+   "section": "about"
+  },
+  {
    "title": "Suggested readings",
    "url": "literature/readings.html",
    "date": "2026-12-15",
@@ -121,12 +127,6 @@
   {
    "title": "Harmonized DMSP and VIIRS night-time lights, 1992–2024",
    "url": "data-catalogue/night-lights-harmonized.html",
-   "date": "2026-12-14",
-   "section": "data-catalogue"
-  },
-  {
-   "title": "VIIRS night-time lights (annual VNL)",
-   "url": "data-catalogue/viirs.html",
    "date": "2026-12-14",
    "section": "data-catalogue"
   }

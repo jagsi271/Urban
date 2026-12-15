@@ -141,3 +141,41 @@ table.atlas-pop td:first-child { text-align: left; }
 .cc-key span { display: inline-block; width: 14px; height: 3px; vertical-align: middle; margin-right: .3em; }
 .badge-kind { background: #e0e7ff; color: #3730a3; border-radius: .3rem; padding: .05rem .4rem; font-size: .75rem; }
 .checked-on { color: #6b7280; font-size: .8rem; }
+
+/* Add a work */
+.aw-form input { flex: 1; min-width: 0; padding: .5rem .7rem; border-radius: .6rem; border: 1px solid var(--bs-border-color, #cbd5e1); background: transparent; color: inherit; }
+.aw-card { margin-top: 1rem; }
+.aw-cite { font-size: 1rem; max-width: none !important; }
+.aw-meta { font-size: .8rem; opacity: .7; max-width: none !important; }
+.aw-actions { flex-wrap: wrap; gap: .4rem; }
+.aw-bib { font-size: .78rem; margin-top: .8rem; white-space: pre-wrap; }
+.aw-h { font-size: 1rem; margin-top: 1.5rem; }
+
+/* Glossary flashcards */
+.fc-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem; margin: 1rem 0 .6rem; font-size: .9rem; }
+.fc-btns { display: flex; flex-wrap: wrap; gap: .35rem; }
+.fc-card { border: 1px solid var(--bs-border-color, #e2e8f0); border-radius: 1rem; min-height: 14rem; padding: 2rem 1.5rem;
+  display: flex; align-items: center; justify-content: center; text-align: center; cursor: pointer; user-select: none;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, .06); }
+.fc-card:focus { outline: 2px solid var(--bs-primary, #0f766e); outline-offset: 2px; }
+.fc-term { font-family: $headings-font-family; font-size: 1.7rem; font-weight: 600; }
+.fc-def { font-size: 1.1rem; line-height: 1.5; max-width: 38rem; margin: 0 auto; }
+.fc-back .fc-term { font-size: 1.2rem; margin-top: .8rem; }
+.fc-hint { font-size: .75rem; opacity: .5; margin-top: 1rem; }
+.fc-link { display: inline-block; margin-top: 1rem; font-size: .85rem; }
+.fc-actions { display: flex; justify-content: center; gap: .8rem; margin: 1rem 0 .4rem; }
+.fc-help { text-align: center; font-size: .8rem; opacity: .6; }
+
+/* Timeline */
+.tl { list-style: none; padding-left: 0; border-left: 2px solid var(--bs-border-color, #cbd5e1); margin-left: .4rem; }
+.tl > li { position: relative; padding: 0 0 1.2rem 1.2rem; max-width: none !important; }
+.tl > li::before { content: ""; position: absolute; left: -.42rem; top: .45rem; width: .7rem; height: .7rem; border-radius: 50%;
+  background: var(--bs-primary, #0f766e); }
+.tl-date { font-weight: 600; display: block; }
+.tl-kind { font-size: .72rem; border-radius: .3rem; padding: .05rem .4rem; margin-left: .4rem; background: #e0e7ff; color: #3730a3; font-weight: 400; }
+
+/* Idea bank */
+.ib { border: 1px solid var(--bs-border-color, #e2e8f0); border-radius: .9rem; padding: .9rem 1.1rem; margin-bottom: 1rem; }
+.ib h3 { font-size: 1.05rem; margin: 0 0 .4rem; border: 0; padding: 0; }
+.ib p, .ib li { max-width: none !important; font-size: .95rem; }
+.ib-start { font-size: .85rem; }

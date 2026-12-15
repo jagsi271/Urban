@@ -1,0 +1,30 @@
+---
+title: "Add a work"
+description: "Paste a DOI and get the citation, BibTeX and RIS, and put it on your reading list."
+---
+
+Paste a DOI or a doi.org link. The details come from Crossref (or OpenAlex if Crossref has no
+record), in your browser; nothing is saved to the repo unless you add it to your reading list,
+which syncs like the rest of your list.
+
+<div id="aw">
+<div class="ws-row aw-form">
+<input id="aw-doi" type="text" placeholder="10.1068/a38476 or https://doi.org/…" autocomplete="off" spellcheck="false">
+<button type="button" id="aw-go">Look up</button>
+</div>
+<div id="aw-out"></div>
+<h3 class="aw-h">Looked up in this browser</h3>
+<div id="aw-hist"><p class="ws-empty">Nothing yet.</p></div>
+</div>
+
+<script src="../assets/addwork.js?v=1"></script>
+
+## Putting it in the workspace
+
+- **Zotero:** download the RIS file and open it with Zotero (or drag it in). The daily Zotero
+  sync then brings it into the Library once the Zotero keys are set as repo secrets.
+- **Suggested readings:** tap **Copy line for readings.yaml**, paste it under `extras:` in
+  [`config/readings.yaml`](https://github.com/jagsi271/Urban/edit/main/config/readings.yaml), and
+  put its key under a theme or group in the same file. The next check verifies it against
+  OpenAlex or Crossref before it shows on the site.
+- **A case page:** cite it with its Zotero key, `[@key]`, once it is in the Library.

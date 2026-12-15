@@ -1,0 +1,87 @@
+---
+title: "Timeline: rules and turning points in India"
+subtitle: "Dated events that changed how campuses and coaching districts are governed. Every line links to the page it was checked on."
+---
+
+Each event below was read on its source page on 15 December 2026. Where only a news report
+gives the date, the line says "reported". Use the **Edit this page** link at the bottom to add
+an event; keep one source link on every line.
+
+<ul class="tl">
+<li><span class="tl-date">29 July 2020 <span class="tl-kind">Policy</span></span>
+The Union Cabinet approves the National Education Policy 2020, replacing the 1986 policy. It
+aims to raise higher education enrolment (GER) from 26.3% in 2018 to 50% by 2035, add 3.5 crore
+seats and phase out college affiliation over 15 years.
+[PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=1642049)</li>
+
+<li><span class="tl-date">15 June 2023 <span class="tl-kind">Event</span></span>
+Fire at a coaching institute in Mukherjee Nagar, Delhi; 61 people are taken to hospital, 60 of
+them students. See [Mukherjee Nagar](../cases/delhi-mukherjee-nagar.qmd).
+[LiveLaw](https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-suo-motu-cognizance-fire-incident-mukherjee-nagar-230762)</li>
+
+<li><span class="tl-date">16 June 2023 <span class="tl-kind">Court</span></span>
+The Delhi High Court takes up the fire on its own (suo motu), issues notice to the Fire Service,
+Police and MCD, and asks the Fire Service to check fire certificates and building sanctions of
+all coaching centres.
+[LiveLaw](https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-suo-motu-cognizance-fire-incident-mukherjee-nagar-230762)</li>
+
+<li><span class="tl-date">July 2023, reported 25 July <span class="tl-kind">Court</span></span>
+The Delhi High Court orders coaching centres without a fire safety certificate (NOC) to be shut
+by the MCD and the Delhi government within 30 days.
+[ThePrint](https://theprint.in/india/delhi-hc-orders-closure-of-coaching-centres-operating-without-fire-noc/1685681)</li>
+
+<li><span class="tl-date">8 November 2023 <span class="tl-kind">Policy</span></span>
+The UGC notifies its regulations for foreign university campuses in India: applicants must be
+in the global top 500 overall or by subject, must set up within two years of approval, cannot
+teach online or by distance mode, and set their own admissions and fees.
+[ThePrint](https://theprint.in/india/ugc-notifies-regulations-for-foreign-universities-to-set-up-campuses-in-india/1837882)</li>
+
+<li><span class="tl-date">16 January 2024 <span class="tl-kind">Policy</span></span>
+The Ministry of Education issues its Guidelines for Registration and Regulation of Coaching
+Center 2024: registration, fire and building safety, at least one square metre per student, and
+no students under 16.
+[Ministry of Education](https://education.gov.in/sites/upload_files/mhrd/files/document-reports/Guideliens_Coaching_Centres_en.pdf)</li>
+
+<li><span class="tl-date">27 July 2024 <span class="tl-kind">Event</span></span>
+Three civil services aspirants die when the basement library of a coaching centre in Old
+Rajinder Nagar, Delhi, floods. See [Old Rajinder Nagar](../cases/delhi-old-rajinder-nagar.qmd).
+[Scroll](https://scroll.in/latest/1071295/three-upsc-aspirants-drown-in-flooded-basement-of-delhi-coaching-centre)</li>
+
+<li><span class="tl-date">5 August 2024 <span class="tl-kind">Court</span></span>
+The Supreme Court opens its own case on safety norms in coaching centres, issues notice to the
+Delhi government and the Union, and says such places "have become death chambers". It suggests
+online classes until centres meet the Master Plan and building bye-law rules.
+[Scroll](https://scroll.in/latest/1071656/sc-starts-inquiry-into-safety-violations-by-delhi-coaching-centres-after-deaths-of-upsc-aspirants)</li>
+
+<li><span class="tl-date">24 March 2025 <span class="tl-kind">Court</span></span>
+The Supreme Court sets up a National Task Force on students' mental health in higher education
+institutions, chaired by former judge S. Ravindra Bhat.
+[Business Standard](https://www.business-standard.com/india-news/sc-forms-task-force-to-address-students-mental-health-prevent-suicides-125032401105_1.html)</li>
+
+<li><span class="tl-date">July 2025, reported 16 July <span class="tl-kind">Campus</span></span>
+The University of Southampton opens its Delhi campus in Gurugram, described as the first
+international university to open a full campus in India under the UGC regulations. See
+[Gurugram education belt](../cases/gurugram-education-belt.qmd).
+[University of Southampton](https://www.southampton.ac.uk/news/2025/07/southamptons-flagship-delhi-campus-launch-builds-on-ukindia-relations.page)</li>
+
+<li><span class="tl-date">July 2025, reported 27 July <span class="tl-kind">Court</span></span>
+The Supreme Court issues 15 interim guidelines on student mental health that bind schools,
+colleges, universities and coaching centres until a law or regulation replaces them, naming
+coaching hubs such as Kota, Jaipur, Sikar, Delhi, Hyderabad, Chennai and Mumbai.
+[Scroll](https://scroll.in/latest/1084916/scroll_in)</li>
+
+<li><span class="tl-date">23 September 2025 <span class="tl-kind">Policy</span></span>
+The Rajasthan Coaching Centres (Control and Regulation) Act, 2025 receives assent: district
+committees, limits on daily hours, fee rules and a definition of a hostel. See
+[Kota](../cases/kota-coaching.qmd).
+[PRS copy of the Act](https://prsindia.org/files/bills_acts/acts_states/rajasthan/2025/Act16of2025RJ.pdf)</li>
+</ul>
+
+## Gaps to fill
+
+- The exact order dates behind the two "reported" court lines; the judgments themselves are the
+  better source.
+- Rules in other coaching states (Bihar, Uttar Pradesh, Karnataka and others) and local
+  enforcement after the 2024 guidelines.
+- Approvals and openings of other foreign campuses after Southampton.
+- Earlier history: when Kota, Mukherjee Nagar and Old Rajinder Nagar became coaching districts.

@@ -147,6 +147,15 @@ def main() -> int:
     data = {"built": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "counts": counts,
             "radar": latest_radar(), "recent": recent_changes(), "review": needs_review()}
     OUT.write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
+    # Glossary cards for the flashcards page (tools/flashcards.qmd).
+    cards = []
+    for g in pages("glossary"):
+        fm = front_matter(g)
+        if fm.get("title") and fm.get("plain"):
+            cards.append({"term": fm["title"], "plain": fm["plain"],
+                          "url": html_url(g.relative_to(ROOT).as_posix()),
+                          "review": str(fm.get("review_status", ""))})
+    (d / "glossary.json").write_text(json.dumps(cards, indent=1, ensure_ascii=False), encoding="utf-8")
     print(json.dumps(counts))
     return 0
 

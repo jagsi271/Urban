@@ -47,6 +47,8 @@ website:
             href: cases/index.qmd
           - text: Comparison
             href: cases/compare.qmd
+          - text: "Timeline: India"
+            href: timeline/index.qmd
       - text: Data
         icon: database
         href: data-catalogue/index.qmd
@@ -57,17 +59,23 @@ website:
             href: literature/index.qmd
           - text: Suggested readings
             href: literature/readings.qmd
+          - text: Add a work by DOI
+            href: tools/add-work.qmd
           - text: Weekly radar
             href: radar/index.qmd
           - text: Theory map
             href: theory/index.qmd
           - text: Glossary
             href: glossary/index.qmd
+          - text: Glossary flashcards
+            href: tools/flashcards.qmd
       - text: Work
         icon: pencil-square
         menu:
           - text: Idea log
             href: ideas/index.qmd
+          - text: Idea bank
+            href: tools/idea-bank.qmd
           - text: Field notes
             href: fieldnotes/index.qmd
           - text: Methods kit

@@ -68,6 +68,16 @@ in `assets/workspace.html`.
 - **My reading list**: on Suggested readings, mark each work To read, Reading or Read, and filter
   the page by that.
 
+- **Add a work** (`tools/add-work.qmd`, `assets/addwork.js`): paste a DOI to get the citation,
+  BibTeX and RIS from Crossref (OpenAlex as fallback), add it to the reading list, or copy a line
+  for `config/readings.yaml`. Runs in the browser; nothing is written to the repo.
+- **Idea bank** (`tools/idea-bank.qmd`): suggested research questions, marked as needing your
+  review. "Start this idea" opens GitHub with a prefilled `ideas/` page saved as `draft: true`.
+- **Timeline** (`timeline/index.qmd`): dated rules and events in India, one source link per line.
+- **Glossary flashcards** (`tools/flashcards.qmd`, `assets/flashcards.js`): built from
+  `data/derived/glossary.json`, which `scripts/dashboard.py` writes from the glossary's `plain`
+  lines. Scores stay in the browser.
+
 Search opens with `/` or `s` from any page. Every page has an "Edit this page" link (bottom right)
 that opens the file on GitHub.
 

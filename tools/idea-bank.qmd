@@ -1,0 +1,155 @@
+---
+title: "Idea bank"
+subtitle: "Twelve research questions this workspace can already start on. Pick one and it becomes your own idea page."
+---
+
+::: {.callout-note appearance="simple"}
+**Suggested by Claude on 15 December 2026; needs your review.** These are starting points, not
+findings. Every paper listed was checked against OpenAlex or Crossref when it was added to the
+workspace. **Start this idea** opens GitHub with a new page in `ideas/` already filled in. It is
+saved as `draft: true`, so it stays out of the site until you change that.
+:::
+
+::: {.ib}
+### Are Delhi's PG belts studentification, or something else?
+
+The UK model describes students moving into family houses next to a university. Delhi's coaching districts fill with paying guest buildings run as a business, often far from any university. Testing the model here shows where it breaks.
+
+- **Already here:** [Mukherjee Nagar](../cases/delhi-mukherjee-nagar.qmd), [Old Rajinder Nagar](../cases/delhi-old-rajinder-nagar.qmd), [Leeds Headingley](../cases/leeds-headingley.qmd); the [theory page](../theory/studentification.md); the [PG signage audit](../methods/observation/pg-hostel-signage.md).
+- **First step:** List the four or five features the UK literature uses to define studentification, then score one Delhi street against each.
+- **Read:** [Smith & Holt 2007](https://doi.org/10.1068/a38476); [Hubbard 2009](https://doi.org/10.1068/a4149); [Kinton et al. 2018](https://doi.org/10.1111/geoj.12263)
+
+[Start this idea](https://github.com/jagsi271/Urban/new/main/ideas?filename=pg-belts-vs-studentification.md&value=---%0Atitle%3A%20%22Are%20Delhi%27s%20PG%20belts%20studentification%2C%20or%20something%20else%3F%22%0Astatus%3A%20open%0Acreated%3A%202026-12-16%0Asites%3A%20%5B%5D%0Apapers%3A%20%5B10.1068%2Fa38476%2C%2010.1068%2Fa4149%2C%2010.1111%2Fgeoj.12263%5D%0Athemes%3A%20%5Bstudentification%5D%0Adraft%3A%20true%0A---%0A%0A%23%23%20The%20question%0A%0AAre%20Delhi%27s%20PG%20belts%20studentification%2C%20or%20something%20else%3F%0A%0A%23%23%20Why%20it%20matters%0A%0AThe%20UK%20model%20describes%20students%20moving%20into%20family%20houses%20next%20to%20a%20university.%20Delhi%27s%20coaching%20districts%20fill%20with%20paying%20guest%20buildings%20run%20as%20a%20business%2C%20often%20far%20from%20any%20university.%20Testing%20the%20model%20here%20shows%20where%20it%20breaks.%0A%0A%23%23%20What%20would%20answer%20it%0A%0A%23%23%20Next%20step%0A%0AList%20the%20four%20or%20five%20features%20the%20UK%20literature%20uses%20to%20define%20studentification%2C%20then%20score%20one%20Delhi%20street%20against%20each.%0A){.ib-start}
+:::
+
+::: {.ib}
+### Does the exam calendar set the rhythm of a coaching city?
+
+Coaching districts may fill and empty with exam cycles and result days. If rents, footfall and room vacancies follow the calendar, the neighbourhood runs on a clock set elsewhere.
+
+- **Already here:** [Kota](../cases/kota-coaching.qmd), [Mukherjee Nagar](../cases/delhi-mukherjee-nagar.qmd); the [mobility count](../methods/observation/mobility-count.md) and [landlord survey](../methods/surveys/landlords-pg-owners.md).
+- **First step:** Mark the main exam and result dates for one year, then plan two counts on the same street: one in a peak month, one in a quiet month.
+- **Read:** [Jeffrey 2010, Timepass](https://doi.org/10.1515/9780804775137); [Collins 2010](https://doi.org/10.1016/j.geoforum.2010.06.009)
+
+[Start this idea](https://github.com/jagsi271/Urban/new/main/ideas?filename=exam-calendar-city.md&value=---%0Atitle%3A%20%22Does%20the%20exam%20calendar%20set%20the%20rhythm%20of%20a%20coaching%20city%3F%22%0Astatus%3A%20open%0Acreated%3A%202026-12-16%0Asites%3A%20%5B%5D%0Apapers%3A%20%5B10.1515%2F9780804775137%2C%2010.1016%2Fj.geoforum.2010.06.009%5D%0Athemes%3A%20%5Bcoaching%2C%20time%5D%0Adraft%3A%20true%0A---%0A%0A%23%23%20The%20question%0A%0ADoes%20the%20exam%20calendar%20set%20the%20rhythm%20of%20a%20coaching%20city%3F%0A%0A%23%23%20Why%20it%20matters%0A%0ACoaching%20districts%20may%20fill%20and%20empty%20with%20exam%20cycles%20and%20result%20days.%20If%20rents%2C%20footfall%20and%20room%20vacancies%20follow%20the%20calendar%2C%20the%20neighbourhood%20runs%20on%20a%20clock%20set%20elsewhere.%0A%0A%23%23%20What%20would%20answer%20it%0A%0A%23%23%20Next%20step%0A%0AMark%20the%20main%20exam%20and%20result%20dates%20for%20one%20year%2C%20then%20plan%20two%20counts%20on%20the%20same%20street%3A%20one%20in%20a%20peak%20month%2C%20one%20in%20a%20quiet%20month.%0A){.ib-start}
+:::
+
+::: {.ib}
+### Do coaching districts get regulated only after a disaster?
+
+The 2023 Mukherjee Nagar fire and the 2024 Old Rajinder Nagar deaths were each followed by court action, and national guidelines came between them. Tracing which rule followed which event shows how this kind of place gets governed.
+
+- **Already here:** The [timeline](../timeline/index.qmd); the [officials and planners interview guide](../methods/interview-guides/officials-planners.md).
+- **First step:** From the timeline, list each event and the rule or order that followed it, with the gap in days; then find the judgment texts.
+- **Read:** [Roy 2009](https://doi.org/10.1177/1473095208099299); [Ghertner 2015](https://doi.org/10.1080/13604813.2015.1051745)
+
+[Start this idea](https://github.com/jagsi271/Urban/new/main/ideas?filename=disaster-as-regulation.md&value=---%0Atitle%3A%20%22Do%20coaching%20districts%20get%20regulated%20only%20after%20a%20disaster%3F%22%0Astatus%3A%20open%0Acreated%3A%202026-12-16%0Asites%3A%20%5B%5D%0Apapers%3A%20%5B10.1177%2F1473095208099299%2C%2010.1080%2F13604813.2015.1051745%5D%0Athemes%3A%20%5Bregulation%2C%20safety%5D%0Adraft%3A%20true%0A---%0A%0A%23%23%20The%20question%0A%0ADo%20coaching%20districts%20get%20regulated%20only%20after%20a%20disaster%3F%0A%0A%23%23%20Why%20it%20matters%0A%0AThe%202023%20Mukherjee%20Nagar%20fire%20and%20the%202024%20Old%20Rajinder%20Nagar%20deaths%20were%20each%20followed%20by%20court%20action%2C%20and%20national%20guidelines%20came%20between%20them.%20Tracing%20which%20rule%20followed%20which%20event%20shows%20how%20this%20kind%20of%20place%20gets%20governed.%0A%0A%23%23%20What%20would%20answer%20it%0A%0A%23%23%20Next%20step%0A%0AFrom%20the%20timeline%2C%20list%20each%20event%20and%20the%20rule%20or%20order%20that%20followed%20it%2C%20with%20the%20gap%20in%20days%3B%20then%20find%20the%20judgment%20texts.%0A){.ib-start}
+:::
+
+::: {.ib}
+### Will Rajasthan's 100-student threshold create smaller centres?
+
+The Rajasthan Act covers centres coaching more than 100 students. Thresholds like this often lead businesses to split or stay just under the line, which would change the size and spread of centres across Kota.
+
+- **Already here:** [Kota](../cases/kota-coaching.qmd) (the Act is cited there); the [coaching staff interview guide](../methods/interview-guides/coaching-staff.md).
+- **First step:** Ask two or three coaching staff in Kota whether centres are registering, splitting or staying small, and how they count students.
+- **Read:** [Bhorkar & Bray 2018](https://doi.org/10.1016/j.ijedudev.2018.03.003)
+
+[Start this idea](https://github.com/jagsi271/Urban/new/main/ideas?filename=threshold-avoidance.md&value=---%0Atitle%3A%20%22Will%20Rajasthan%27s%20100-student%20threshold%20create%20smaller%20centres%3F%22%0Astatus%3A%20open%0Acreated%3A%202026-12-16%0Asites%3A%20%5B%5D%0Apapers%3A%20%5B10.1016%2Fj.ijedudev.2018.03.003%5D%0Athemes%3A%20%5Bregulation%2C%20coaching%5D%0Adraft%3A%20true%0A---%0A%0A%23%23%20The%20question%0A%0AWill%20Rajasthan%27s%20100-student%20threshold%20create%20smaller%20centres%3F%0A%0A%23%23%20Why%20it%20matters%0A%0AThe%20Rajasthan%20Act%20covers%20centres%20coaching%20more%20than%20100%20students.%20Thresholds%20like%20this%20often%20lead%20businesses%20to%20split%20or%20stay%20just%20under%20the%20line%2C%20which%20would%20change%20the%20size%20and%20spread%20of%20centres%20across%20Kota.%0A%0A%23%23%20What%20would%20answer%20it%0A%0A%23%23%20Next%20step%0A%0AAsk%20two%20or%20three%20coaching%20staff%20in%20Kota%20whether%20centres%20are%20registering%2C%20splitting%20or%20staying%20small%2C%20and%20how%20they%20count%20students.%0A){.ib-start}
+:::
+
+::: {.ib}
+### Which satellite measure actually sees a coaching district growing?
+
+Night lights and built-up area are the workspace's two change measures. A dense core that is already fully built and lit may not change on either, even as buildings get taller and fuller.
+
+- **Already here:** The change charts on each case page; [night lights](../data-catalogue/night-lights-harmonized.md), [GHSL](../data-catalogue/ghsl.md), [Google Open Buildings](../data-catalogue/google-open-buildings.md); the [change how-to](../methods/howto/ghsl-viirs-change.md).
+- **First step:** Put the night-light and built-up charts for three dense cases side by side and note where each line goes flat.
+- **Read:** [Henderson et al. 2012](https://doi.org/10.1257/aer.102.2.994); [Li et al. 2020](https://doi.org/10.1038/s41597-020-0510-y); [Asher et al. 2021](https://doi.org/10.1093/wber/lhab003)
+
+[Start this idea](https://github.com/jagsi271/Urban/new/main/ideas?filename=which-proxy-sees-density.md&value=---%0Atitle%3A%20%22Which%20satellite%20measure%20actually%20sees%20a%20coaching%20district%20growing%3F%22%0Astatus%3A%20open%0Acreated%3A%202026-12-16%0Asites%3A%20%5B%5D%0Apapers%3A%20%5B10.1257%2Faer.102.2.994%2C%2010.1038%2Fs41597-020-0510-y%2C%2010.1093%2Fwber%2Flhab003%5D%0Athemes%3A%20%5Bdata%2C%20methods%5D%0Adraft%3A%20true%0A---%0A%0A%23%23%20The%20question%0A%0AWhich%20satellite%20measure%20actually%20sees%20a%20coaching%20district%20growing%3F%0A%0A%23%23%20Why%20it%20matters%0A%0ANight%20lights%20and%20built-up%20area%20are%20the%20workspace%27s%20two%20change%20measures.%20A%20dense%20core%20that%20is%20already%20fully%20built%20and%20lit%20may%20not%20change%20on%20either%2C%20even%20as%20buildings%20get%20taller%20and%20fuller.%0A%0A%23%23%20What%20would%20answer%20it%0A%0A%23%23%20Next%20step%0A%0APut%20the%20night-light%20and%20built-up%20charts%20for%20three%20dense%20cases%20side%20by%20side%20and%20note%20where%20each%20line%20goes%20flat.%0A){.ib-start}
+:::
+
+::: {.ib}
+### What happens when branded co-living arrives in a PG neighbourhood?
+
+Purpose-built student housing changed Australian and British student areas. In India, branded PG and co-living firms may be doing the same to informal PGs, with different landlords, rules and rents.
+
+- **Already here:** [Melbourne PBSA](../cases/melbourne-pbsa.qmd), [Sydney PBSA](../cases/sydney-pbsa.qmd), [Bengaluru](../cases/bengaluru.qmd); the [landlord interview guide](../methods/interview-guides/landlords-pg-owners.md).
+- **First step:** Count branded and unbranded PGs on one street from signage, then ask two owners how the branded ones changed rents.
+- **Read:** [Revington & August 2020](https://doi.org/10.1177/0308518x19884577); [Fincher & Shaw 2009](https://doi.org/10.1068/a41126)
+
+[Start this idea](https://github.com/jagsi271/Urban/new/main/ideas?filename=branded-pg-finance.md&value=---%0Atitle%3A%20%22What%20happens%20when%20branded%20co-living%20arrives%20in%20a%20PG%20neighbourhood%3F%22%0Astatus%3A%20open%0Acreated%3A%202026-12-16%0Asites%3A%20%5B%5D%0Apapers%3A%20%5B10.1177%2F0308518x19884577%2C%2010.1068%2Fa41126%5D%0Athemes%3A%20%5Bhousing%2C%20finance%5D%0Adraft%3A%20true%0A---%0A%0A%23%23%20The%20question%0A%0AWhat%20happens%20when%20branded%20co-living%20arrives%20in%20a%20PG%20neighbourhood%3F%0A%0A%23%23%20Why%20it%20matters%0A%0APurpose-built%20student%20housing%20changed%20Australian%20and%20British%20student%20areas.%20In%20India%2C%20branded%20PG%20and%20co-living%20firms%20may%20be%20doing%20the%20same%20to%20informal%20PGs%2C%20with%20different%20landlords%2C%20rules%20and%20rents.%0A%0A%23%23%20What%20would%20answer%20it%0A%0A%23%23%20Next%20step%0A%0ACount%20branded%20and%20unbranded%20PGs%20on%20one%20street%20from%20signage%2C%20then%20ask%20two%20owners%20how%20the%20branded%20ones%20changed%20rents.%0A){.ib-start}
+:::
+
+::: {.ib}
+### Are private universities also land developers?
+
+Education cities at Sonipat, Greater Noida and Gurugram sit on the urban edge. Universities there may buy land early, and the land around them may be sold on the promise of the campus.
+
+- **Already here:** [Sonipat](../cases/sonipat-education-city.qmd), [Greater Noida](../cases/greater-noida-knowledge-park.qmd), [Gurugram](../cases/gurugram-education-belt.qmd); the Sonipat article on [Suggested readings](../literature/readings.qmd).
+- **First step:** Look at built-up change around one campus before and after it opened, using the case page chart, and list who owns the land next to it.
+- **Read:** [Goldman 2011](https://doi.org/10.1111/j.1468-2427.2010.01001.x); [Bose 2015](https://doi.org/10.1177/0042098014550950); [Kleibert 2021](https://doi.org/10.1177/0042098020962418)
+
+[Start this idea](https://github.com/jagsi271/Urban/new/main/ideas?filename=private-university-land.md&value=---%0Atitle%3A%20%22Are%20private%20universities%20also%20land%20developers%3F%22%0Astatus%3A%20open%0Acreated%3A%202026-12-16%0Asites%3A%20%5B%5D%0Apapers%3A%20%5B10.1111%2Fj.1468-2427.2010.01001.x%2C%2010.1177%2F0042098014550950%2C%2010.1177%2F0042098020962418%5D%0Athemes%3A%20%5Bperi-urban%2C%20land%5D%0Adraft%3A%20true%0A---%0A%0A%23%23%20The%20question%0A%0AAre%20private%20universities%20also%20land%20developers%3F%0A%0A%23%23%20Why%20it%20matters%0A%0AEducation%20cities%20at%20Sonipat%2C%20Greater%20Noida%20and%20Gurugram%20sit%20on%20the%20urban%20edge.%20Universities%20there%20may%20buy%20land%20early%2C%20and%20the%20land%20around%20them%20may%20be%20sold%20on%20the%20promise%20of%20the%20campus.%0A%0A%23%23%20What%20would%20answer%20it%0A%0A%23%23%20Next%20step%0A%0ALook%20at%20built-up%20change%20around%20one%20campus%20before%20and%20after%20it%20opened%2C%20using%20the%20case%20page%20chart%2C%20and%20list%20who%20owns%20the%20land%20next%20to%20it.%0A){.ib-start}
+:::
+
+::: {.ib}
+### Who can move through a coaching district at night?
+
+Classes and libraries run late. Whether women students feel able to walk between PG, class and reading room after dark shapes where they live and how they study.
+
+- **Already here:** The [safety walk](../methods/observation/safety-walk.md), [mobility count](../methods/observation/mobility-count.md) and [student interview guide](../methods/interview-guides/students.md).
+- **First step:** Do one safety walk on a route from a PG cluster to a coaching street at 9 PM, using the observation sheet.
+- **Read:** [Fincher & Shaw 2009](https://doi.org/10.1068/a41126)
+
+[Start this idea](https://github.com/jagsi271/Urban/new/main/ideas?filename=night-mobility-gender.md&value=---%0Atitle%3A%20%22Who%20can%20move%20through%20a%20coaching%20district%20at%20night%3F%22%0Astatus%3A%20open%0Acreated%3A%202026-12-16%0Asites%3A%20%5B%5D%0Apapers%3A%20%5B10.1068%2Fa41126%5D%0Athemes%3A%20%5Bgender%2C%20mobility%5D%0Adraft%3A%20true%0A---%0A%0A%23%23%20The%20question%0A%0AWho%20can%20move%20through%20a%20coaching%20district%20at%20night%3F%0A%0A%23%23%20Why%20it%20matters%0A%0AClasses%20and%20libraries%20run%20late.%20Whether%20women%20students%20feel%20able%20to%20walk%20between%20PG%2C%20class%20and%20reading%20room%20after%20dark%20shapes%20where%20they%20live%20and%20how%20they%20study.%0A%0A%23%23%20What%20would%20answer%20it%0A%0A%23%23%20Next%20step%0A%0ADo%20one%20safety%20walk%20on%20a%20route%20from%20a%20PG%20cluster%20to%20a%20coaching%20street%20at%209%20PM%2C%20using%20the%20observation%20sheet.%0A){.ib-start}
+:::
+
+::: {.ib}
+### What are paid reading rooms doing to the neighbourhood?
+
+Self-study rooms rented by the hour or month are a new kind of space between library, office and hostel. They show waiting and preparation turned into a business, close to the idea of timepass.
+
+- **Already here:** The atlas's *Libraries and reading rooms* category; the [reading rooms observation](../methods/observation/reading-rooms-libraries.md); the [OpenStreetMap queries](../methods/howto/overpass-queries.md).
+- **First step:** Pull the reading-room points for one Delhi case from the atlas and check five of them on the ground.
+- **Read:** [Jeffrey 2010, Timepass](https://doi.org/10.1515/9780804775137)
+
+[Start this idea](https://github.com/jagsi271/Urban/new/main/ideas?filename=paid-reading-rooms.md&value=---%0Atitle%3A%20%22What%20are%20paid%20reading%20rooms%20doing%20to%20the%20neighbourhood%3F%22%0Astatus%3A%20open%0Acreated%3A%202026-12-16%0Asites%3A%20%5B%5D%0Apapers%3A%20%5B10.1515%2F9780804775137%5D%0Athemes%3A%20%5Bcoaching%2C%20space%5D%0Adraft%3A%20true%0A---%0A%0A%23%23%20The%20question%0A%0AWhat%20are%20paid%20reading%20rooms%20doing%20to%20the%20neighbourhood%3F%0A%0A%23%23%20Why%20it%20matters%0A%0ASelf-study%20rooms%20rented%20by%20the%20hour%20or%20month%20are%20a%20new%20kind%20of%20space%20between%20library%2C%20office%20and%20hostel.%20They%20show%20waiting%20and%20preparation%20turned%20into%20a%20business%2C%20close%20to%20the%20idea%20of%20timepass.%0A%0A%23%23%20What%20would%20answer%20it%0A%0A%23%23%20Next%20step%0A%0APull%20the%20reading-room%20points%20for%20one%20Delhi%20case%20from%20the%20atlas%20and%20check%20five%20of%20them%20on%20the%20ground.%0A){.ib-start}
+:::
+
+::: {.ib}
+### Noryangjin and Mukherjee Nagar: one kind of place?
+
+Both are districts built around preparing for government exams. Comparing them, in the spirit of ordinary-city comparison, tests whether the Indian case is unique or part of a wider type.
+
+- **Already here:** [Noryangjin](../cases/seoul-noryangjin.qmd), [Mukherjee Nagar](../cases/delhi-mukherjee-nagar.qmd); the [comparison page](../cases/compare.qmd).
+- **First step:** Put the two case pages side by side and write down the three things that look the same and the three that do not.
+- **Read:** [Robinson 2011](https://doi.org/10.1111/j.1468-2427.2010.00982.x)
+
+[Start this idea](https://github.com/jagsi271/Urban/new/main/ideas?filename=noryangjin-mukherjee-nagar.md&value=---%0Atitle%3A%20%22Noryangjin%20and%20Mukherjee%20Nagar%3A%20one%20kind%20of%20place%3F%22%0Astatus%3A%20open%0Acreated%3A%202026-12-16%0Asites%3A%20%5B%5D%0Apapers%3A%20%5B10.1111%2Fj.1468-2427.2010.00982.x%5D%0Athemes%3A%20%5Bcomparison%2C%20coaching%5D%0Adraft%3A%20true%0A---%0A%0A%23%23%20The%20question%0A%0ANoryangjin%20and%20Mukherjee%20Nagar%3A%20one%20kind%20of%20place%3F%0A%0A%23%23%20Why%20it%20matters%0A%0ABoth%20are%20districts%20built%20around%20preparing%20for%20government%20exams.%20Comparing%20them%2C%20in%20the%20spirit%20of%20ordinary-city%20comparison%2C%20tests%20whether%20the%20Indian%20case%20is%20unique%20or%20part%20of%20a%20wider%20type.%0A%0A%23%23%20What%20would%20answer%20it%0A%0A%23%23%20Next%20step%0A%0APut%20the%20two%20case%20pages%20side%20by%20side%20and%20write%20down%20the%20three%20things%20that%20look%20the%20same%20and%20the%20three%20that%20do%20not.%0A){.ib-start}
+:::
+
+::: {.ib}
+### Urban villages as student housing: Munirka and Guangzhou
+
+In both Delhi and Guangzhou, older villages swallowed by the city now house students. Comparing them asks who profits, who stays, and how the state treats such places.
+
+- **Already here:** [Munirka and Ber Sarai](../cases/delhi-munirka-ber-sarai.qmd), [Guangzhou HEMC](../cases/guangzhou-hemc.qmd); the [long-term residents guide](../methods/interview-guides/long-term-residents.md).
+- **First step:** Read He 2015 against the Munirka case page and list what you would need to check on the ground.
+- **Read:** [He 2015](https://doi.org/10.1177/0042098014543703); [Roy 2009](https://doi.org/10.1177/1473095208099299)
+
+[Start this idea](https://github.com/jagsi271/Urban/new/main/ideas?filename=urban-villages-student-housing.md&value=---%0Atitle%3A%20%22Urban%20villages%20as%20student%20housing%3A%20Munirka%20and%20Guangzhou%22%0Astatus%3A%20open%0Acreated%3A%202026-12-16%0Asites%3A%20%5B%5D%0Apapers%3A%20%5B10.1177%2F0042098014543703%2C%2010.1177%2F1473095208099299%5D%0Athemes%3A%20%5Bhousing%2C%20comparison%5D%0Adraft%3A%20true%0A---%0A%0A%23%23%20The%20question%0A%0AUrban%20villages%20as%20student%20housing%3A%20Munirka%20and%20Guangzhou%0A%0A%23%23%20Why%20it%20matters%0A%0AIn%20both%20Delhi%20and%20Guangzhou%2C%20older%20villages%20swallowed%20by%20the%20city%20now%20house%20students.%20Comparing%20them%20asks%20who%20profits%2C%20who%20stays%2C%20and%20how%20the%20state%20treats%20such%20places.%0A%0A%23%23%20What%20would%20answer%20it%0A%0A%23%23%20Next%20step%0A%0ARead%20He%202015%20against%20the%20Munirka%20case%20page%20and%20list%20what%20you%20would%20need%20to%20check%20on%20the%20ground.%0A){.ib-start}
+:::
+
+::: {.ib}
+### Do brokers and WhatsApp groups shut first-generation students out?
+
+Finding a room in a coaching district often runs through brokers, online groups and word of mouth. Students without contacts may pay more or end up in worse rooms.
+
+- **Already here:** The [student survey](../methods/surveys/students.md) and [interview guide](../methods/interview-guides/students.md); the [anonymising how-to](../methods/howto/anonymising-field-data.md).
+- **First step:** Add two questions to the student survey: how they found their room, and what they paid to find it.
+- **Read:** [Collins 2010](https://doi.org/10.1016/j.geoforum.2010.06.009); [Ehlenz 2016](https://doi.org/10.1177/1078087415601220)
+
+[Start this idea](https://github.com/jagsi271/Urban/new/main/ideas?filename=brokers-and-first-generation.md&value=---%0Atitle%3A%20%22Do%20brokers%20and%20WhatsApp%20groups%20shut%20first-generation%20students%20out%3F%22%0Astatus%3A%20open%0Acreated%3A%202026-12-16%0Asites%3A%20%5B%5D%0Apapers%3A%20%5B10.1016%2Fj.geoforum.2010.06.009%2C%2010.1177%2F1078087415601220%5D%0Athemes%3A%20%5Bhousing%2C%20access%5D%0Adraft%3A%20true%0A---%0A%0A%23%23%20The%20question%0A%0ADo%20brokers%20and%20WhatsApp%20groups%20shut%20first-generation%20students%20out%3F%0A%0A%23%23%20Why%20it%20matters%0A%0AFinding%20a%20room%20in%20a%20coaching%20district%20often%20runs%20through%20brokers%2C%20online%20groups%20and%20word%20of%20mouth.%20Students%20without%20contacts%20may%20pay%20more%20or%20end%20up%20in%20worse%20rooms.%0A%0A%23%23%20What%20would%20answer%20it%0A%0A%23%23%20Next%20step%0A%0AAdd%20two%20questions%20to%20the%20student%20survey%3A%20how%20they%20found%20their%20room%2C%20and%20what%20they%20paid%20to%20find%20it.%0A){.ib-start}
+:::

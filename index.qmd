@@ -91,6 +91,10 @@ PG and hostel economies, coaching corridors, education cities and land-use chang
 <a class="ws-section" href="ideas/index.html"><b><i class="bi bi-lightbulb"></i> Idea log</b><span>Research questions by status.</span></a>
 <a class="ws-section" href="fieldnotes/index.html"><b><i class="bi bi-journal"></i> Field notes</b><span>Anonymised notes from the field.</span></a>
 <a class="ws-section" href="methods/index.html"><b><i class="bi bi-clipboard-check"></i> Methods kit</b><span>Survey, interview and observation instruments.</span></a>
+<a class="ws-section" href="tools/idea-bank.html"><b><i class="bi bi-stars"></i> Idea bank</b><span>Twelve research questions to start, one click each.</span></a>
+<a class="ws-section" href="timeline/index.html"><b><i class="bi bi-calendar3"></i> Timeline: India</b><span>Fires, court orders and rules, each with its source.</span></a>
+<a class="ws-section" href="tools/add-work.html"><b><i class="bi bi-plus-circle"></i> Add a work</b><span>Paste a DOI: citation, BibTeX, RIS, reading list.</span></a>
+<a class="ws-section" href="tools/flashcards.html"><b><i class="bi bi-card-text"></i> Flashcards</b><span>Test yourself on the glossary terms.</span></a>
 :::
 
 <p style="margin-top:1rem;font-size:.85rem;opacity:.75">[How to edit from a tablet](about/editing.qmd) · [Sources and licences](about/sources.qmd) · [Build status and gaps](about/status.qmd) · <span id="ws-built"></span></p>
