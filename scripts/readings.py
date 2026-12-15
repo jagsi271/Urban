@@ -202,7 +202,7 @@ def cite(rec: dict) -> str:
 
 def build_page(cfg: dict, recs: dict[str, dict], missing: list[str], stamp: str, n_extra: int, n_extra_ok: int) -> str:
     out = ["---", 'title: "Suggested readings"',
-           'description: "Where to start, core books, key papers by theme and neighbouring fields."',
+           'description: "Where to start, core books, key papers by theme, Indian and Global South cases, neighbouring fields, and policy, theses and reports."',
            "toc: true", "---", "",
            "<!-- Built by scripts/readings.py from config/readings.yaml. Edit that file, not this one. -->", "",
            "A guided way into the literature, built on the [seed reading list](index.qmd#seed). Every work here "
@@ -242,6 +242,16 @@ def build_page(cfg: dict, recs: dict[str, dict], missing: list[str], stamp: str,
         out += [f"### {md(th['name'])}", "", md(th.get("why", "")), ""]
         out += [f"- {c}" for c, _ in lines] + [""]
 
+    c = cfg.get("cases") or {}
+    if c.get("groups"):
+        out += ["## Indian and Global South cases", "", md(c.get("intro", "")), ""]
+        for g in c["groups"]:
+            lines = items(g.get("items", []))
+            if not lines:
+                continue
+            out += [f"### {md(g['name'])}", "", md(g.get("why", "")), ""]
+            out += [f"- {cc}<br>{why.strip()}" for cc, why in lines] + [""]
+
     f = cfg.get("fields") or {}
     out += ["## Related fields to explore", "", md(f.get("intro", "")), ""]
     for fd in f.get("items", []):
@@ -251,6 +261,18 @@ def build_page(cfg: dict, recs: dict[str, dict], missing: list[str], stamp: str,
             out += ["Ways in:", ""] + [f"- {c}" for c, _ in lines] + [""]
         if fd.get("journals"):
             out += ["Journals to watch: " + ", ".join(f"*{md(j)}*" for j in fd["journals"]) + ".", ""]
+
+    d = cfg.get("documents") or {}
+    if d.get("items"):
+        out += ["## Policy, law, theses and reports", "", md(d.get("intro", "")), ""]
+        for it in d["items"]:
+            yr = f" ({it['year']})" if it.get("year") else ""
+            when = datetime.strptime(str(it["checked"]), "%Y-%m-%d").strftime("%-d %b %Y") if it.get("checked") else "not yet"
+            out.append(f"- [{md(it['title'])}]({it['url']}){yr}. {md(it.get('by', ''))}. "
+                       f"<span class=\"badge-kind\">{md(it.get('kind', 'Document'))}</span> "
+                       f"<span class=\"checked-on\">checked on the source page {when}</span>"
+                       f"<br>{md(it.get('why', ''))}")
+        out.append("")
 
     out += ["## About this list", "",
             f"Added works last checked: {stamp}. {n_extra_ok} of {n_extra} added works were matched; "
@@ -277,6 +299,8 @@ def main() -> int:
     for sec in ("themes", "fields"):
         for it in (cfg.get(sec) or {}).get("items", []):
             used += it.get("keys", [])
+    for g in (cfg.get("cases") or {}).get("groups", []):
+        used += [it["key"] for it in g.get("items", [])]
     missing = [k for k in used if k not in recs]
 
     # The page's date is the last real lookup, so a daily run with nothing new changes nothing.

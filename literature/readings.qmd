@@ -1,6 +1,6 @@
 ---
 title: "Suggested readings"
-description: "Where to start, core books, key papers by theme and neighbouring fields."
+description: "Where to start, core books, key papers by theme, Indian and Global South cases, neighbouring fields, and policy, theses and reports."
 toc: true
 ---
 
@@ -141,6 +141,17 @@ Who can use the streets around a campus, when, and how they get there.
 - Phadke and Khan (2011). *Why Loiter?: Women and Risk on Mumbai Streets*. [Record](https://openalex.org/W2889116346)
 - Cervero and Kockelman (1997). “Travel demand and the 3Ds: Density, diversity, and design”, *Transportation Research Part D Transport and Environment*. [DOI](https://doi.org/10.1016/s1361-9209(97)00009-6) <span class="badge-new">added</span>
 
+## Indian and Global South cases
+
+Studies of particular places in India and the Global South, closest to the Tier 1 cases. Most are recent and by local researchers, and few are in the core studentification canon yet.
+
+### Studentification in Africa, Latin America and China
+
+Southern cases that test the British model; useful for the Johannesburg and comparison pages.
+
+- Prada (2019). “Understanding studentification dynamics in low-income neighbourhoods: Students as gentrifiers in Concepción (Chile)”, *Urban Studies*. [DOI](https://doi.org/10.1177/0042098018807623)<br>The same team on low-income neighbourhoods; read with the Concepción paper.
+- He (2015). “Consuming urban living in ‘villages in the city’: Studentification in Guangzhou, China”, *Urban Studies*. [DOI](https://doi.org/10.1177/0042098014543703)<br>Students in Guangzhou's urban villages; the closest parallel to Delhi's urban villages.
+
 ## Related fields to explore
 
 Neighbouring fields that the campus–city question draws on. Each has a line on why it matters, one or two ways in, and journals to watch.
@@ -236,9 +247,23 @@ Ways in:
 
 Journals to watch: *Remote Sensing of Environment*, *Computers Environment and Urban Systems*, *Scientific Data*.
 
+## Policy, law, theses and reports
+
+Policy, law, theses and reports. These are not in OpenAlex or Crossref, so each was checked on the issuer's or repository's own page on the date shown.
+
+- [Guidelines for Registration and Regulation of Coaching Center 2024](https://education.gov.in/sites/upload_files/mhrd/files/document-reports/Guideliens_Coaching_Centres_en.pdf) (2024). Department of Higher Education, Ministry of Education, Government of India. <span class="badge-kind">Policy guidelines</span> <span class="checked-on">checked on the source page 15 Dec 2026</span><br>Registration, fire and building safety, one square metre per student and no students under 16; hostels only through fee refunds.
+- [The Rajasthan Coaching Centres (Control and Regulation) Act, 2025 (Act 16 of 2025)](https://prsindia.org/files/bills_acts/acts_states/rajasthan/2025/Act16of2025RJ.pdf) (2025). Government of Rajasthan (copy hosted by PRS Legislative Research). <span class="badge-kind">State law</span> <span class="checked-on">checked on the source page 15 Dec 2026</span><br>The Kota law; district committees, five-hour days, fee rules and a definition of a hostel (ten or more paying students). PRS notes its copy is unofficial; the Gazette is the authority.
+- [Expanding Quality Higher Education through States and State Public Universities](https://niti.gov.in/sites/default/files/2025-02/Expanding-Quality-Higher-Education-through-SPUs.pdf) (2025). NITI Aayog. <span class="badge-kind">Policy report</span> <span class="checked-on">checked on the source page 15 Dec 2026</span><br>Where India's 495 state public universities are and how dense they are by state; includes hostel numbers.
+- [Comparative Study on Financing Schemes for Student Accommodation in Ghana, Kenya, Nigeria and South Africa](https://afd.fr/sites/default/files/2024-06-04-32-25/AHI_AFD%20Student%20Housing_Final%20report.pdf) (2023). Affordable Housing Institute with PSS Urbania, for Agence française de Développement. <span class="badge-kind">Report</span> <span class="checked-on">checked on the source page 15 Dec 2026</span><br>How student housing gets financed in four African countries; a model for asking the same of Indian PGs.
+- [Student Housing in an Education Hub: A Case of Kota, Rajasthan](https://dspace.spab.ac.in/items/17b65d85-4761-46a3-b4bf-4edea01737e6). SPA Bhopal thesis (author and year not shown on the record). <span class="badge-kind">Thesis</span> <span class="checked-on">checked on the source page 15 Dec 2026</span><br>Kota's student housing by survey and mapping; missing fire certificates, 2.4% recreational land, rents near institutes.
+- [Synergizing student led networks and flows in an urban area: a case of Mukherjee Nagar Delhi](https://dspace.spab.ac.in/items/55f853e1-1370-42b2-9d3f-1dc51edc5fdd). SPA Bhopal thesis (author and year not shown on the record). <span class="badge-kind">Thesis</span> <span class="checked-on">checked on the source page 15 Dec 2026</span><br>Mukherjee Nagar's change into a hostel economy, read through student networks.
+- [Envisioning cohesive urban transformation through studentification: a case of old core of Pune](https://dspace.spab.ac.in/items/0661b567-0b64-4430-9b80-0c2093019718). SPA Bhopal thesis (author and year not shown on the record). <span class="badge-kind">Thesis</span> <span class="checked-on">checked on the source page 15 Dec 2026</span><br>Pune's old peths and their coaching classes; heritage, residents and the new metro.
+- [Private Coaching Centres in India: A Document Analysis of JEE-Advanced Preparation Centres on the Lives of Students in Kota](https://brocku.scholaris.ca/items/b1e89376-9788-4e28-8750-956beb484b61). Gurbinder Kaur, Brock University repository (year not shown on the record). <span class="badge-kind">Thesis or student paper</span> <span class="checked-on">checked on the source page 15 Dec 2026</span><br>How Kota's JEE coaching centres organise students' days, from their own documents.
+- [Education as Real Estate: The Commodification of Higher Learning and Peri-Urban Transformation in Sonipat, India](https://pure.jgu.edu.in/id/eprint/10701/) (2025). Ishita Chatterjee and Minati Dash, Progressive City (Planners Network). <span class="badge-kind">Article, not peer reviewed</span> <span class="checked-on">checked on the source page 15 Dec 2026</span><br>Private universities as land buyers around Sonipat; written by researchers at one of them.
+
 ## About this list
 
-Added works last checked: 15 December 2026. 21 of 24 added works were matched; the rest are left off and listed with the reason in `data/derived/readings_check.csv`.
-These keys in `config/readings.yaml` have no checked work, so they are left off: `baldwin2021shadow`, `deshpande2006exclusive`, `kapur2017navigating`.
+Added works last checked: 15 December 2026. 21 of 40 added works were matched; the rest are left off and listed with the reason in `data/derived/readings_check.csv`.
+These keys in `config/readings.yaml` have no checked work, so they are left off: `abegunde2022impacts`, `almohannadi2023sustainable`, `asher2021development`, `baldwin2021shadow`, `deshpande2006exclusive`, `gbadegesin2021studentification`, `gregory2019studentification`, `gregory2020studentification`, `gu2020living`, `gupta2021exposing`, `gupta2021social`, `gupta2025nature`, `kapur2017navigating`, `ladousa2018language`, `padhan2023urban`, `pradatrigo2020cambios`, `rizzo2017why`, `sharma2025engineering`, `tiwari2025analysing`, `visser2019studentification`.
 
 To change the list, edit `config/readings.yaml` (the comments there explain how). The Literature action checks any new work and rebuilds this page.

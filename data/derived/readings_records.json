@@ -536,5 +536,117 @@
   },
   "checked": "2026-12-15",
   "hash": "6563d7bf91a3"
+ },
+ "padhan2023urban": {
+  "verified": false,
+  "verified_by": "",
+  "reason": "not checked yet (offline run)",
+  "record": {},
+  "hash": "49ce4dd32201"
+ },
+ "tiwari2025analysing": {
+  "verified": false,
+  "verified_by": "",
+  "reason": "not checked yet (offline run)",
+  "record": {},
+  "hash": "1b9ce9636bbd"
+ },
+ "ladousa2018language": {
+  "verified": false,
+  "verified_by": "",
+  "reason": "not checked yet (offline run)",
+  "record": {},
+  "hash": "d1ea2416d5b6"
+ },
+ "sharma2025engineering": {
+  "verified": false,
+  "verified_by": "",
+  "reason": "not checked yet (offline run)",
+  "record": {},
+  "hash": "d3d20c4ae6f5"
+ },
+ "gupta2021exposing": {
+  "verified": false,
+  "verified_by": "",
+  "reason": "not checked yet (offline run)",
+  "record": {},
+  "hash": "a7daa3b8c30f"
+ },
+ "gupta2021social": {
+  "verified": false,
+  "verified_by": "",
+  "reason": "not checked yet (offline run)",
+  "record": {},
+  "hash": "e7b8955454a7"
+ },
+ "gupta2025nature": {
+  "verified": false,
+  "verified_by": "",
+  "reason": "not checked yet (offline run)",
+  "record": {},
+  "hash": "2a906293f27f"
+ },
+ "rizzo2017why": {
+  "verified": false,
+  "verified_by": "",
+  "reason": "not checked yet (offline run)",
+  "record": {},
+  "hash": "ecb99bba1054"
+ },
+ "almohannadi2023sustainable": {
+  "verified": false,
+  "verified_by": "",
+  "reason": "not checked yet (offline run)",
+  "record": {},
+  "hash": "6ff67c0fb047"
+ },
+ "visser2019studentification": {
+  "verified": false,
+  "verified_by": "",
+  "reason": "not checked yet (offline run)",
+  "record": {},
+  "hash": "10764995d77c"
+ },
+ "gregory2019studentification": {
+  "verified": false,
+  "verified_by": "",
+  "reason": "not checked yet (offline run)",
+  "record": {},
+  "hash": "69de5bc551b6"
+ },
+ "gregory2020studentification": {
+  "verified": false,
+  "verified_by": "",
+  "reason": "not checked yet (offline run)",
+  "record": {},
+  "hash": "f63cc64decf7"
+ },
+ "gbadegesin2021studentification": {
+  "verified": false,
+  "verified_by": "",
+  "reason": "not checked yet (offline run)",
+  "record": {},
+  "hash": "c01d4d1f4634"
+ },
+ "abegunde2022impacts": {
+  "verified": false,
+  "verified_by": "",
+  "reason": "not checked yet (offline run)",
+  "record": {},
+  "hash": "25748a884c91"
+ },
+ "pradatrigo2020cambios": {
+  "verified": false,
+  "verified_by": "",
+  "reason": "not checked yet (offline run)",
+  "record": {},
+  "hash": "694977a5332b"
+ },
+ "asher2021development": {
+  "verified": false,
+  "verified_by": "",
+  "reason": "not checked yet (offline run)",
+  "record": {},
+  "hash": "718763faf5c4"
  }
 }

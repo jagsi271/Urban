@@ -103,7 +103,7 @@ themes:
       keys: [smith1979toward, slater2006eviction, roy2009why, goldman2011speculative, benjamin2008occupancy, watson2009planned]
     - name: Land use and change measured from above
       why: The basis for the built-up and night-light charts on the case pages.
-      keys: [pesaresi2016operating, elvidge2017viirs, henderson2012measuring, li2020harmonized]
+      keys: [pesaresi2016operating, elvidge2017viirs, henderson2012measuring, li2020harmonized, asher2021development]
     - name: Gender, safety and moving around
       why: Who can use the streets around a campus, when, and how they get there.
       keys: [phadke2011why, cervero1997travel]
@@ -148,6 +148,126 @@ fields:
 
 # Works not in the seed list. Checked against OpenAlex, then Crossref. The DOI, when given, is a hint
 # that is checked, never trusted on its own. `kind: book` only changes how the entry is shown.
+
+# Added 15 Dec 2026 (research pipeline, round 2). Keys can be seed keys or extras.
+cases:
+  intro: >-
+    Studies of particular places in India and the Global South, closest to the Tier 1 cases. Most
+    are recent and by local researchers, and few are in the core studentification canon yet.
+  groups:
+    - name: Coaching towns, PGs and student rentals in India
+      why: The housing and street-level side of the coaching economy, from Delhi NCR to Dehradun.
+      items:
+        - key: padhan2023urban
+          why: Field survey of migrant students' rented rooms in Delhi NCR; rents, crowding and landlords.
+        - key: tiwari2025analysing
+          why: What students want from rentals near an institute in Dehradun; argues for purpose-built housing.
+        - key: ladousa2018language
+          why: Coaching centres in Delhi and Varanasi through the language of the exam; English as the product.
+        - key: sharma2025engineering
+          why: An ethnography of a Delhi engineering coaching institute moving online during COVID-19.
+        - key: gupta2021exposing
+          why: How tutoring centres copy schools to win trust; fieldwork in Dehradun.
+        - key: gupta2021social
+          why: Companion paper on why parents and students see tutoring as legitimate.
+        - key: gupta2025nature
+          why: A scoping review of three decades of work on India's tutoring industry; a map of the field.
+    - name: Education cities and private campuses
+      why: Planned education zones and private campus clusters as real-estate and planning projects.
+      items:
+        - key: rizzo2017why
+          why: A sceptical reading of Qatar's knowledge megaprojects, Education City included.
+        - key: almohannadi2023sustainable
+          why: Transit-oriented development around Doha's Education City metro station, measured.
+    - name: Studentification in Africa, Latin America and China
+      why: Southern cases that test the British model; useful for the Johannesburg and comparison pages.
+      items:
+        - key: visser2019studentification
+          why: Stellenbosch, a university town where student housing drives the land market.
+        - key: gregory2019studentification
+          why: Braamfontein, Johannesburg; private student residences and student lifestyle as a product.
+        - key: gregory2020studentification
+          why: An overview chapter on studentification and urban change across South Africa.
+        - key: gbadegesin2021studentification
+          why: Who governs student housing in South Africa, and the conflicts between universities, cities and landlords.
+        - key: abegunde2022impacts
+          why: Ile-Ife, Nigeria; how residents weigh the costs and gains of students next door.
+        - key: pradatrigo2020cambios
+          why: Two neighbourhoods in Concepción, Chile; weakened ties and a new student rental market (in Spanish).
+        - key: prada2019understanding
+          why: The same team on low-income neighbourhoods; read with the Concepción paper.
+        - key: he2015consuming
+          why: Students in Guangzhou's urban villages; the closest parallel to Delhi's urban villages.
+        - key: gu2020living
+          why: Students living off campus in Beijing.
+
+# Documents that are not journal works: policy, law, theses and reports. They are checked on the
+# issuer's or repository's own page (not in OpenAlex or Crossref); `checked` is that date.
+documents:
+  intro: >-
+    These are not journal works and are not in OpenAlex or Crossref, so each was checked
+    on the issuer's or repository's own page on the date shown.
+  items:
+    - title: Guidelines for Registration and Regulation of Coaching Center 2024
+      by: Department of Higher Education, Ministry of Education, Government of India
+      year: 2024
+      kind: Policy guidelines
+      url: https://education.gov.in/sites/upload_files/mhrd/files/document-reports/Guideliens_Coaching_Centres_en.pdf
+      checked: '2026-12-15'
+      why: Registration, fire and building safety, one square metre per student and no students under 16; hostels only through fee refunds.
+    - title: The Rajasthan Coaching Centres (Control and Regulation) Act, 2025 (Act 16 of 2025)
+      by: Government of Rajasthan (copy hosted by PRS Legislative Research)
+      year: 2025
+      kind: State law
+      url: https://prsindia.org/files/bills_acts/acts_states/rajasthan/2025/Act16of2025RJ.pdf
+      checked: '2026-12-15'
+      why: The Kota law; district committees, five-hour days, fee rules and a definition of a hostel (ten or more paying students). PRS notes its copy is unofficial; the Gazette is the authority.
+    - title: Expanding Quality Higher Education through States and State Public Universities
+      by: NITI Aayog
+      year: 2025
+      kind: Policy report
+      url: https://niti.gov.in/sites/default/files/2025-02/Expanding-Quality-Higher-Education-through-SPUs.pdf
+      checked: '2026-12-15'
+      why: Where India's 495 state public universities are and how dense they are by state; includes hostel numbers.
+    - title: Comparative Study on Financing Schemes for Student Accommodation in Ghana, Kenya, Nigeria and South Africa
+      by: Affordable Housing Institute with PSS Urbania, for Agence française de Développement
+      year: 2023
+      kind: Report
+      url: https://afd.fr/sites/default/files/2024-06-04-32-25/AHI_AFD%20Student%20Housing_Final%20report.pdf
+      checked: '2026-12-15'
+      why: How student housing gets financed in four African countries; a model for asking the same of Indian PGs.
+    - title: "Student Housing in an Education Hub: A Case of Kota, Rajasthan"
+      by: SPA Bhopal thesis (author and year not shown on the record)
+      kind: Thesis
+      url: https://dspace.spab.ac.in/items/17b65d85-4761-46a3-b4bf-4edea01737e6
+      checked: '2026-12-15'
+      why: Kota's student housing by survey and mapping; missing fire certificates, 2.4% recreational land, rents near institutes.
+    - title: "Synergizing student led networks and flows in an urban area: a case of Mukherjee Nagar Delhi"
+      by: SPA Bhopal thesis (author and year not shown on the record)
+      kind: Thesis
+      url: https://dspace.spab.ac.in/items/55f853e1-1370-42b2-9d3f-1dc51edc5fdd
+      checked: '2026-12-15'
+      why: Mukherjee Nagar's change into a hostel economy, read through student networks.
+    - title: "Envisioning cohesive urban transformation through studentification: a case of old core of Pune"
+      by: SPA Bhopal thesis (author and year not shown on the record)
+      kind: Thesis
+      url: https://dspace.spab.ac.in/items/0661b567-0b64-4430-9b80-0c2093019718
+      checked: '2026-12-15'
+      why: Pune's old peths and their coaching classes; heritage, residents and the new metro.
+    - title: "Private Coaching Centres in India: A Document Analysis of JEE-Advanced Preparation Centres on the Lives of Students in Kota"
+      by: Gurbinder Kaur, Brock University repository (year not shown on the record)
+      kind: Thesis or student paper
+      url: https://brocku.scholaris.ca/items/b1e89376-9788-4e28-8750-956beb484b61
+      checked: '2026-12-15'
+      why: How Kota's JEE coaching centres organise students' days, from their own documents.
+    - title: "Education as Real Estate: The Commodification of Higher Learning and Peri-Urban Transformation in Sonipat, India"
+      by: Ishita Chatterjee and Minati Dash, Progressive City (Planners Network)
+      year: 2025
+      kind: Article, not peer reviewed
+      url: https://pure.jgu.edu.in/id/eprint/10701/
+      checked: '2026-12-15'
+      why: Private universities as land buyers around Sonipat; written by researchers at one of them.
+
 extras:
   - {key: robinson2011cities, au: Robinson, year: 2011, title: "Cities in a world of cities: the comparative gesture", doi: 10.1111/j.1468-2427.2010.00982.x}
   - {key: baldwin2021shadow, au: Baldwin, year: 2021, title: "In the Shadow of the Ivory Tower: How Universities Are Plundering Our Cities"}
@@ -173,3 +293,19 @@ extras:
   - {key: datta2015new, au: Datta, year: 2015, title: "New urban utopias of postcolonial India: 'Entrepreneurial urbanization' in Dholera smart city, Gujarat", doi: 10.1177/2043820614565748}
   - {key: mcfarlane2010comparative, au: McFarlane, year: 2010, title: "The comparative city: knowledge, learning, urbanism", doi: 10.1111/j.1468-2427.2010.00917.x}
   - {key: small2009how, au: Small, year: 2009, title: "'How many cases do I need?': On science and the logic of case selection in field-based research", doi: 10.1177/1466138108099586}
+  - {key: padhan2023urban, au: Padhan, year: 2023, title: "Urban Housing for Migrant Students in India: Field-based Evidence from the National Capital Region", doi: 10.1177/09737030231175283}
+  - {key: tiwari2025analysing, au: Tiwari, year: 2025, title: "Analysing Student Housing Preferences and Urban Impact in Dehradun, India", doi: 10.14246/irspsd.13.4_100}
+  - {key: ladousa2018language, au: LaDousa, year: 2018, title: "Language medium and a high-stakes test: Language ideology and coaching centers in North India", doi: 10.1515/ijsl-2018-0025}
+  - {key: sharma2025engineering, au: Sharma, year: 2025, title: "Engineering Coaching Industry and Popular Media: Emerging Forms during the COVID-19 Pandemic in Delhi"}
+  - {key: gupta2021exposing, au: Gupta, year: 2021, title: "Exposing the 'shadow': an empirical scrutiny of the 'shadowing process' of private tutoring in India", doi: 10.1080/00131911.2021.1931038}
+  - {key: gupta2021social, au: Gupta, year: 2021, title: "Social legitimacy of private tutoring: an investigation of institutional and affective educational practices in India", doi: 10.1080/01596306.2020.1868978}
+  - {key: gupta2025nature, au: Gupta, year: 2025, title: "The nature and extent of heterogeneity of India's shadow education industry: a scoping review", doi: 10.1007/978-3-658-47630-4_8}
+  - {key: rizzo2017why, au: Rizzo, year: 2017, title: "Why Knowledge Megaprojects Will Fail to Transform Gulf Countries in Post-Carbon Economies: The Case of Qatar", doi: 10.1080/10630732.2017.1311569}
+  - {key: almohannadi2023sustainable, au: Al-Mohannadi, year: 2023, title: "Sustainable Status Assessment of the Transit-Oriented Development in Doha's Education City", doi: 10.3390/su15031913}
+  - {key: visser2019studentification, au: Visser, year: 2019, title: "Studentification in Stellenbosch, South Africa"}
+  - {key: gregory2019studentification, au: Gregory, year: 2019, title: "Studentification and commodification of student lifestyle in Braamfontein, Johannesburg"}
+  - {key: gregory2020studentification, au: Gregory, year: 2020, title: "Studentification and Urban Change in South Africa"}
+  - {key: gbadegesin2021studentification, au: Gbadegesin, year: 2021, title: "Studentification and governance in South Africa: dependencies and conflicts", doi: 10.1016/j.landusepol.2021.105639}
+  - {key: abegunde2022impacts, au: Abegunde, year: 2022, title: "Impacts and acceptance of studentification in Ile-Ife, Nigeria", doi: 10.1007/s10901-022-09935-3}
+  - {key: pradatrigo2020cambios, au: Prada-Trigo, year: 2020, title: "Cambios barriales como consecuencia de la llegada de estudiantes universitarios en dos sectores de Concepción-Chile"}
+  - {key: asher2021development, au: Asher, year: 2021, title: "Development research at high geographic resolution: an analysis of night lights, firms, and poverty in India using the SHRUG open data platform"}
