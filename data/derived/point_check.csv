@@ -99,11 +99,6 @@ johannesburg-braamfontein/braamfontein,Braamfontein,Braamfontein,3,Braamfontein 
 dubai-knowledge-park/knowledge-park,Dubai Knowledge Park,Dubai Knowledge Park,1,COTTI COFFEE -Dubai Knowledge Park,node/13119210230,amenity=cafe,25.103061,55.163064,340,True
 dubai-knowledge-park/knowledge-park,Dubai Knowledge Park,Dubai Knowledge Park,2,قرية المعرفة / Dubai Knowledge Park,node/13264966064,place=neighbourhood,25.103133,55.163622,354,True
 dubai-knowledge-park/academic-city,Dubai International Academic City,Academic City,1,المدينة الأكاديمية / Academic City,node/8143204834,place=suburb,25.132542,55.435467,1582,False
-melbourne-pbsa/carlton-cbd-north,Carlton – CBD north,Carlton – CBD north,,,,,,,,False
-sydney-pbsa/camperdown,Camperdown – Redfern,Camperdown – Redfern,,,,,,,,False
-sydney-pbsa/kensington,Kensington,Kensington,1,Kensington Physiotherapy,node/9903749243,,-33.915811,151.228102,298,False
-sydney-pbsa/kensington,Kensington,Kensington,2,"Kensington, Day Avenue nr Anzac Parade",node/1958239590,,-33.917809,151.225941,475,False
-sydney-pbsa/kensington,Kensington,Kensington,3,Kensington,relation/3704494,place=suburb,-33.915697,151.225339,542,False
 leeds-headingley/headingley,Headingley,Headingley,1,Headingley Lane Bainbrigge Road,node/496716230,,53.819615,-1.576257,65,True
 leeds-headingley/headingley,Headingley,Headingley,2,Headingley Parish Hall,way/177826752,amenity=community_centre,53.819059,-1.577262,106,True
 leeds-headingley/headingley,Headingley,Headingley,3,Headingley Parish Hall,way/177826752,amenity=community_centre,53.819052,-1.577252,107,True
@@ -120,3 +115,12 @@ berkeley/uc-berkeley,UC Berkeley – Southside,"University of California, Berkel
 ann-arbor/umich-central,"University of Michigan, Central Campus",University of Michigan,1,University of Michigan Student Legal Services,node/13812244101,office=lawyer,42.278841,-83.739977,188,True
 ann-arbor/umich-central,"University of Michigan, Central Campus",University of Michigan,2,University of Michigan,relation/3990210,amenity=university,42.27972,-83.735957,255,True
 ann-arbor/umich-central,"University of Michigan, Central Campus",University of Michigan,3,University of Michigan Museum of Art,way/154202613,tourism=museum,42.275509,-83.73974,312,True
+melbourne-pbsa/carlton-cbd-north,Carlton – CBD north,Carlton – CBD north,,,,,,,,False
+sydney-pbsa/camperdown,Camperdown – Redfern,Camperdown – Redfern,,,,,,,,False
+sydney-pbsa/kensington,Kensington,Kensington,1,Kensington Physiotherapy,node/9903749243,,-33.915811,151.228102,298,False
+sydney-pbsa/kensington,Kensington,Kensington,2,"Kensington, Day Avenue nr Anzac Parade",node/1958239590,,-33.917809,151.225941,475,False
+sydney-pbsa/kensington,Kensington,Kensington,3,Kensington,relation/3704494,place=suburb,-33.915697,151.225339,542,False
+guangzhou-hemc/xiaoguwei,Xiaoguwei island,Xiaoguwei island,1,小谷围岛 / Xiaoguwei Island,relation/6900823,place=island,23.057122,113.385496,561,False
+shanghai-songjiang/songjiang-university-town,Songjiang University Town,Songjiang University Town,1,松江大学城 / Songjiang University Town,way/107039362,,31.05614,121.228178,1861,False
+shanghai-songjiang/songjiang-university-town,Songjiang University Town,Songjiang University Town,2,松江大学城 / Songjiang University Town,way/107039362,,31.05619,121.228176,1863,False
+shanghai-songjiang/songjiang-university-town,Songjiang University Town,Songjiang University Town,3,松江大学城 / Songjiang University Town,node/4545332963,,31.057239,121.228518,1939,False

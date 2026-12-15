@@ -355,6 +355,29 @@
     1000,
     2000
    ]
+  },
+  "CN": {
+   "source": "OpenStreetMap extract from Geofabrik (https://download.geofabrik.de/asia/china/guangdong-latest.osm.pbf, https://download.geofabrik.de/asia/china/shanghai-latest.osm.pbf)",
+   "osm_snapshot": "2026-12-13T21:20:59Z",
+   "processed_at": "2026-12-14 23:50 UTC",
+   "features_read": 662566,
+   "features_by_group": {
+    "student_housing": 7465,
+    "eateries": 25213,
+    "stationery_photocopy": 279,
+    "libraries_reading_rooms": 1043,
+    "coaching": 124,
+    "transit_stops": 101147
+   },
+   "points": {
+    "anchors": 2,
+    "tier2": 14
+   },
+   "buffers_m": [
+    500,
+    1000,
+    2000
+   ]
   }
  }
 }
