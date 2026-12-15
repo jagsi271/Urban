@@ -117,6 +117,9 @@ def check_extras(extras: list[dict], offline: bool) -> tuple[dict[str, dict], li
                 seen_doi.add(rec["doi"])
             rec["verified_by"] = res["verified_by"]
             rec["seed"] = False
+            if w.get("kind") == "book":
+                rec["type"] = "book"
+                rec["container"] = ""
             records[w["key"]] = rec
         rows.append({"key": w["key"], "verified": "yes" if ok else "no", "verified_by": res["verified_by"],
                      "reason": "duplicate of an earlier entry" if dup else res["reason"],

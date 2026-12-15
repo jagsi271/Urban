@@ -4,7 +4,7 @@ baldwin2021shadow,no,,no close match in OpenAlex or Crossref,In the Shadow of th
 haar2011city,yes,OpenAlex,title match 1.00,The City as Campus: Urbanism and Higher Education in Chicago,The City as Campus: Urbanism and Higher Education in Chicago,2011,10.5749/minnesota/9780816665648.001.0001,W4252541268
 kapur2017navigating,no,,no close match in OpenAlex or Crossref,Navigating the Labyrinth: Perspectives on India's Higher Education,,,,
 smith1996new,yes,OpenAlex,title match 1.00,The New Urban Frontier: Gentrification and the Revanchist City,The new urban frontier : gentrification and the revanchist city,1996,,W1499479468
-logan1987urban,yes,OpenAlex,title match 1.00,Urban Fortunes: The Political Economy of Place,Urban Fortunes: The Political Economy of Place,1987,,W2026983239
+logan1987urban,no,,not checked yet (offline run),Urban Fortunes: The Political Economy of Place,,,,
 bose2015universities,yes,OpenAlex,DOI found in OpenAlex,Universities and the redevelopment politics of the neoliberal city,Universities and the redevelopment politics of the neoliberal city,2014,10.1177/0042098014550950,W2155440193
 peck2005struggling,yes,OpenAlex,DOI found in OpenAlex,Struggling with the creative class,Struggling with the Creative Class,2005,10.1111/j.1468-2427.2005.00620.x,W2110903858
 deshpande2006exclusive,no,,no close match in OpenAlex or Crossref,"Exclusive Inequalities: Merit, Caste and Discrimination in Indian Higher Education Today",,,,
@@ -13,7 +13,6 @@ watson2009planned,yes,OpenAlex,DOI found in OpenAlex,'The planned city sweeps th
 henderson2012measuring,yes,OpenAlex,DOI found in OpenAlex,Measuring economic growth from outer space,Measuring Economic Growth from Outer Space,2012,10.1257/aer.102.2.994,W3125333792
 li2020harmonized,yes,OpenAlex,DOI found in OpenAlex,A harmonized global nighttime light dataset 1992–2018,A harmonized global nighttime light dataset 1992–2018,2020,10.1038/s41597-020-0510-y,W3033973892
 cervero1997travel,yes,OpenAlex,DOI found in OpenAlex,"Travel demand and the 3Ds: density, diversity, and design","Travel demand and the 3Ds: Density, diversity, and design",1997,10.1016/s1361-9209(97)00009-6,W1987233492
-wirth1938urbanism,yes,OpenAlex,DOI found in OpenAlex,Urbanism as a way of life,Urbanism as a Way of Life,1938,10.4324/9781003519508-16,W2092596755
 zukin1987gentrification,yes,OpenAlex,DOI found in OpenAlex,Gentrification: culture and capital in the urban core,Gentrification: Culture And Capital In The Urban Core,1987,10.1146/annurev.so.13.080187.001021,W2097009770
 anselin1997local,yes,OpenAlex,DOI found in OpenAlex,Local geographic spillovers between university research and high technology innovations,Local Geographic Spillovers between University Research and High Technology Innovations,1997,10.1006/juec.1997.2032,W2155918720
 moretti2004estimating,yes,OpenAlex,DOI found in OpenAlex,Estimating the social return to higher education: evidence from longitudinal and repeated cross-sectional data,Estimating the social return to higher education: evidence from longitudinal and repeated cross-sectional data,2003,10.1016/j.jeconom.2003.10.015,W2890818893
@@ -23,5 +22,4 @@ marginson2011higher,yes,OpenAlex,DOI found in OpenAlex,Higher education and publ
 harvey1989managerialism,yes,OpenAlex,DOI found in OpenAlex,From managerialism to entrepreneurialism: the transformation in urban governance in late capitalism,From Managerialism to Entrepreneurialism: The Transformation in Urban Governance in Late Capitalism,1989,10.1080/04353684.1989.11879583,W2069072514
 datta2015new,yes,OpenAlex,DOI found in OpenAlex,"New urban utopias of postcolonial India: 'Entrepreneurial urbanization' in Dholera smart city, Gujarat","New urban utopias of postcolonial India: ‘Entrepreneurial urbanization’ in Dholera smart city, Gujarat",2015,10.1177/2043820614565748,W2152746086
 mcfarlane2010comparative,yes,OpenAlex,DOI found in OpenAlex,"The comparative city: knowledge, learning, urbanism","The Comparative City: Knowledge, Learning, Urbanism",2010,10.1111/j.1468-2427.2010.00917.x,W2117846280
-flyvbjerg2006five,yes,OpenAlex,DOI found in OpenAlex,Five misunderstandings about case-study research,Five Misunderstandings About Case-Study Research,2004,10.18261/issn1504-2928-2004-02-02,W2174253539
 small2009how,yes,OpenAlex,DOI found in OpenAlex,'How many cases do I need?': On science and the logic of case selection in field-based research,`How many cases do I need?': On science and the logic of case selection in field-based research,2009,10.1177/1466138108099586,W2168033482

@@ -88,29 +88,11 @@
   "hash": "0e7e60f11dbd"
  },
  "logan1987urban": {
-  "verified": true,
-  "verified_by": "OpenAlex",
-  "reason": "title match 1.00",
-  "record": {
-   "title": "Urban Fortunes: The Political Economy of Place",
-   "authors": [
-    "John R. Logan",
-    "Harvey Luskin Molotch"
-   ],
-   "year": 1987,
-   "doi": "",
-   "type": "article",
-   "container": "University of Michigan Library Repository",
-   "publisher": "",
-   "volume": "",
-   "issue": "",
-   "first_page": "",
-   "last_page": "",
-   "openalex_id": "W2026983239",
-   "oa_url": ""
-  },
-  "checked": "2026-12-15",
-  "hash": "bfcaa2c31d10"
+  "verified": false,
+  "verified_by": "",
+  "reason": "not checked yet (offline run)",
+  "record": {},
+  "hash": "cd1ddc019d22"
  },
  "bose2015universities": {
   "verified": true,
@@ -293,30 +275,6 @@
   },
   "checked": "2026-12-15",
   "hash": "562d6e38776c"
- },
- "wirth1938urbanism": {
-  "verified": true,
-  "verified_by": "OpenAlex",
-  "reason": "DOI found in OpenAlex",
-  "record": {
-   "title": "Urbanism as a Way of Life",
-   "authors": [
-    "Louis Wirth"
-   ],
-   "year": 1938,
-   "doi": "10.4324/9781003519508-16",
-   "type": "book-chapter",
-   "container": "Routledge eBooks",
-   "publisher": "Routledge",
-   "volume": "44",
-   "issue": "1",
-   "first_page": "114",
-   "last_page": "123",
-   "openalex_id": "W2092596755",
-   "oa_url": ""
-  },
-  "checked": "2026-12-15",
-  "hash": "2f01f2306cf8"
  },
  "zukin1987gentrification": {
   "verified": true,
@@ -536,30 +494,6 @@
   },
   "checked": "2026-12-15",
   "hash": "75fa72345ec4"
- },
- "flyvbjerg2006five": {
-  "verified": true,
-  "verified_by": "OpenAlex",
-  "reason": "DOI found in OpenAlex",
-  "record": {
-   "title": "Five Misunderstandings About Case-Study Research",
-   "authors": [
-    "Bent Flyvbjerg"
-   ],
-   "year": 2004,
-   "doi": "10.18261/issn1504-2928-2004-02-02",
-   "type": "article",
-   "container": "Sosiologisk tidsskrift",
-   "publisher": "Scandinavian University Press/Universitetsforlaget",
-   "volume": "12",
-   "issue": "2",
-   "first_page": "117",
-   "last_page": "142",
-   "openalex_id": "W2174253539",
-   "oa_url": "https://vbn.aau.dk/da/publications/274af220-73cb-11db-abfe-000ea68e967b"
-  },
-  "checked": "2026-12-15",
-  "hash": "984739f568fe"
  },
  "small2009how": {
   "verified": true,
