@@ -80,6 +80,7 @@ Q39059936,Acheng Rangmanpa College,C-16349,college,college,West Garo Hills distr
 Q4673648,Achhruram Memorial College,C-44790,college,college,Purulia district,1975,23.3321,86.365268,0.0097831756223166,no,coordinate precision 0.0097831756223166 deg,IN
 Q89533256,"Action For Autism National Centre For Autism India, Delhi",C-56672,college,college,Delhi district,1994,28.544119,77.293502,1e-05,yes,,IN
 Q85822855,Ad Bili Gowda First Grade College,C-17395,college,college,Mandya district,1992,12.715381,76.955797,1e-05,yes,,IN
+Q4678404,Adaikalamatha College,C-35777,college,college,Thanjavur,1988,10.721895,79.049689,2.77777777778e-06,yes,,IN
 Q19881671,Adamas University,U-0857,university,state private university,Kolkata district; West Bengal,2014,22.738303,88.456591,0.0097401589709737,no,coordinate precision 0.0097401589709737 deg,IN
 Q124079580,Adani University,U-1206,university,state private university,Ahmedabad district,2022,23.156505,72.544466,1e-06,yes,,IN
 Q95183862,"Adarsh Satyendra Mahavidyalaya, Lucknow",C-51065,college,college,Lucknow district,2011,27.014011,80.739231,1e-05,yes,,IN
@@ -103,7 +104,7 @@ Q88765067,"Adivasi Arts and Commerce College, Mahisagar",C-5846,college,college,
 Q84013924,Adventist College of Nursing,C-40127,college,college,Bengaluru Urban district,2006,13.007176,77.672007,1e-05,yes,,IN
 Q84013926,Adwika Institute of Nursing,C-61841,college,college,Bengaluru Urban district,,12.953614,77.495744,1e-05,yes,,IN
 Q85822857,Aet College of Education,C-17429,college,college,Mandya district,2004,12.532383,76.908646,1e-05,yes,,IN
-Q4691382,Agartala Government Medical College,C-9587,college,medical college in India,Agartala,2005,23.860433,91.292754,1e-07,yes,several coordinates on Wikidata,IN
+Q4691382,Agartala Government Medical College & Govind Ballabh Pant Hospital,C-9587,college,medical college in India,Agartala,2005,23.860433,91.292754,1e-07,yes,several coordinates on Wikidata,IN
 Q87814749,Agarwal Vidya Vihar English Medium College,C-58349,college,college,Surat district,2017,21.136011,72.774827,1e-05,yes,,IN
 Q4692447,Aghorekamini Prakashchandra Mahavidyalaya,C-44736,college,college,Hooghly district,1959,22.939817,87.690533,2.7777777777778e-06,yes,,IN
 Q60753844,Agnel Institute of Technology and Design,C-46329,college,academic institution,,2012,15.5975,73.7943,0.0093266118539422,no,coordinate precision 0.0093266118539422 deg,IN
@@ -444,7 +445,6 @@ Q24907249,Bandwan Mahavidyalaya,C-44659,college,college,West Bengal,2010,22.8875
 Q24913239,Baneswar Sarathibala Mahavidyalaya,C-45786,college,college,Cooch Behar district,2008,26.408775,89.476022,1e-07,yes,,IN
 Q4855008,Bangabasi College,C-12006,college,college,"Ward No. 49, Kolkata Municipal Corporation",1887,22.5693,88.3683,0.0097281754683225,no,coordinate precision 0.0097281754683225 deg,IN
 Q4855006,Bangabasi Evening College,C-11890,college,college,"Ward No. 49, Kolkata Municipal Corporation",1965,22.569089,88.368306,2.7777777777778e-06,yes,,IN
-Q4855007,Bangabasi Morning College,C-11960,college,college,"Ward No. 49, Kolkata Municipal Corporation",1965,22.569183,88.368336,2.77777777778e-06,yes,,IN
 Q84013945,Bangalore Baptist College of Nursing,C-56705,college,college,Bengaluru Urban district,2011,13.034795,77.587194,1e-05,yes,,IN
 Q84013948,Bangalore City College of Nursing,C-47418,college,college,Bengaluru Urban district,2004,13.026516,77.638991,1e-05,yes,,IN
 Q85093601,Bangalore College of Education,C-20979,college,college,Bengaluru Urban district,2004,12.812136,77.706261,1e-05,yes,,IN
@@ -666,8 +666,8 @@ Q85837857,"Capital College of Higher Education, Kohima",C-16694,college,college,
 Q85943724,Capt. Williamson Memorial College,C-16338,college,college,South Garo Hills district,,25.213791,90.629128,1e-05,yes,,IN
 Q95183955,"Career College of Management and Education, Vikas Nagar",C-12824,college,college,Lucknow district,2007,26.893072,80.963758,1e-05,yes,,IN
 Q95183966,"Career Convent Girls Degree College, Vikas Nagar",C-12782,college,college,Lucknow district,2004,26.881209,80.912153,1e-05,yes,,IN
-Q30638570,Career Point University,U-0925,university,state private university,Kota district,2012,25.013794,75.915053,2.7777777777778e-06,yes,,IN
 Q48441453,Career Point University,U-0694,university,state private university,Hamirpur district,2012,31.621864,76.623197,2.7777777777778e-06,yes,,IN
+Q30638570,Career Point University,U-0925,university,state private university,Kota district,2012,25.013794,75.915053,2.7777777777778e-06,yes,,IN
 Q88781333,Carmel College of Arts Science and Commerce For Women,C-33103,college,college,South Goa District,1964,15.310748,73.943311,1e-05,yes,,IN
 Q19457551,Carmel College of Engineering and Technology Alappuzha,C-51002,college,college; engineering school,Alappuzha district,2014,9.4383,76.3441,0.0091064287145271,no,coordinate precision 0.0091064287145271 deg,IN
 Q85647832,"Carmel College, Modankaup",C-16955,college,college,Dakshina Kannada district,2010,12.888696,75.017078,1e-05,yes,,IN
@@ -968,7 +968,7 @@ Q42292975,"Dr. Ambedkar College, Nagpur",C-18864,college,college,Nagpur,1964,21.
 Q84998343,Dr. Ambedkar First Grade College (evening),C-20617,college,college,Bengaluru Urban district,1979,12.969736,77.638745,1e-05,yes,,IN
 Q19891371,Dr. Ambedkar Memorial Institute of Information Technology and Management Science,C-30164,college,college; university,Rourkela; Sundargarh district,2001,22.2592,84.9011,0.0097064829355839,no,coordinate precision 0.0097064829355839 deg,IN
 Q84014003,"Dr. B R Ambedkar Medical College, Bengaluru",C-40195,college,college,Bengaluru Urban district,1998,13.023172,77.61196,1e-05,yes,,IN
-Q14956989,"Dr. B. R. Ambedkar Institute of Technology, Sri Vijaya Puram",C-6528,college,,,1984,11.635658,92.717078,2.7777777777778e-06,yes,,IN
+Q14956989,"Dr. B. R. Ambedkar Institute of Technology, Sri Vijaya Puram",C-6528,college,university of technology,,1984,11.635658,92.717078,2.7777777777778e-06,yes,,IN
 Q17078139,Dr. B. R. Ambedkar National Law University,U-1070,university,state public university,Sonipat; Sonipat district,2012,28.94554,77.105242,2.7777777777778e-09,yes,,IN
 Q4754374,Dr. B. R. Ambedkar Open University,U-0007,university,university,Hyderabad,1982,17.431578,78.395117,2.7777777777778e-06,yes,,IN
 Q4741189,"Dr. B. R. Ambedkar University, Delhi",U-0097,university,state public university,Delhi; North Delhi district,2007,28.664167,77.2325,0.00027777777777778,yes,,IN
@@ -1770,6 +1770,7 @@ Q5897746,Hooghly Women's College,C-44701,college,women's college,Hooghly distric
 Q85823415,"Hoysaleshwara First Grade College, Arsikere",C-17465,college,college,Hassan district,1970,13.3096,76.261654,1e-05,yes,,IN
 Q5923416,Hrangbana College,C-8306,college,college,Aizawl district,1980,23.740839,92.716281,1e-06,yes,,IN
 Q96380192,Hyderabad (SIND) National Collegiate University,U-1151,university,state public university,Mumbai; Mumbai City district,2019,18.975,72.825833,0.00027777777777778,yes,,IN
+Q143366821,Hyderabad School of Business,C-62405; C-74112,college,college; educational institution,Hyderabad; Telangana,1993,17.40719,78.44001,1e-05,yes,several coordinates on Wikidata,IN
 Q89317876,"Hydro Engineering College, Bilaspur",C-60267,college,college,Kangra district,2017,32.085553,76.395209,1e-05,yes,,IN
 Q87991498,I. D. Patel College of Education,C-6018,college,college,Ahmedabad district,2007,23.080681,72.531765,1e-05,yes,,IN
 Q7260302,I. K. Gujral Punjab Technical University,U-0382,university,state public university; university,Kapurthala district; Punjab,1997,31.352847,75.459564,2.7777777777778e-06,yes,,IN
@@ -2166,7 +2167,7 @@ Q61801453,KMCT College Of Engineering For Women,C-8221,college,college; engineer
 Q134664090,KN University,U-1297,university,state private university,Ahmedabad district,2023,23.099039,72.536188,1e-06,yes,,IN
 Q16976759,KR Mangalam University,U-0700,university,state private university,Gurgaon; Gurugram district,2013,28.271239,77.067889,2.7777777777778e-06,yes,,IN
 Q85837870,"KROS College, Kohima",C-16696,college,college,Kohima district,2006,25.651,94.114,0.001,yes,,IN
-Q14957013,KSRM College of Engineering (Autonomous),C-26868,college,college; engineering school,YSR  Kadapa district,1980,14.477403,78.765393,1e-07,yes,,IN
+Q14957013,KSRM College of Engineering (Autonomous),C-26868,college,college; engineering school,YSR Kadapa district,1980,14.477403,78.765393,1e-07,yes,,IN
 Q84014165,KTG College of Physiotherapy,C-40472,college,college,Bengaluru Urban district,1997,13.000503,77.503264,1e-05,yes,,IN
 Q6338706,KTHM College,C-41276,college,college,Maharashtra,1969,20.006871,73.775257,1e-07,yes,,IN
 Q88547159,"Kabariya Arts, Vaghasiya Commerce and Bhagat Science Mahila College, Amreli",C-747,college,college,Amreli district,2002,21.588998,71.22009,1e-05,yes,,IN
@@ -3140,6 +3141,7 @@ Q85838030,Phek Government College,C-16702,college,college,Phek district,1981,25.
 Q85943743,Phukan Memorial College,C-16315,college,college,West Garo Hills district,2001,25.240057,90.190003,1e-05,yes,,IN
 Q30644934,Pijushkanti Mukherjee Mahavidyalaya,C-55424,college,college,Alipurduar district,,26.503596,89.377215,1e-07,yes,,IN
 Q7194110,Pillai College of Engineering,C-33505,college,engineering school,New Panvel,2000,11.616353,78.562427,1e-06,yes,,IN
+Q23023444,Pimpri Chinchwad College of Engineering and Research,C-49660,college,college,Pune,2014,18.650837,73.745308,1e-06,yes,,IN
 Q7194722,"Pimpri Chinchwad College of Engineering, Pune",C-41991,college,engineering school,Maharashtra,1999,18.651944,73.761944,0.00027777777777778,yes,,IN
 Q85094261,Pinnacle Institute of Management and Science,C-21216,college,college,Bengaluru Urban district,2007,12.966438,77.502959,1e-05,yes,,IN
 Q87815614,Pioneer Homoeopathic Medical College and Hospital,C-642,college,college,Vadodara district,2002,22.327368,73.26124,1e-05,yes,,IN
@@ -3251,6 +3253,7 @@ Q88867029,"R.V.S Institute of Management Studies and Computer Application, Pondi
 Q84999035,"RBANMS Evening,college",C-20809,college,college,Bengaluru Urban district,1997,12.981367,77.604249,1e-05,yes,,IN
 Q83513198,RBANMS First Grade College,C-21161,college,college,Bengaluru Urban district,,12.981449,77.613178,1e-05,yes,,IN
 Q7276080,RCC Institute of Information Technology,C-6159,college,college; engineering school,Kolkata,1999,22.559319,88.396722,2.7777777777778e-06,yes,,IN
+Q22080528,REVA University,U-0725,university,state private university,Bengaluru; Bengaluru Urban district,2013,13.115556,77.635833,0.00027777777777778,yes,,IN
 Q89276423,RGM Memorial Government College,C-11452,college,college,Mandi district,1994,31.992928,76.792085,1e-05,yes,,IN
 Q7309080,RIMT University,U-0822,university,university,Fatehgarh Sahib District,1998,30.651011,76.329253,2.7777777777778e-06,yes,,IN
 Q7276931,RK University,U-0647,university,state private university,Rajkot; Rajkot district,2005,22.240303,70.900856,0.0097053393751539,no,coordinate precision 0.0097053393751539 deg,IN
@@ -4066,7 +4069,7 @@ Q16900448,Sree Narayana Guru College of Legal Studies,C-62095,college,college,Ko
 Q7585661,Sree Narayana Polytechnic College Kottiyam,S-1527,standalone institution,polytechnic,Kollam district; Kottiyam,1957,8.85722,76.6761,0.0090915688435206,no,coordinate precision 0.0090915688435206 deg,IN
 Q85094928,Sree Nirvana Swamy College of Education,C-20683,college,college,Bengaluru South District,2004,12.546244,77.417694,1e-05,yes,,IN
 Q84999170,Sree Omkar College of Commerce and Management,C-21141,college,college,Bengaluru Urban district,2008,12.952822,77.5535,1e-05,yes,,IN
-Q7585670,Sree Sankara College,C-11702,college,academic institution,Ernakulam district,1954,10.179817,76.429819,2.7777777777778e-06,yes,,IN
+Q7585670,Sree Sankara College,C-11702,college,college,Ernakulam district,1954,10.179817,76.429819,2.7777777777778e-06,yes,,IN
 Q7585673,Sree Sankaracharya Sanskrit University,U-0265,university,state public university; university,Ernakulam district; Kalady Grama Panchayat,1993,10.170425,76.438375,2.7777777777778e-06,yes,,IN
 Q84742191,"Sree Siddaganga College of Education, Tumkur",C-6988,college,college,Tumkur district,1972,13.338855,77.106975,1e-07,yes,,IN
 Q7585689,Sreegopal Banerjee College,C-44778,college,college,Hooghly district,1958,22.985744,88.382314,2.7777777777778e-06,yes,,IN
@@ -4235,13 +4238,14 @@ Q83513372,St. Anne's Degree College for Women,C-20715,college,college,Bengaluru 
 Q5396930,"St. Anthony's College, Shillong",C-16310,college,college,East Khasi Hills district,1934,25.571006,91.887496,1e-05,yes,several coordinates on Wikidata,IN
 Q7587279,St. Berchmans College,C-11831,college,college,,1922,9.2702,76.3219,0.0091020286633887,no,coordinate precision 0.0091020286633887 deg,IN
 Q17148560,St. Claret College,C-20977,college,college; university,Bengaluru Urban district,2005,13.043818,77.543256,1e-05,yes,,IN
-Q85943700,St. Dominic's College,C-16326,college,college,East Khasi Hills district,1995,25.564593,91.908102,1e-05,yes,,IN
 Q7587752,St. Dominic's College,C-16326,college,university,,1965,9.56895,76.81757,1e-05,yes,,IN
+Q85943700,St. Dominic's College,C-16326,college,college,East Khasi Hills district,1995,25.564593,91.908102,1e-05,yes,,IN
 Q85943701,St. Edmund's College,C-16330,college,college,East Khasi Hills district,1923,25.567583,91.894707,1e-05,yes,,IN
 Q85908279,"St. Francis De Sales College, Aalo",C-16301,college,college,West Siang district,2007,28.162784,94.803225,1e-05,yes,,IN
 Q85094617,St. Francis Sales College,C-20597,college,college,Bengaluru Urban district,2004,12.834254,77.67866,1e-05,yes,,IN
 Q39516648,"St. Francis de Sales College, Nagpur",U-0332,university,academic institution; college,Nagpur,1956,21.16444,79.06691,1e-05,yes,,IN
 Q84014420,St. George College of Nursing,C-40430,college,college,Bengaluru Urban district,2002,13.014589,77.644932,1e-05,yes,,IN
+Q17121303,St. George's College Aruvithura,C-11735,college,college,,1965,9.69,76.771944,0.00027777777777778,yes,,IN
 Q84015233,St. Ignatius Institute of Health Sciences,C-47328,college,college,Uttara Kannada District,2009,14.288252,74.450169,1e-05,yes,,IN
 Q84014422,St. John's College of Nursing,C-40485,college,college,Bengaluru Urban district,1989,12.930885,77.618532,1e-05,yes,,IN
 Q7588789,St. John's Medical College,C-40453,college,medical college in India,Bengaluru,1963,12.929298,77.620097,1e-05,yes,,IN
@@ -4308,6 +4312,7 @@ Q95186095,"Subhash Chandra Bose Institute of Higher Education, Lucknow",C-51122,
 Q85823611,Sujala College of Commerce,C-54927,college,college,Hassan district,2013,13.012467,76.098533,1e-05,yes,,IN
 Q30644730,Sukanta College,C-11945,college,college,South 24 Parganas district,2008,22.276936,88.685075,2.7777777777778e-06,yes,,IN
 Q7635717,Sukanta Mahavidyalaya,C-45367,college,college,Jalpaiguri district,1981,26.571438,89.034819,1e-07,yes,,IN
+Q7635915,Sukumar Sengupta Mahavidyalaya,C-19061,college,college,West Bengal,2004,22.550921,87.452874,1e-05,yes,,IN
 Q17142156,Sullamussalam Science College,C-8093,college,academic institution,Kerala,1995,11.234099,76.038517,1e-05,yes,,IN
 Q28172386,Sumandeep Vidyapeeth,U-0154,university,deemed university,Piparia,2007,22.290796,73.31997,1e-07,yes,,IN
 Q7639251,Sundarban Hazi Desarat College,C-11904,college,college,South 24 Parganas district,1961,22.206644,88.751408,2.7777777777778e-06,yes,,IN
@@ -4468,7 +4473,7 @@ Q86355238,Tripura Medical College and Dr. B.R.A.M. Teaching Hospital,C-9581,coll
 Q86355240,"Tripura State Academy of Tribal Culture, Agartala",C-47427,college,college,West Tripura District,2009,23.826382,91.279754,1e-05,yes,,IN
 Q86355242,"Tripura Sundari Nursing College, Agartala",C-47424,college,college,West Tripura District,2011,23.83512,91.292477,1e-05,yes,,IN
 Q86355249,Tripura Tribal Folk Music College,C-9573,college,college,West Tripura District,2010,23.793495,91.44091,1e-05,yes,,IN
-Q6454069,Tripura University,U-0495,university,central university,West Tripura District,1987,23.760976,91.265824,1e-07,yes,,IN
+Q6454069,Tripura University,U-0495,university,central university,West Tripura District,1987,23.761667,91.263611,0.00027777777777778,yes,,IN
 Q85094659,Triveni Institute of Commerce and Management,C-58889,college,college,Bengaluru Urban district,2010,13.054894,77.504528,1e-05,yes,,IN
 Q86355251,Ttaadc Polytechnic Institute,C-55746,college,college,West Tripura District,2016,23.801137,91.428345,1e-05,yes,,IN
 Q85822835,Ttl College of Business Management,C-17602,college,college,Mysuru district,1996,12.300941,76.633676,1e-05,yes,,IN
@@ -4611,7 +4616,7 @@ Q7918113,Veer Surendra Sai University of Technology,U-0367,university,engineerin
 Q87117755,Veerayatan Institute of Pharmacy,C-22,college,college,Kutch district,2005,22.917075,69.419875,1e-05,yes,,IN
 Q87117758,Veerayatan Polytechnic,C-53219,college,college,Kutch district,2015,22.929969,69.427757,1e-05,yes,,IN
 Q7918222,Veermata Jijabai Technological Institute,C-33641,college,engineering school,Matunga,1887,19.0223,72.8562,0.0095020423649551,no,coordinate precision 0.0095020423649551 deg,IN
-Q24590282,Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology,U-0489,university,deemed university,Chennai,1997,13.189458,80.106381,2.7777777777778e-06,yes,,IN
+Q24590282,Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology,U-0489,university,deemed university,Chennai,1997,13.175592,80.097713,1e-06,yes,,IN
 Q50321093,Velalar College of Engineering and Technology,C-37094,college,college,,2001,11.323333,77.675117,1e-05,yes,,IN
 Q7918793,Velammal Engineering College,C-16535,college,college; engineering school,Chennai,1995,13.1497,80.1919,0.0092250427134614,no,coordinate precision 0.0092250427134614 deg,IN
 Q3298919,Vellore Institute of Technology,U-0490,university,engineering school,Chennai,1984,12.9722,79.1592,0.009218415122259,no,coordinate precision 0.009218415122259 deg,IN
@@ -4632,7 +4637,7 @@ Q88781324,"Vidya Prabodhini College of Commerce, Education, Computer and Managem
 Q85648206,Vidya Rashmi First Grade College,C-47440,college,college,Dakshina Kannada district,2012,12.922161,74.851479,1e-05,no,point shared by 3 institutions,IN
 Q88547535,"Vidya Sagar Infotech College, Jamnagar",C-755,college,college,Jamnagar district,2008,22.484152,70.055087,1e-05,yes,,IN
 Q83513433,"Vidya Sanskaar Institute of Science, Commerce and Management",C-20879,college,college,Bengaluru Urban district,,12.992672,77.450924,1e-05,yes,,IN
-Q7928186,Vidya Vardhaka College of Engineering,C-1273,college,engineering school,Mysore,1997,12.3364,76.6181,0.0091954760230074,no,coordinate precision 0.0091954760230074 deg,IN
+Q7928186,Vidya Vardhaka College of Engineering,C-1273,college,educational institution; engineering school,Mysore,1997,12.3364,76.6181,0.0091954760230074,no,coordinate precision 0.0091954760230074 deg,IN
 Q84999218,Vidya Vardhaka Sangha First Grade College,C-20873,college,college,Bengaluru Urban district,1978,12.987109,77.540155,1e-05,yes,,IN
 Q19899101,Vidya Vihar Institute of Technology,C-29596,college,engineering school; residential college,,2009,25.742476,87.461214,0.009972911641863,no,coordinate precision 0.009972911641863 deg,IN
 Q85822845,Vidya Vikas  First Grade College,C-17560,college,college,Mysuru district,2001,12.301837,76.7114,1e-05,yes,,IN
@@ -4752,7 +4757,7 @@ Q8052219,Yenepoya University,U-0250,university,university,Mangaluru,1991,12.8122
 Q8052911,Yeshwantrao Chavan College of Engineering,C-18254,college,engineering school,Nagpur,1984,21.094936,78.978645,1e-06,yes,,IN
 Q85837896,Yingli College,C-16691,college,college,Longleng district,1992,26.498903,94.827963,1e-05,yes,,IN
 Q16904117,Yogananda Institute of Technology and Science,C-26881,college,college; engineering school,Chittoor district; Tirupati,2008,13.6206,79.5159,0.0092431021937263,no,coordinate precision 0.0092431021937263 deg,IN
-Q8054407,Yogi Vemana University,U-0045,university,state public university; university,Kadapa; YSR  Kadapa district,2006,14.473786,78.711482,1e-06,yes,,IN
+Q8054407,Yogi Vemana University,U-0045,university,state public university; university,Kadapa; YSR Kadapa district,2006,14.473786,78.711482,1e-06,yes,,IN
 Q88547235,Yogiji Maharaj Mahavidyalay Mahila Arts and Commerce College,C-994,college,college,Amreli district,1993,21.32317,71.025049,1e-05,yes,,IN
 Q8065104,Zakir Husain Delhi College,C-6383,college,college,New Delhi,1692,28.6397,77.2302,0.010235448954678,no,coordinate precision 0.010235448954678 deg,IN
 Q88781331,Zantye Brothers Educational Foundations Narayan Zantye College of Commerce,C-30873,college,college,North Goa district,1994,15.583262,73.963212,1e-05,yes,,IN

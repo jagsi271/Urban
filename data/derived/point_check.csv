@@ -1,4 +1,27 @@
 point_id,anchor_name,pattern,rank,osm_name,osm_id,osm_tags,osm_lat,osm_lon,distance_m,coords_checked
+dubai-knowledge-park/knowledge-park,Dubai Knowledge Park,Dubai Knowledge Park,1,COTTI COFFEE -Dubai Knowledge Park,node/13119210230,amenity=cafe,25.103061,55.163064,340,True
+dubai-knowledge-park/knowledge-park,Dubai Knowledge Park,Dubai Knowledge Park,2,قرية المعرفة / Dubai Knowledge Park,node/13264966064,place=neighbourhood,25.103133,55.163622,354,True
+dubai-knowledge-park/academic-city,Dubai International Academic City,Academic City,1,المدينة الأكاديمية / Academic City,node/8143204834,place=suburb,25.132542,55.435467,1582,False
+melbourne-pbsa/carlton-cbd-north,Carlton – CBD north,Carlton,1,Essence Hotel Carlton,node/4654921716,tourism=hotel,-37.804147,144.963111,128,False
+melbourne-pbsa/carlton-cbd-north,Carlton – CBD north,Carlton,2,Scape Carlton,node/7867725262,tourism=hostel,-37.805124,144.962829,237,False
+melbourne-pbsa/carlton-cbd-north,Carlton – CBD north,Carlton,3,Carlton Pharmacy,node/7228376808,amenity=pharmacy,-37.804054,144.966173,302,False
+sydney-pbsa/camperdown,Camperdown – Redfern,Camperdown,1,Camperdown,node/25843274,place=suburb,-33.889612,151.180099,916,False
+sydney-pbsa/camperdown,Camperdown – Redfern,Camperdown,2,Camperdown,relation/5688500,place=suburb,-33.888187,151.179883,938,False
+sydney-pbsa/camperdown,Camperdown – Redfern,Camperdown,3,Veriu Camperdown,node/9313190685,tourism=hotel,-33.885676,151.180565,946,False
+sydney-pbsa/kensington,Kensington,Kensington,1,Kensington Physiotherapy,node/9903749243,,-33.915811,151.228102,298,False
+sydney-pbsa/kensington,Kensington,Kensington,2,"Kensington, Day Avenue nr Anzac Parade",node/1958239590,,-33.917809,151.225941,475,False
+sydney-pbsa/kensington,Kensington,Kensington,3,Kensington,relation/3704494,place=suburb,-33.915697,151.225339,542,False
+guangzhou-hemc/xiaoguwei,Xiaoguwei island,Xiaoguwei island,1,小谷围岛 / Xiaoguwei Island,relation/6900823,place=island,23.057122,113.385496,561,True
+shanghai-songjiang/songjiang-university-town,Songjiang University Town,Songjiang University Town,1,松江大学城 / Songjiang University Town,way/107039362,,31.05614,121.228178,1861,False
+shanghai-songjiang/songjiang-university-town,Songjiang University Town,Songjiang University Town,2,松江大学城 / Songjiang University Town,way/107039362,,31.05619,121.228176,1863,False
+shanghai-songjiang/songjiang-university-town,Songjiang University Town,Songjiang University Town,3,松江大学城 / Songjiang University Town,node/4545332963,,31.057239,121.228518,1939,False
+leeds-headingley/headingley,Headingley,Headingley,1,Headingley Lane Bainbrigge Road,node/496716230,,53.819615,-1.576257,65,True
+leeds-headingley/headingley,Headingley,Headingley,2,Headingley Parish Hall,way/177826752,amenity=community_centre,53.819059,-1.577262,106,True
+leeds-headingley/headingley,Headingley,Headingley,3,Headingley Parish Hall,way/177826752,amenity=community_centre,53.819052,-1.577252,107,True
+oxford-cambridge/oxford,Oxford city centre,Carfax|Oxford Town Hall,1,Carfax Tower,way/311139684,tourism=attraction,51.75197,-1.258133,420,True
+oxford-cambridge/oxford,Oxford city centre,Carfax|Oxford Town Hall,2,Carfax Tower,way/311139684,tourism=attraction,51.751972,-1.25814,420,True
+oxford-cambridge/oxford,Oxford city centre,Carfax|Oxford Town Hall,3,Oxford Town Hall,relation/12885061,amenity=townhall,51.75155,-1.25701,421,True
+oxford-cambridge/cambridge,Cambridge city centre,Market Hill|Guildhall,,,,,,,,False
 delhi-north-campus/arts-faculty,"University of Delhi, Arts Faculty",Faculty of Arts|Arts Faculty,,,,,,,,False
 delhi-north-campus/kamla-nagar,Kamla Nagar market,Kamla Nagar,1,Kamla Nagar,node/2823928902,place=suburb,28.680675,77.20395,1,True
 delhi-north-campus/kamla-nagar,Kamla Nagar market,Kamla Nagar,2,Kamla Nagar,relation/3694062,landuse=residential,28.681082,77.204279,55,True
@@ -75,52 +98,33 @@ kharagpur/iit-kgp,IIT Kharagpur,IIT Kharagpur,1,Old Building IIT Kharagpur,way/1
 kharagpur/iit-kgp,IIT Kharagpur,IIT Kharagpur,2,Old Building IIT Kharagpur,way/1481028088,tourism=museum,22.319592,87.315452,1,True
 kharagpur/iit-kgp,IIT Kharagpur,IIT Kharagpur,3,Puri Gate Entry IIT Kharagpur,way/1481028059,tourism=information,22.322307,87.310039,634,True
 pilani/bits,BITS Pilani,BITS Pilani,,,,,,,,True
-nairobi-university-area/uon-main,"University of Nairobi, main campus",University of Nairobi,1,University of Nairobi - Main Campus,way/1009835733,amenity=university,-1.279581,36.815839,74,False
-nairobi-university-area/uon-main,"University of Nairobi, main campus",University of Nairobi,2,University of Nairobi - Main Campus,way/1009835733,amenity=university,-1.279581,36.815839,74,False
-nairobi-university-area/uon-main,"University of Nairobi, main campus",University of Nairobi,3,University of Nairobi- Department of Architecture Design & Development,relation/19046123,amenity=university,-1.281587,36.812548,497,False
-nairobi-university-area/kenyatta-university,"Kenyatta University, Kahawa",Kenyatta University,1,Kenyatta University,node/10080433217,amenity=university,-1.180968,36.929468,180,False
-nairobi-university-area/kenyatta-university,"Kenyatta University, Kahawa",Kenyatta University,2,Kenyatta University Health Unit Parking Lot,way/1005820149,amenity=parking,-1.183191,36.929844,228,False
-nairobi-university-area/kenyatta-university,"Kenyatta University, Kahawa",Kenyatta University,3,Kenyatta University Health Unit Parking Lot,way/1005820149,amenity=parking,-1.183261,36.929844,234,False
-seoul-sinchon/sinchon,Sinchon,Sinchon,1,다시봄날의원 신촌점 / Springday Clinic Sinchon,node/14475731203,amenity=clinic,37.555738,126.937224,35,False
-seoul-sinchon/sinchon,Sinchon,Sinchon,2,신촌전철역 / Sinchon Subway Station,node/357961749,,37.555478,126.937021,58,False
-seoul-sinchon/sinchon,Sinchon,Sinchon,3,신촌치안센터 / Sinchon Community Policing Center,node/368602214,amenity=police,37.555605,126.937665,73,False
-seoul-noryangjin/noryangjin,Noryangjin,Noryangjin,1,노량진 / Noryangjin,node/9485597747,,37.513614,126.941573,83,False
-seoul-noryangjin/noryangjin,Noryangjin,Noryangjin,2,노량진역(중) / Noryangjin Station,node/357899784,,37.513689,126.943448,86,False
-seoul-noryangjin/noryangjin,Noryangjin,Noryangjin,3,노량진 / Noryangjin,node/5840686670,,37.514238,126.94204,92,False
-lagos-university-area/unilag-akoka,"University of Lagos, Akoka",University of Lagos,1,University of Lagos Cricket Oval,way/1065041126,,6.51519,3.389335,116,False
-lagos-university-area/unilag-akoka,"University of Lagos, Akoka",University of Lagos,2,University of Lagos Cricket Oval,way/1065041126,,6.515187,3.389334,117,False
-lagos-university-area/unilag-akoka,"University of Lagos, Akoka",University of Lagos,3,University of Lagos,way/539288366,amenity=university,6.516443,3.394302,478,False
-doha-education-city/education-city,Education City,Education City,1,المركز الطلابي - المدينة التعليمية / Education City Student Center,relation/9494589,amenity=community_centre,25.314842,51.441699,172,False
-doha-education-city/education-city,Education City,Education City,2,Education City,node/1747528246,place=locality,25.317535,51.436233,472,False
-doha-education-city/education-city,Education City,Education City,3,Education City Mosque,node/6409038451,,25.315835,51.446454,655,False
-johannesburg-braamfontein/braamfontein,Braamfontein,Braamfontein,1,Braamfontein,node/262695470,place=suburb,-26.192301,28.036135,322,False
-johannesburg-braamfontein/braamfontein,Braamfontein,Braamfontein,2,Braamfontein Post Office,node/757451410,amenity=post_office,-26.193224,28.037235,423,False
-johannesburg-braamfontein/braamfontein,Braamfontein,Braamfontein,3,Braamfontein Meat,node/2407378269,shop=butcher,-26.195729,28.037534,545,False
-dubai-knowledge-park/knowledge-park,Dubai Knowledge Park,Dubai Knowledge Park,1,COTTI COFFEE -Dubai Knowledge Park,node/13119210230,amenity=cafe,25.103061,55.163064,340,True
-dubai-knowledge-park/knowledge-park,Dubai Knowledge Park,Dubai Knowledge Park,2,قرية المعرفة / Dubai Knowledge Park,node/13264966064,place=neighbourhood,25.103133,55.163622,354,True
-dubai-knowledge-park/academic-city,Dubai International Academic City,Academic City,1,المدينة الأكاديمية / Academic City,node/8143204834,place=suburb,25.132542,55.435467,1582,False
-leeds-headingley/headingley,Headingley,Headingley,1,Headingley Lane Bainbrigge Road,node/496716230,,53.819615,-1.576257,65,True
-leeds-headingley/headingley,Headingley,Headingley,2,Headingley Parish Hall,way/177826752,amenity=community_centre,53.819059,-1.577262,106,True
-leeds-headingley/headingley,Headingley,Headingley,3,Headingley Parish Hall,way/177826752,amenity=community_centre,53.819052,-1.577252,107,True
-oxford-cambridge/oxford,Oxford city centre,Carfax|Oxford Town Hall,1,Carfax Tower,way/311139684,tourism=attraction,51.75197,-1.258133,420,False
-oxford-cambridge/oxford,Oxford city centre,Carfax|Oxford Town Hall,2,Carfax Tower,way/311139684,tourism=attraction,51.751972,-1.25814,420,False
-oxford-cambridge/oxford,Oxford city centre,Carfax|Oxford Town Hall,3,Oxford Town Hall,relation/12885061,amenity=townhall,51.75155,-1.25701,421,False
-oxford-cambridge/cambridge,Cambridge city centre,Market Hill|Guildhall,,,,,,,,False
+nairobi-university-area/uon-main,"University of Nairobi, main campus",University of Nairobi,1,University of Nairobi - Main Campus,way/1009835733,amenity=university,-1.279581,36.815839,74,True
+nairobi-university-area/uon-main,"University of Nairobi, main campus",University of Nairobi,2,University of Nairobi - Main Campus,way/1009835733,amenity=university,-1.279581,36.815839,74,True
+nairobi-university-area/uon-main,"University of Nairobi, main campus",University of Nairobi,3,University of Nairobi- Department of Architecture Design & Development,relation/19046123,amenity=university,-1.281587,36.812548,497,True
+nairobi-university-area/kenyatta-university,"Kenyatta University, Kahawa",Kenyatta University,1,Kenyatta University,node/10080433217,amenity=university,-1.180968,36.929468,180,True
+nairobi-university-area/kenyatta-university,"Kenyatta University, Kahawa",Kenyatta University,2,Kenyatta University Health Unit Parking Lot,way/1005820149,amenity=parking,-1.183191,36.929844,228,True
+nairobi-university-area/kenyatta-university,"Kenyatta University, Kahawa",Kenyatta University,3,Kenyatta University Health Unit Parking Lot,way/1005820149,amenity=parking,-1.183261,36.929844,234,True
+seoul-sinchon/sinchon,Sinchon,Sinchon,1,다시봄날의원 신촌점 / Springday Clinic Sinchon,node/14475731203,amenity=clinic,37.555738,126.937224,35,True
+seoul-sinchon/sinchon,Sinchon,Sinchon,2,신촌전철역 / Sinchon Subway Station,node/357961749,,37.555478,126.937021,58,True
+seoul-sinchon/sinchon,Sinchon,Sinchon,3,신촌치안센터 / Sinchon Community Policing Center,node/368602214,amenity=police,37.555605,126.937665,73,True
+seoul-noryangjin/noryangjin,Noryangjin,Noryangjin,1,노량진 / Noryangjin,node/9485597747,,37.513614,126.941573,83,True
+seoul-noryangjin/noryangjin,Noryangjin,Noryangjin,2,노량진역(중) / Noryangjin Station,node/357899784,,37.513689,126.943448,86,True
+seoul-noryangjin/noryangjin,Noryangjin,Noryangjin,3,노량진 / Noryangjin,node/5840686670,,37.514238,126.94204,92,True
+lagos-university-area/unilag-akoka,"University of Lagos, Akoka",University of Lagos,1,University of Lagos Cricket Oval,way/1065041126,,6.51519,3.389335,116,True
+lagos-university-area/unilag-akoka,"University of Lagos, Akoka",University of Lagos,2,University of Lagos Cricket Oval,way/1065041126,,6.515187,3.389334,117,True
+lagos-university-area/unilag-akoka,"University of Lagos, Akoka",University of Lagos,3,University of Lagos,way/539288366,amenity=university,6.516443,3.394302,478,True
+doha-education-city/education-city,Education City,Education City,1,المركز الطلابي - المدينة التعليمية / Education City Student Center,relation/9494589,amenity=community_centre,25.314842,51.441699,172,True
+doha-education-city/education-city,Education City,Education City,2,Education City,node/1747528246,place=locality,25.317535,51.436233,472,True
+doha-education-city/education-city,Education City,Education City,3,Education City Mosque,node/6409038451,,25.315835,51.446454,655,True
 philadelphia-university-city/university-city,University City,University City,1,Sheraton Philadelphia University City Hotel,way/264353350,tourism=hotel,39.954855,-75.193979,275,True
 philadelphia-university-city/university-city,University City,University City,2,Sheraton Philadelphia University City Hotel,way/264353350,tourism=hotel,39.954853,-75.194014,276,True
 philadelphia-university-city/university-city,University City,University City,3,University City,node/158610931,place=neighbourhood,39.94928,-75.189624,459,True
-berkeley/uc-berkeley,UC Berkeley – Southside,"University of California, Berkeley|UC Berkeley|Southside",1,Southside,node/2192288084,place=neighbourhood,37.866954,-122.258415,233,False
-berkeley/uc-berkeley,UC Berkeley – Southside,"University of California, Berkeley|UC Berkeley|Southside",2,UC Berkeley Pollinator Garden,way/1330782293,,37.871042,-122.262314,369,False
-berkeley/uc-berkeley,UC Berkeley – Southside,"University of California, Berkeley|UC Berkeley|Southside",3,UC Berkeley Pollinator Garden,way/1330782293,,37.871042,-122.262314,369,False
+berkeley/uc-berkeley,UC Berkeley – Southside,"University of California, Berkeley|UC Berkeley|Southside",1,Southside,node/2192288084,place=neighbourhood,37.866954,-122.258415,233,True
+berkeley/uc-berkeley,UC Berkeley – Southside,"University of California, Berkeley|UC Berkeley|Southside",2,UC Berkeley Pollinator Garden,way/1330782293,,37.871042,-122.262314,369,True
+berkeley/uc-berkeley,UC Berkeley – Southside,"University of California, Berkeley|UC Berkeley|Southside",3,UC Berkeley Pollinator Garden,way/1330782293,,37.871042,-122.262314,369,True
 ann-arbor/umich-central,"University of Michigan, Central Campus",University of Michigan,1,University of Michigan Student Legal Services,node/13812244101,office=lawyer,42.278841,-83.739977,188,True
 ann-arbor/umich-central,"University of Michigan, Central Campus",University of Michigan,2,University of Michigan,relation/3990210,amenity=university,42.27972,-83.735957,255,True
 ann-arbor/umich-central,"University of Michigan, Central Campus",University of Michigan,3,University of Michigan Museum of Art,way/154202613,tourism=museum,42.275509,-83.73974,312,True
-melbourne-pbsa/carlton-cbd-north,Carlton – CBD north,Carlton – CBD north,,,,,,,,False
-sydney-pbsa/camperdown,Camperdown – Redfern,Camperdown – Redfern,,,,,,,,False
-sydney-pbsa/kensington,Kensington,Kensington,1,Kensington Physiotherapy,node/9903749243,,-33.915811,151.228102,298,False
-sydney-pbsa/kensington,Kensington,Kensington,2,"Kensington, Day Avenue nr Anzac Parade",node/1958239590,,-33.917809,151.225941,475,False
-sydney-pbsa/kensington,Kensington,Kensington,3,Kensington,relation/3704494,place=suburb,-33.915697,151.225339,542,False
-guangzhou-hemc/xiaoguwei,Xiaoguwei island,Xiaoguwei island,1,小谷围岛 / Xiaoguwei Island,relation/6900823,place=island,23.057122,113.385496,561,False
-shanghai-songjiang/songjiang-university-town,Songjiang University Town,Songjiang University Town,1,松江大学城 / Songjiang University Town,way/107039362,,31.05614,121.228178,1861,False
-shanghai-songjiang/songjiang-university-town,Songjiang University Town,Songjiang University Town,2,松江大学城 / Songjiang University Town,way/107039362,,31.05619,121.228176,1863,False
-shanghai-songjiang/songjiang-university-town,Songjiang University Town,Songjiang University Town,3,松江大学城 / Songjiang University Town,node/4545332963,,31.057239,121.228518,1939,False
+johannesburg-braamfontein/braamfontein,Braamfontein,Braamfontein,1,Braamfontein,node/262695470,place=suburb,-26.192301,28.036135,322,True
+johannesburg-braamfontein/braamfontein,Braamfontein,Braamfontein,2,Braamfontein Post Office,node/757451410,amenity=post_office,-26.193224,28.037235,423,True
+johannesburg-braamfontein/braamfontein,Braamfontein,Braamfontein,3,Braamfontein Meat,node/2407378269,shop=butcher,-26.195729,28.037534,545,True
